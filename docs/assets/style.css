@@ -75,7 +75,64 @@ a:hover { color: var(--brand-2); }
 .sections a:first-child { border-right: 1px solid rgba(255,255,255,.18); }
 .sections a:hover, .sections a.active { background: var(--brand-2); color: #fff; }
 
+/* Live bar: weather + clocks */
+.livebar {
+  background: var(--paper-2);
+  border-bottom: 1px solid var(--rule);
+  font-family: "Cairo", sans-serif;
+  font-size: .82rem;
+}
+.livebar .inner {
+  max-width: 1180px; margin: 0 auto; padding: .35rem 1rem;
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+}
+.livebar span { color: var(--muted); }
+.livebar #wx { color: var(--brand); font-weight: 600; }
+
 main { max-width: 1180px; margin: 0 auto; padding: 1.8rem 1rem 3rem; }
+
+/* Jobs page */
+.jobs-note {
+  font-family: "Cairo", sans-serif;
+  font-size: .9rem;
+  color: var(--muted);
+  background: var(--paper-2);
+  border-right: 4px solid var(--brand);
+  padding: .7rem 1rem;
+  margin-bottom: 1.2rem !important;
+}
+.jobs-page { max-width: 1100px; }
+table.jobs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+}
+table.jobs th {
+  font-family: "Cairo", sans-serif;
+  font-size: .8rem;
+  text-align: right;
+  color: var(--muted);
+  border-bottom: 2px solid var(--ink);
+  padding: .4rem .5rem;
+}
+table.jobs td {
+  border-bottom: 1px solid var(--rule);
+  padding: .55rem .5rem;
+  vertical-align: top;
+}
+table.jobs tr:hover td { background: var(--paper-2); }
+a.apply {
+  display: inline-block;
+  font-family: "Cairo", sans-serif;
+  font-size: .78rem;
+  font-weight: 700;
+  background: var(--brand);
+  color: #fff !important;
+  border-radius: 3px;
+  padding: .15rem .7rem;
+  white-space: nowrap;
+}
+a.apply:hover { background: var(--brand-2); }
 
 /* Lead story — big block */
 .card.lead {

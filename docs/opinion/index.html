@@ -19,7 +19,30 @@
   <h1 class="logo"><a href="/">صدى الأرز<span class="dot">.</span></a></h1>
   <p class="tagline">صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ</p>
 </div></header>
-<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/" class="active">رأي</a><a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/" class="active">رأي</a><a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<div class="livebar"><div class="inner">
+  <span id="wx">…</span>
+  <span id="clocks">…</span>
+</div></div>
+<script>
+(function () {
+  function tick() {
+    var o = { hour: "2-digit", minute: "2-digit" };
+    var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
+    var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
+    document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
+  }
+  tick(); setInterval(tick, 30000);
+  var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=45.5019&longitude=-73.5674&current=temperature_2m,weather_code&timezone=America%2FToronto")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var c = d.current;
+      document.getElementById("wx").textContent = "مونتريال " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
+    })
+    .catch(function () { document.getElementById("wx").textContent = ""; });
+})();
+</script>
 <main>
 <h2 class="section-title">رأي</h2><div class="grid"><article class="card">
   <a class="sec-tag" href="/opinion/">رأي</a>

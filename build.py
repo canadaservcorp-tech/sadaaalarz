@@ -4,13 +4,14 @@
 Usage: python build.py
 Reads articles/*.md (YAML front-matter + Markdown), writes the site to docs/.
 """
-import re, sys, html, shutil, time
+import re, sys, html, shutil, time, sqlite3
 from pathlib import Path
 from datetime import date
 
 ROOT = Path(__file__).parent
 ARTICLES = ROOT / "articles"
 OUT = ROOT / "docs"
+JOBS_DB = ROOT.parent / "career-agent" / "data" / "jobs.db"
 
 SECTIONS = {
     "politics": "سياسة",
@@ -23,6 +24,26 @@ SECTIONS = {
 
 SITE_NAME = "صدى الأرز"
 TAGLINE = "صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ"
+
+LIVE_JS = """<script>
+(function () {
+  function tick() {
+    var o = { hour: "2-digit", minute: "2-digit" };
+    var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
+    var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
+    document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
+  }
+  tick(); setInterval(tick, 30000);
+  var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=45.5019&longitude=-73.5674&current=temperature_2m,weather_code&timezone=America%2FToronto")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var c = d.current;
+      document.getElementById("wx").textContent = "مونتريال " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
+    })
+    .catch(function () { document.getElementById("wx").textContent = ""; });
+})();
+</script>"""
 
 # ---------- tiny front-matter + markdown ----------
 
@@ -108,7 +129,12 @@ def page(title, content, section=None):
   <h1 class="logo"><a href="/">{SITE_NAME}<span class="dot">.</span></a></h1>
   <p class="tagline">{TAGLINE}</p>
 </div></header>
-<nav class="sections"><div class="inner">{nav}<a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner">{nav}<a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<div class="livebar"><div class="inner">
+  <span id="wx">…</span>
+  <span id="clocks">…</span>
+</div></div>
+{LIVE_JS}
 <main>
 {content}
 </main>
@@ -195,6 +221,40 @@ def main():
   <p class="back"><a href="/{a['section']}/">→ المزيد في قسم {sec}</a></p>
 </article>"""
         (OUT / "a" / f"{a['slug']}.html").write_text(page(a["title"], body), encoding="utf-8")
+
+    # jobs page — latest postings from career-agent jobs.db
+    jobs = []
+    if JOBS_DB.exists():
+        db = sqlite3.connect(str(JOBS_DB))
+        for r in db.execute(
+            "SELECT title, employer, location, url, salary_text, posted "
+            "FROM jobs WHERE url != '' ORDER BY first_seen DESC LIMIT 60"
+        ):
+            jobs.append(r)
+        db.close()
+    d = OUT / "jobs"
+    d.mkdir(exist_ok=True)
+    rows = []
+    seen = set()
+    for title, employer, location, url, salary, posted in jobs:
+        k = (title or "").strip().lower() + "|" + (employer or "").strip().lower()
+        if k in seen:
+            continue
+        seen.add(k)
+        salary = re.sub(r"\s+", " ", salary or "").replace("Salary", "").strip(" :\t")
+        rows.append(f"""<tr>
+  <td><a href="{html.escape(url)}" target="_blank" rel="noopener"><strong>{html.escape(title or '')}</strong></a></td>
+  <td>{html.escape(employer or '')}</td>
+  <td>{html.escape(location or '')}</td>
+  <td>{html.escape(salary)}</td>
+  <td>{html.escape(posted or '')}</td>
+  <td><a class="apply" href="{html.escape(url)}" target="_blank" rel="noopener">قدّم الآن</a></td>
+</tr>""")
+    jbody = """<article class="article jobs-page">
+<h1>وظائف في كندا</h1>
+<p class="jobs-note">فرص عمل محدّثة يوميًا — مخصّصة لأبناء الجالية. للتقديم، اضغط على المسمّى الوظيفي أو «قدّم الآن». المصادر: Guichet-Emplois (Job Bank)، البلديات والمؤسسات العامة في كيبيك.</p>
+""" + ("<table class='jobs'><tr><th>الوظيفة</th><th>جهة العمل</th><th>المكان</th><th>الراتب</th><th>التاريخ</th><th></th></tr>" + "".join(rows) + "</table>" if rows else "<p>لا وظائف حاليًا — تحديث يومي.</p>") + "</article>"
+    (d / "index.html").write_text(page("وظائف في كندا", jbody), encoding="utf-8")
 
     # about page
     d = OUT / "about"
