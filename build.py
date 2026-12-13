@@ -25,18 +25,21 @@ SECTIONS = {
 SITE_NAME = "صدى الأرز"
 TAGLINE = "صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ"
 
-# Cedar-of-Lebanon mark — layered shelves with drooping tips (الأرز)
-LOGO_MARK = """<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor">
-<path d="M24 8 H40 L44 14 H20 Z"/>
-<path d="M20 15 H44 L50 21 H14 Z"/>
-<path d="M15 22 H49 L56 29 H8 Z"/>
-<path d="M10 30 H54 L62 37 H2 Z"/>
-<path d="M6 38 H58 L63 45 H1 Z"/>
-<path d="M29 46 H35 L36 55 H28 Z"/>
-<path d="M22 56 H42 L46 60 H18 Z"/>
-</g></svg>"""
+# Cedar-of-Lebanon mark — rounded canopy shelves in a ring (الأرز)
+_CEDAR = """<g fill="currentColor">
+<path d="M32 9c-5 0-8 3-8 5 2-1 5-1 8-1s6 0 8 1c0-2-3-5-8-5z"/>
+<path d="M32 15c-8 0-15 3.5-15 8 4-2 10-2.5 15-2.5s11 .5 15 2.5c0-4.5-7-8-15-8z"/>
+<path d="M32 23c-11 0-21 5-21 10 6-2.5 14-3.5 21-3.5s15 1 21 3.5c0-5-10-10-21-10z"/>
+<path d="M32 33c-14 0-25 6-25 12 8-3.5 17-4.5 25-4.5s17 1 25 4.5c0-6-11-12-25-12z"/>
+<path d="M30 44h4l1 8h-6z"/><path d="M25 52h14l2 3H23z"/>
+</g>"""
 
-FAVICON = """data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='%23074d3a'><path d='M24 8 H40 L44 14 H20 Z'/><path d='M20 15 H44 L50 21 H14 Z'/><path d='M15 22 H49 L56 29 H8 Z'/><path d='M10 30 H54 L62 37 H2 Z'/><path d='M6 38 H58 L63 45 H1 Z'/><path d='M29 46 H35 L36 55 H28 Z'/><path d='M22 56 H42 L46 60 H18 Z'/></g></svg>"""
+LOGO_MARK = f"""<svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+<circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.5"/>
+{_CEDAR}
+</svg>"""
+
+FAVICON = """data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='29' fill='none' stroke='%23074d3a' stroke-width='4'/><g fill='%23074d3a'><path d='M32 9c-5 0-8 3-8 5 2-1 5-1 8-1s6 0 8 1c0-2-3-5-8-5z'/><path d='M32 15c-8 0-15 3.5-15 8 4-2 10-2.5 15-2.5s11 .5 15 2.5c0-4.5-7-8-15-8z'/><path d='M32 23c-11 0-21 5-21 10 6-2.5 14-3.5 21-3.5s15 1 21 3.5c0-5-10-10-21-10z'/><path d='M32 33c-14 0-25 6-25 12 8-3.5 17-4.5 25-4.5s17 1 25 4.5c0-6-11-12-25-12z'/><path d='M30 44h4l1 8h-6z'/><path d='M25 52h14l2 3H23z'/></g></svg>"""
 
 LIVE_JS = """<script>
 (function () {
@@ -45,6 +48,7 @@ LIVE_JS = """<script>
     var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
     var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
     document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
+    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat("ar-LB", { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
   }
   tick(); setInterval(tick, 30000);
   var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
@@ -136,10 +140,10 @@ def page(title, content, section=None):
 <body>
 <div class="topbar"><div class="inner">
   <span>sadaalarz.com</span>
-  <span>{date.today().strftime("%Y-%m-%d")}</span>
+  <span id="ar-date">{date.today().strftime("%Y-%m-%d")}</span>
 </div></div>
 <header class="masthead"><div class="inner">
-  <h1 class="logo"><a href="/">{LOGO_MARK}{SITE_NAME}<span class="dot">.</span></a></h1>
+  <h1 class="brand"><a class="logo" href="/">{LOGO_MARK}<span class="wordmark">{SITE_NAME}<span class="dot">.</span><small class="latin">SADAA ALARZ</small></span></a></h1>
   <p class="tagline">{TAGLINE}</p>
 </div></header>
 <nav class="sections"><div class="inner">{nav}<a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
@@ -167,7 +171,7 @@ def card(a, lead=False):
     <a class="sec-tag" href="/{a['section']}/">{sec}</a>
     <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
     <p class="summary">{html.escape(a.get('summary', ''))}</p>
-    <p class="meta">{a.get('author', 'صدى الأرز')} — {a.get('date', '')}</p>
+    <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
   </div>
   <div class="lead-side">الخبر الرئيسي في هذا العدد — تابعوا صدى الأرز لتغطية مستقلة لأخبار اللبنانيين في الوطن والمهجر.</div>
 </article>"""
@@ -175,7 +179,7 @@ def card(a, lead=False):
   <a class="sec-tag" href="/{a['section']}/">{sec}</a>
   <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
   <p class="summary">{html.escape(a.get('summary', ''))}</p>
-  <p class="meta">{a.get('author', 'صدى الأرز')} — {a.get('date', '')}</p>
+  <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
 </article>"""
 
 def main():
@@ -228,7 +232,7 @@ def main():
         body = f"""<article class="article">
   <a class="sec-tag" href="/{a['section']}/">{sec}</a>
   <h1>{html.escape(a['title'])}</h1>
-  <p class="meta">{a.get('author', 'صدى الأرز')} — {a.get('date', '')}</p>
+  <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
   <hr>
 {a['body']}
   <p class="back"><a href="/{a['section']}/">→ المزيد في قسم {sec}</a></p>
