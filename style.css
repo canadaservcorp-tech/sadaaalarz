@@ -45,6 +45,8 @@ a:hover { color: var(--brand-2); }
   color: var(--brand);
 }
 .logo a:hover { color: var(--brand-2); }
+.logo a { display: inline-flex; align-items: center; gap: .35em; }
+.logo .mark { height: .8em; width: auto; }
 .logo .dot { color: var(--accent); }
 .tagline {
   font-family: "Cairo", sans-serif;

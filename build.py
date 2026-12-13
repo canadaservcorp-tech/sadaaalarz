@@ -25,6 +25,19 @@ SECTIONS = {
 SITE_NAME = "صدى الأرز"
 TAGLINE = "صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ"
 
+# Cedar-of-Lebanon mark — layered shelves with drooping tips (الأرز)
+LOGO_MARK = """<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor">
+<path d="M24 8 H40 L44 14 H20 Z"/>
+<path d="M20 15 H44 L50 21 H14 Z"/>
+<path d="M15 22 H49 L56 29 H8 Z"/>
+<path d="M10 30 H54 L62 37 H2 Z"/>
+<path d="M6 38 H58 L63 45 H1 Z"/>
+<path d="M29 46 H35 L36 55 H28 Z"/>
+<path d="M22 56 H42 L46 60 H18 Z"/>
+</g></svg>"""
+
+FAVICON = """data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='%23074d3a'><path d='M24 8 H40 L44 14 H20 Z'/><path d='M20 15 H44 L50 21 H14 Z'/><path d='M15 22 H49 L56 29 H8 Z'/><path d='M10 30 H54 L62 37 H2 Z'/><path d='M6 38 H58 L63 45 H1 Z'/><path d='M29 46 H35 L36 55 H28 Z'/><path d='M22 56 H42 L46 60 H18 Z'/></g></svg>"""
+
 LIVE_JS = """<script>
 (function () {
   function tick() {
@@ -118,7 +131,7 @@ def page(title, content, section=None):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🌲</text></svg>">
+<link rel="icon" href="{FAVICON}">
 </head>
 <body>
 <div class="topbar"><div class="inner">
@@ -126,7 +139,7 @@ def page(title, content, section=None):
   <span>{date.today().strftime("%Y-%m-%d")}</span>
 </div></div>
 <header class="masthead"><div class="inner">
-  <h1 class="logo"><a href="/">{SITE_NAME}<span class="dot">.</span></a></h1>
+  <h1 class="logo"><a href="/">{LOGO_MARK}{SITE_NAME}<span class="dot">.</span></a></h1>
   <p class="tagline">{TAGLINE}</p>
 </div></header>
 <nav class="sections"><div class="inner">{nav}<a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
