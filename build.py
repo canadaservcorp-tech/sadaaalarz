@@ -100,12 +100,15 @@ def page(title, content, section=None):
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🌲</text></svg>">
 </head>
 <body>
-<header class="masthead">
-  <div class="dateline">{date.today().strftime("%Y-%m-%d")} — sadaaalarz.com</div>
-  <h1 class="logo"><a href="/">{SITE_NAME}</a></h1>
+<div class="topbar"><div class="inner">
+  <span>sadaaalarz.com</span>
+  <span>{date.today().strftime("%Y-%m-%d")}</span>
+</div></div>
+<header class="masthead"><div class="inner">
+  <h1 class="logo"><a href="/">{SITE_NAME}<span class="dot">.</span></a></h1>
   <p class="tagline">{TAGLINE}</p>
-  <nav class="sections">{nav}<a href="/about/">عن الصحيفة</a></nav>
-</header>
+</div></header>
+<nav class="sections"><div class="inner">{nav}<a href="/about/">عن الصحيفة</a></div></nav>
 <main>
 {content}
 </main>
@@ -119,8 +122,17 @@ def page(title, content, section=None):
 
 def card(a, lead=False):
     sec = SECTIONS.get(a["section"], a["section"])
-    cls = "card lead" if lead else "card"
-    return f"""<article class="{cls}">
+    if lead:
+        return f"""<article class="card lead">
+  <div class="lead-body">
+    <a class="sec-tag" href="/{a['section']}/">{sec}</a>
+    <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
+    <p class="summary">{html.escape(a.get('summary', ''))}</p>
+    <p class="meta">{a.get('author', 'صدى الأرز')} — {a.get('date', '')}</p>
+  </div>
+  <div class="lead-side">الخبر الرئيسي في هذا العدد — تابعوا صدى الأرز لتغطية مستقلة لأخبار اللبنانيين في الوطن والمهجر.</div>
+</article>"""
+    return f"""<article class="card">
   <a class="sec-tag" href="/{a['section']}/">{sec}</a>
   <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
   <p class="summary">{html.escape(a.get('summary', ''))}</p>
