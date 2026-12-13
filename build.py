@@ -28,17 +28,8 @@ TAGLINE = "صوتٌ مستقل للبنانيين في الوطن والمهجر
 # Lebanese flag — red/white/red with cedar (الأرز) in the middle band
 _CEDAR_FLAG = """<path fill="#009543" d="M-13 -12 H13 C12 -9 9 -8 7 -7 C10 -6 12 -5 13 -3 C11 -2 8 -2 6 -1 C8 0 10 1 11 3 C9 4 6 3 4 4 C5 5 6 5 7 7 C5 8 3 7 2 7 L2 10 L5 13 H-5 L-2 10 L-2 7 C-3 7 -5 8 -7 7 C-6 5 -5 5 -4 4 C-6 3 -9 4 -11 3 C-10 1 -8 0 -6 -1 C-8 -2 -11 -2 -13 -3 C-12 -5 -10 -6 -7 -7 C-9 -8 -12 -9 -13 -12 Z"/>"""
 
-# waving flag (masthead mark)
-LOGO_MARK = f"""<svg class="mark" viewBox="0 0 90 60" aria-hidden="true">
-<defs><clipPath id="flagwave"><path d="M0 4 Q15 0 30 4 T60 4 T90 4 L90 56 Q75 60 60 56 T30 56 T0 56 Z"/></clipPath></defs>
-<g clip-path="url(#flagwave)">
-<rect width="90" height="60" fill="#fff"/>
-<rect width="90" height="18" fill="#EE161F"/>
-<rect y="42" width="90" height="18" fill="#EE161F"/>
-<g transform="translate(45,30)">{_CEDAR_FLAG}</g>
-<path d="M0 4 Q15 0 30 4 T60 4 T90 4 L90 56 Q75 60 60 56 T30 56 T0 56 Z" fill="none" stroke="rgba(0,0,0,.15)"/>
-</g>
-</svg>"""
+# waving Lebanese flag photo (masthead mark)
+LOGO_MARK = '<img class="mark flag-photo" src="/assets/flag.jpg" alt="العلم اللبناني">'
 
 # flat flag (favicon — crisp at 16px)
 FAVICON = f"""data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 60'><rect width='90' height='60' rx='6' fill='%23fff'/><rect width='90' height='15' fill='%23EE161F'/><rect y='45' width='90' height='15' fill='%23EE161F'/><g transform='translate(45,30)'><path fill='%23009543' d='M-13 -12 H13 C12 -9 9 -8 7 -7 C10 -6 12 -5 13 -3 C11 -2 8 -2 6 -1 C8 0 10 1 11 3 C9 4 6 3 4 4 C5 5 6 5 7 7 C5 8 3 7 2 7 L2 10 L5 13 H-5 L-2 10 L-2 7 C-3 7 -5 8 -7 7 C-6 5 -5 5 -4 4 C-6 3 -9 4 -11 3 C-10 1 -8 0 -6 -1 C-8 -2 -11 -2 -13 -3 C-12 -5 -10 -6 -7 -7 C-9 -8 -12 -9 -13 -12 Z'/></g></svg>"""
@@ -286,6 +277,8 @@ def main():
 </article>"""), encoding="utf-8")
 
     shutil.copy(ROOT / "style.css", OUT / "assets" / "style.css")
+    if (ROOT / "flag.jpg").exists():
+        shutil.copy(ROOT / "flag.jpg", OUT / "assets" / "flag.jpg")
     print(f"Built {len(arts)} articles -> docs/")
 
 if __name__ == "__main__":

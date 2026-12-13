@@ -55,6 +55,11 @@ a:hover { color: var(--brand-2); }
   border-radius: 4px;
   box-shadow: 0 1px 4px rgba(0,0,0,.18);
 }
+.logo .flag-photo {
+  height: 1.5em;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.22);
+}
 .wordmark { display: inline-flex; flex-direction: column; align-items: flex-start; }
 .latin {
   font-family: "Cairo", sans-serif;
