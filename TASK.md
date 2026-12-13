@@ -4,6 +4,11 @@
 
 **Fait par Devin :**
 - build.py (générateur stdlib) + 8 placeholders arabes + design presse moderne
+- **Site trilingue** : `/` arabe (RTL), `/fr/` et `/en/` (LTR) ; sélecteur
+  AR/FR/EN en haut. Convention : `articles/<slug>.md` = ar, `<slug>.fr.md`,
+  `<slug>.en.md` (même slug = traductions liées). المطرقة reste arabe seul.
+- Mail `info@sadaalarz.com` : ImprovMX (→ gmail) + Resend vérifié ;
+  publication المطرقة par courriel (matraqa_mail.py + matraqa-publish.bat)
 - Page وظائف (depuis `career-agent/data/jobs.db`) + barre live (météo MTL,
   horloges MTL/Beyrouth). Rafraîchie chaque jour par `run-scan.bat` (7h05).
 - DNS IONOS : A @ → 185.199.108.153 (+parking records désactivés), CNAME
