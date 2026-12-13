@@ -64,9 +64,9 @@ a:hover { color: var(--brand-2); }
 .latin {
   font-family: "Cairo", sans-serif;
   font-size: .3em;
-  font-weight: 700;
+  font-weight: 900;
   letter-spacing: .35em;
-  color: var(--muted);
+  color: var(--brand);
   margin-top: .2em;
 }
 .logo .dot { color: var(--accent); }
