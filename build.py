@@ -136,7 +136,7 @@ def page(title, content, section=None):
   <span id="ar-date">{date.today().strftime("%Y-%m-%d")}</span>
 </div></div>
 <header class="masthead"><div class="inner">
-  <h1 class="brand"><a class="logo" href="/">{LOGO_MARK}<span class="wordmark">{SITE_NAME}<span class="dot">.</span><small class="latin">SADAA ALARZ</small></span></a></h1>
+  <h1 class="brand"><a class="logo" href="/"><span class="wordmark">{SITE_NAME}<span class="dot">.</span><small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
   <p class="tagline">{TAGLINE}</p>
 </div></header>
 <nav class="sections"><div class="inner">{nav}<a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>

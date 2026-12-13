@@ -34,10 +34,10 @@ a:hover { color: var(--brand-2); }
 /* Masthead */
 .masthead { background: var(--paper); }
 .masthead .inner {
-  max-width: 1180px; margin: 0 auto; padding: 1.4rem 1rem 1rem;
-  display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  max-width: 1180px; margin: 0 auto; padding: 1.6rem 1rem 1rem;
+  text-align: center;
 }
-.brand { margin: 0; }
+.brand { margin: 0 0 .3rem; }
 .logo {
   display: inline-flex;
   align-items: center;
@@ -60,22 +60,21 @@ a:hover { color: var(--brand-2); }
   border-radius: 6px;
   box-shadow: 0 2px 8px rgba(0,0,0,.22);
 }
-.wordmark { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.wordmark { display: inline-flex; flex-direction: column; align-items: center; }
 .latin {
   font-family: "Cairo", sans-serif;
-  font-size: .32em;
+  font-size: .3em;
   font-weight: 700;
   letter-spacing: .35em;
   color: var(--muted);
-  margin-top: .15em;
+  margin-top: .2em;
 }
 .logo .dot { color: var(--accent); }
 .tagline {
   font-family: "Cairo", sans-serif;
   font-size: .9rem;
   color: var(--muted);
-  max-width: 340px;
-  text-align: left;
+  margin: 0 auto;
   line-height: 1.7;
 }
 
