@@ -1,12 +1,19 @@
 # TASK — sadaalarz.com
 
-**Statut :** Devin a construit le site lui-même (Claude Code en limite
-hebdomadaire jusqu'au 15 déc.). Si Claude reprend plus tard : vérifier
-`git log`, ne pas refaire ce qui est commité.
+**Statut : LIVE** — https://sadaalarz.com (GitHub Pages + HTTPS)。
 
-**Fait par Devin :** build.py (générateur stdlib), articles placeholders,
-site généré dans docs/, repo GitHub + Pages + CNAME.
+**Fait par Devin :**
+- build.py (générateur stdlib) + 8 placeholders arabes + design presse moderne
+- Page وظائف (depuis `career-agent/data/jobs.db`) + barre live (météo MTL,
+  horloges MTL/Beyrouth). Rafraîchie chaque jour par `run-scan.bat` (7h05).
+- DNS IONOS : A @ → 185.199.108.153 (+parking records désactivés), CNAME
+  www → canadaservcorp-tech.github.io
+- Logo : cèdre plat en SVG (masthead + favicon)
+- Préview secondaire : repo `sadaaalarz-preview` →
+  https://canadaservcorp-tech.github.io/sadaaalarz-preview/ (paths préfixés)
 
-**Reste (Hicham/IONOS) :** DNS sadaalarz.com → GitHub Pages
-(A records 185.199.108-111.153, CNAME www → canadaservcorp-tech.github.io),
-comme rajahammoud.com. HTTPS s'active seul après propagation.
+**Attention :** le domaine réel est `sadaalarz.com` (a×2 après d),
+PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
+
+**Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
+résolveur local peut montrer l'ancien parking jusqu'à ~1h.
