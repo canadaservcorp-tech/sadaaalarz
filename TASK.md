@@ -49,6 +49,6 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
 - Nom : vérifier « Sadaa Alarz » libre dans le registre avant de payer
   (Rechercher une entreprise — gratuit). NB : sadalarz.com (a×1) existe
   déjà — autre orthographe, pas un blocage légal, mais risque de confusion.
-- ATTENTION anonymat : le REQ est public — son nom y apparaîtra comme
-  propriétaire. La colonne المطرقة reste anonyme sur le site, mais
-  légalement le propriétaire est déclaré (requis pour les subventions).
+- Hicham a choisi d'être PUBLIC : « Hicham Zein Eddine » figure sur
+  /masthead/ (éditeur + rédacteur en chef) et comme signature de المطرقة.
+  Page /ethics/ (charte éthique ar/fr/en) ajoutée — requis subventions.
