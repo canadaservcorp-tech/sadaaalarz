@@ -45,6 +45,15 @@ résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 **Blocage actuel :** il faut une entité légale pour le journal — voir
 « Entité légale » ci-dessous.
 
+## Enregistrements officiels — statut
+
+| Organisme | Statut | Détail |
+|---|---|---|
+| **ISSN Canada** | ✅ **Soumis 2026-12-13** | « Sadaa Alarz », serial en ligne, multilingue (ar/fr/en), quotidien, éditeur « Journal Sadaa Alarz », Laval QC. Confirmation → info@sadaalarz.com. Quand l'ISSN arrive : l'ajouter dans le footer du site (« ISSN XXXX-XXXX »). Opérations réduites 24 déc–4 janv. |
+| **BAnQ dépôt légal** | ✅ **Inscription soumise 2026-12-13** | Éditeur « Journal Sadaa Alarz », publications numériques gratuites. Prochaines étapes : recevoir l'accès extranet → signer la licence d'autorisation (gratuites) → déposer les publications. |
+| **REQ — autre nom** | ⏳ Hicham le fait | Ajouter « Journal Sadaa Alarz » comme autre nom sous NEQ 2280629637 (mise à jour courante, gratuite) — via Mon bureau / clicSÉQUR. |
+| QCJO (ARC) | Plus tard | Désignation « organisme journalistique » pour le crédit d'impôt — quand il y aura des journalistes salariés. |
+
 ## Entité légale — à faire (manuel, REQ)
 
 **CHOIX DE HICHAM (2026-12) : entreprise individuelle, il le fait seul.**
