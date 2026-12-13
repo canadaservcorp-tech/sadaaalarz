@@ -37,3 +37,15 @@ diaspora libanaise (surtout au Canada) + lecteurs du Liban.
 - Tout fichier généré partageable va aussi dans `devin\documents\` (voir
   règles globales).
 - Registre : `devin\projects\PROJECTS.md` — mis à jour par Devin.
+
+## المطرقة (daily notes by email — ghost-written)
+
+- Hicham emails **info@sadaalarz.com** → ImprovMX → canada.servcorp Gmail →
+  `matraqa_mail.py` (IMAP) appends the body to `matraqa.md` under `## DATE`.
+- Publishing: `run-scan.bat` (7:05) fetches + rebuilds + pushes; instant =
+  `matraqa-publish.bat`.
+- **Ghost-written**: `matraqa_mail.py` strips signatures — never publish
+  names, companies, phones, links, or signature blocks.
+- Gmail label `info@sadaalarz.com` exists; mail matches `To: *@sadaalarz.com`.
+- `info@sadaalarz.com` sends via Resend (domain verified) — same as other
+  info@ domains.
