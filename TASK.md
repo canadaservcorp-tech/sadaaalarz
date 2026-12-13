@@ -33,10 +33,17 @@ résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
 ## Entité légale — à faire (manuel, REQ)
 
+**CHOIX DE HICHAM (2026-12) : entreprise individuelle, il le fait seul.**
+Pas d'OBNL (besoin de 3 requérants — écarté).
+
 Enregistrer le journal au Registraire des entreprises (registraire-entreprises.gouv.qc.ca) :
-- Option simple : « autre nom » sous la NEQ existante d'Entretien Laval
-  (2280629637) — rapide, ~$50
-- Option propre : nouvelle entreprise individuelle « Sadaa Alarz » ~$75
-- Option OBNL (médias communautaires) : plus lourd mais ouvre les
-  subventions réservées aux OBNL
-Nom vérifié libre dans le registre : voir résultat ci-dessous.
+- **Entreprise individuelle « Journal Sadaa Alarz » — $41, ~10 min, en ligne**
+  → « Produire une déclaration d'immatriculation — personne physique
+  exploitant une entreprise individuelle » (service en ligne REQ).
+- Activité : presse/édition de périodique numérique (SCIAN 511120 ou 519290).
+- Nom : vérifier « Sadaa Alarz » libre dans le registre avant de payer
+  (Rechercher une entreprise — gratuit). NB : sadalarz.com (a×1) existe
+  déjà — autre orthographe, pas un blocage légal, mais risque de confusion.
+- ATTENTION anonymat : le REQ est public — son nom y apparaîtra comme
+  propriétaire. La colonne المطرقة reste anonyme sur le site, mais
+  légalement le propriétaire est déclaré (requis pour les subventions).

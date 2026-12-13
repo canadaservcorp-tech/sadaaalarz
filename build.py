@@ -15,16 +15,96 @@ JOBS_DB = ROOT.parent / "career-agent" / "data" / "jobs.db"
 MATRAQA = ROOT / "matraqa.md"
 
 SECTIONS = {
-    "politics": "سياسة",
-    "society": "مجتمع",
-    "activities": "أنشطة",
-    "lebanese-canada": "لبنانيون في كندا",
-    "lebanon": "لبنان",
-    "opinion": "رأي",
+    "politics": {"ar": "سياسة", "fr": "Politique", "en": "Politics"},
+    "society": {"ar": "مجتمع", "fr": "Société", "en": "Society"},
+    "activities": {"ar": "أنشطة", "fr": "Activités", "en": "Events"},
+    "lebanese-canada": {"ar": "لبنانيون في كندا", "fr": "Libanais au Canada", "en": "Lebanese in Canada"},
+    "lebanon": {"ar": "لبنان", "fr": "Liban", "en": "Lebanon"},
+    "opinion": {"ar": "رأي", "fr": "Opinion", "en": "Opinion"},
 }
 
 SITE_NAME = "صدى الأرز"
-TAGLINE = "صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ"
+
+LANGS = {
+    "ar": {
+        "dir": "rtl", "locale": "ar-LB",
+        "home": "الصفحة الرئيسية",
+        "tagline": "صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ",
+        "matraqa": "المطرقة", "jobs": "وظائف", "about": "عن الصحيفة",
+        "apply": "قدّم الآن",
+        "lead_note": "الخبر الرئيسي في هذا العدد — تابعوا صدى الأرز لتغطية مستقلة لأخبار اللبنانيين في الوطن والمهجر.",
+        "no_arts": "لا مقالات في هذا القسم بعد.",
+        "no_arts_all": "لا مقالات بعد.",
+        "more_in": "المزيد في قسم",
+        "author_default": "صدى الأرز",
+        "jobs_title": "وظائف في كندا",
+        "jobs_note": "فرص عمل محدّثة يوميًا — مخصّصة لأبناء الجالية. للتقديم، اضغط على المسمّى الوظيفي أو «قدّم الآن». المصادر: Guichet-Emplois (Job Bank)، البلديات والمؤسسات العامة في كيبيك.",
+        "jobs_cols": ["الوظيفة", "جهة العمل", "المكان", "الراتب", "التاريخ"],
+        "jobs_empty": "لا وظائف حاليًا — تحديث يومي.",
+        "matraqa_more": "كل ملاحظات المطرقة ←",
+        "matraqa_intro": "ملاحظات يومية في سطور عابرة — نقدٌ حرّ لما يُفسِد مجتمعنا: عاداتٌ بالية، عنصرية، تعصّب، وكلّ استغلالٍ للدين والثقافة. بلا مجاملة، وفي سطورٍ قصيرة.",
+        "matraqa_empty": "لا ملاحظات بعد.",
+        "wx_city": "مونتريال", "clock_cities": ("مونتريال", "بيروت"),
+        "rights": "جميع الحقوق محفوظة",
+        "other_langs": {"fr": "Version française", "en": "English version"},
+    },
+    "fr": {
+        "dir": "ltr", "locale": "fr-CA",
+        "home": "Accueil",
+        "tagline": "Une voix indépendante pour les Libanais d'ici et du Liban — sans parti, sans secte",
+        "matraqa": "المطرقة", "jobs": "Emplois", "about": "À propos",
+        "apply": "Postuler",
+        "lead_note": "La une de cette édition — suivez Sadaa Alarz pour une couverture indépendante des Libanais d'ici et du Liban.",
+        "no_arts": "Aucun article dans cette section pour le moment.",
+        "no_arts_all": "Aucun article pour le moment.",
+        "more_in": "Plus dans la section",
+        "author_default": "Sadaa Alarz",
+        "jobs_title": "Emplois au Canada",
+        "jobs_note": "Offres d'emploi mises à jour quotidiennement — pour la communauté. Pour postuler, cliquez sur le titre ou « Postuler ». Sources : Guichet-Emplois (Job Bank), municipalités et organismes publics du Québec.",
+        "jobs_cols": ["Poste", "Employeur", "Lieu", "Salaire", "Date"],
+        "jobs_empty": "Aucune offre pour le moment — mise à jour quotidienne.",
+        "matraqa_more": "Toutes les notes de المطرقة →",
+        "matraqa_intro": "Notes quotidiennes en quelques lignes — une critique libre de ce qui abîme notre société : vieilles habitudes, racisme, extrémisme, et toute exploitation de la religion et de la culture. Sans ménagement, en lignes courtes.",
+        "matraqa_empty": "Aucune note pour le moment.",
+        "wx_city": "Montréal", "clock_cities": ("Montréal", "Beyrouth"),
+        "rights": "Tous droits réservés",
+        "other_langs": {"ar": "النسخة العربية", "en": "English version"},
+    },
+    "en": {
+        "dir": "ltr", "locale": "en-CA",
+        "home": "Home",
+        "tagline": "An independent voice for Lebanese at home and abroad — non-partisan, non-sectarian",
+        "matraqa": "المطرقة", "jobs": "Jobs", "about": "About",
+        "apply": "Apply now",
+        "lead_note": "This edition's headline — follow Sadaa Alarz for independent coverage of Lebanese at home and abroad.",
+        "no_arts": "No articles in this section yet.",
+        "no_arts_all": "No articles yet.",
+        "more_in": "More in",
+        "author_default": "Sadaa Alarz",
+        "jobs_title": "Jobs in Canada",
+        "jobs_note": "Job postings updated daily — for the community. To apply, click the title or « Apply now ». Sources: Job Bank, Quebec municipalities and public institutions.",
+        "jobs_cols": ["Position", "Employer", "Location", "Salary", "Date"],
+        "jobs_empty": "No postings right now — updated daily.",
+        "matraqa_more": "All المطرقة notes →",
+        "matraqa_intro": "Daily notes in passing lines — a free critique of what corrodes our society: stale habits, racism, extremism, and every exploitation of religion and culture. No flattery, in short lines.",
+        "matraqa_empty": "No notes yet.",
+        "wx_city": "Montreal", "clock_cities": ("Montreal", "Beirut"),
+        "rights": "All rights reserved",
+        "other_langs": {"ar": "النسخة العربية", "fr": "Version française"},
+    },
+}
+
+ABOUT = {
+    "ar": """<p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
+<p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
+<p>للتواصل والمساهمة: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>""",
+    "fr": """<p><strong>Sadaa Alarz</strong> (صدى الأرز) est un journal numérique indépendant consacré aux nouvelles des Libanais d'ici et du Liban, en particulier de la communauté libanaise au Canada.</p>
+<p>Notre ligne éditoriale est non partisane et laïque : nous rapportons les faits avec professionnalisme et ouvrons nos pages à la critique constructive et à la libre opinion, loin des alignements partisans.</p>
+<p>Pour nous joindre ou contribuer : <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>""",
+    "en": """<p><strong>Sadaa Alarz</strong> (صدى الأرز) is an independent online newspaper covering news of Lebanese at home and abroad, especially the Lebanese community in Canada.</p>
+<p>Our editorial line is non-partisan and secular: we report the news professionally and open our pages to constructive criticism and free opinion, away from party alignments.</p>
+<p>To reach us or contribute: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>""",
+}
 
 # Lebanese flag — red/white/red with cedar (الأرز) in the middle band
 _CEDAR_FLAG = """<path fill="#009543" d="M-13 -12 H13 C12 -9 9 -8 7 -7 C10 -6 12 -5 13 -3 C11 -2 8 -2 6 -1 C8 0 10 1 11 3 C9 4 6 3 4 4 C5 5 6 5 7 7 C5 8 3 7 2 7 L2 10 L5 13 H-5 L-2 10 L-2 7 C-3 7 -5 8 -7 7 C-6 5 -5 5 -4 4 C-6 3 -9 4 -11 3 C-10 1 -8 0 -6 -1 C-8 -2 -11 -2 -13 -3 C-12 -5 -10 -6 -7 -7 C-9 -8 -12 -9 -13 -12 Z"/>"""
@@ -37,12 +117,13 @@ FAVICON = f"""data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox
 
 LIVE_JS = """<script>
 (function () {
+  var LOCALE = "__LOCALE__", CITY = "__CITY__", C1 = "__C1__", C2 = "__C2__";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
-    var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
-    var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
-    document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
-    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat("ar-LB", { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
+    var mtl = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
+    var bey = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
+    document.getElementById("clocks").textContent = C1 + " " + mtl + "  |  " + C2 + " " + bey;
+    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat(LOCALE, { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
   }
   tick(); setInterval(tick, 30000);
   var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
@@ -50,11 +131,18 @@ LIVE_JS = """<script>
     .then(function (r) { return r.json(); })
     .then(function (d) {
       var c = d.current;
-      document.getElementById("wx").textContent = "مونتريال " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
+      document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
 })();
 </script>"""
+
+def live_js(lang):
+    L = LANGS[lang]
+    return (LIVE_JS.replace("__LOCALE__", L["locale"])
+                  .replace("__CITY__", L["wx_city"])
+                  .replace("__C1__", L["clock_cities"][0])
+                  .replace("__C2__", L["clock_cities"][1]))
 
 # ---------- tiny front-matter + markdown ----------
 
@@ -114,13 +202,25 @@ def md_to_html(md):
 
 # ---------- pages ----------
 
-def page(title, content, section=None):
+def lang_root(lang):
+    return "/" if lang == "ar" else f"/{lang}/"
+
+def page(title, content, section=None, lang="ar", switch=None):
+    """switch: dict lang->url for the language switcher (default: homepages)."""
+    L = LANGS[lang]
+    root = lang_root(lang)
     nav = "".join(
-        f'<a href="/{slug}/"{" class=\"active\"" if slug == section else ""}>{name}</a>'
-        for slug, name in SECTIONS.items()
+        f'<a href="{root}{slug}/"{" class=\"active\"" if slug == section else ""}>{names[lang]}</a>'
+        for slug, names in SECTIONS.items()
+    )
+    if switch is None:
+        switch = {lg: lang_root(lg) for lg in LANGS}
+    langlinks = "".join(
+        f'<a class="lang{" on" if lg == lang else ""}" href="{u}">{lg.upper()}</a>'
+        for lg, u in switch.items()
     )
     return f"""<!DOCTYPE html>
-<html dir="rtl" lang="ar">
+<html dir="{L['dir']}" lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -134,46 +234,50 @@ def page(title, content, section=None):
 <body>
 <div class="topbar"><div class="inner">
   <span>sadaalarz.com</span>
+  <span class="langswitch">{langlinks}</span>
   <span id="ar-date">{date.today().strftime("%Y-%m-%d")}</span>
 </div></div>
 <header class="masthead"><div class="inner">
-  <h1 class="brand"><a class="logo" href="/"><span class="wordmark">{SITE_NAME}<small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
-  <p class="tagline">{TAGLINE}</p>
+  <h1 class="brand"><a class="logo" href="{root}"><span class="wordmark">{SITE_NAME}<small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
+  <p class="tagline">{L['tagline']}</p>
 </div></header>
-<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>المطرقة</a><a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{" class=\"active\"" if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}about/"{" class=\"active\"" if section == "about" else ""}>{L['about']}</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
 </div></div>
-{LIVE_JS}
+{live_js(lang)}
 <main>
 {content}
 </main>
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
-  <p>{TAGLINE}</p>
-  <p class="fine">© {date.today().year} sadaalarz.com — جميع الحقوق محفوظة</p>
+  <p>{L['tagline']}</p>
+  <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
 </footer>
 </body>
 </html>"""
 
-def card(a, lead=False):
-    sec = SECTIONS.get(a["section"], a["section"])
+def card(a, lead=False, lang="ar"):
+    L = LANGS[lang]
+    root = lang_root(lang)
+    sec = SECTIONS.get(a["section"], {}).get(lang, a["section"])
+    author = a.get("author", L["author_default"])
     if lead:
         return f"""<article class="card lead">
   <div class="lead-body">
-    <a class="sec-tag" href="/{a['section']}/">{sec}</a>
-    <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
+    <a class="sec-tag" href="{root}{a['section']}/">{sec}</a>
+    <h3><a href="{root}a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
     <p class="summary">{html.escape(a.get('summary', ''))}</p>
-    <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
+    <p class="meta">{author} · {a.get('date', '')}</p>
   </div>
-  <div class="lead-side">الخبر الرئيسي في هذا العدد — تابعوا صدى الأرز لتغطية مستقلة لأخبار اللبنانيين في الوطن والمهجر.</div>
+  <div class="lead-side">{L['lead_note']}</div>
 </article>"""
     return f"""<article class="card">
-  <a class="sec-tag" href="/{a['section']}/">{sec}</a>
-  <h3><a href="/a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
+  <a class="sec-tag" href="{root}{a['section']}/">{sec}</a>
+  <h3><a href="{root}a/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
   <p class="summary">{html.escape(a.get('summary', ''))}</p>
-  <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
+  <p class="meta">{author} · {a.get('date', '')}</p>
 </article>"""
 
 def parse_matraqa():
@@ -197,13 +301,17 @@ def parse_matraqa():
     return entries
 
 def main():
-    arts = []
+    # articles/<slug>.md = ar ; <slug>.fr.md / <slug>.en.md = translations
+    versions = {}  # slug -> {lang: meta}
     for f in sorted(ARTICLES.glob("*.md")):
+        stem, lang = f.stem, "ar"
+        for suf in (".fr", ".en"):
+            if stem.endswith(suf):
+                stem, lang = stem[: -len(suf)], suf[1:]
         meta, body = parse_frontmatter(f.read_text(encoding="utf-8"))
-        meta["slug"] = f.stem
+        meta["slug"], meta["lang"] = stem, lang
         meta["body"] = md_to_html(body)
-        arts.append(meta)
-    arts.sort(key=lambda a: a.get("date", ""), reverse=True)
+        versions.setdefault(stem, {})[lang] = meta
 
     for attempt in range(4):  # OneDrive peut verrouiller docs/ quelques secondes
         try:
@@ -225,107 +333,138 @@ def main():
 
     matraqa = parse_matraqa()
 
-    # front page: manchette "المطرقة" + latest article as lead + rest as cards
-    idx = ""
-    if matraqa:
-        latest_date, latest_html = matraqa[0]
-        idx += f"""<aside class="matraqa-box">
-  <div class="matraqa-head"><span class="matraqa-title">المطرقة</span><span class="matraqa-date">{latest_date}</span></div>
-  <div class="matraqa-body">{latest_html}</div>
-  <p class="matraqa-more"><a href="/matraqa/">كل ملاحظات المطرقة ←</a></p>
-</aside>"""
-    if arts:
-        idx += card(arts[0], lead=True) + '<div class="grid">' + "".join(card(a) for a in arts[1:]) + "</div>"
-    else:
-        idx += "<p>لا مقالات بعد.</p>"
-    (OUT / "index.html").write_text(page("الصفحة الرئيسية", idx), encoding="utf-8")
-
-    # المطرقة — chronicle of daily sharp notes
+    # ---- المطرقة (Arabic only — the column stays in Arabic) ----
     d = OUT / "matraqa"
     d.mkdir(exist_ok=True)
-    mbody = """<article class="article matraqa-page">
-<h1>المطرقة</h1>
-<p class="matraqa-intro">ملاحظات يومية في سطور عابرة — نقدٌ حرّ لما يُفسِد مجتمعنا: عاداتٌ بالية، عنصرية، تعصّب، وكلّ استغلالٍ للدين والثقافة. بلا مجاملة، وفي سطورٍ قصيرة.</p>
+    L = LANGS["ar"]
+    mbody = f"""<article class="article matraqa-page">
+<h1>{L['matraqa']}</h1>
+<p class="matraqa-intro">{L['matraqa_intro']}</p>
 """
     if matraqa:
         for mdate, mhtml in matraqa:
             mbody += f'<div class="matraqa-entry"><h3 class="matraqa-entry-date">{mdate}</h3>{mhtml}</div>\n'
     else:
-        mbody += "<p>لا ملاحظات بعد.</p>"
+        mbody += f"<p>{L['matraqa_empty']}</p>"
     mbody += "</article>"
-    (d / "index.html").write_text(page("المطرقة", mbody, section="matraqa"), encoding="utf-8")
+    (d / "index.html").write_text(
+        page(L["matraqa"], mbody, section="matraqa", lang="ar"), encoding="utf-8")
 
-    # section pages
-    for slug, name in SECTIONS.items():
-        d = OUT / slug
-        d.mkdir(exist_ok=True)
-        sel = [a for a in arts if a.get("section") == slug]
-        body = f'<h2 class="section-title">{name}</h2>' + (
-            '<div class="grid">' + "".join(card(a) for a in sel) + "</div>"
-            if sel else "<p>لا مقالات في هذا القسم بعد.</p>")
-        (d / "index.html").write_text(page(name, body, section=slug), encoding="utf-8")
+    # ---- per-language trees: ar at root, fr + en under /fr/ /en/ ----
+    for lang in ("ar", "fr", "en"):
+        L = LANGS[lang]
+        root = lang_root(lang)
+        base = OUT if lang == "ar" else OUT / lang
+        base.mkdir(exist_ok=True)
+        (base / "a").mkdir(exist_ok=True)
+        arts = sorted(
+            (v[lang] for v in versions.values() if lang in v),
+            key=lambda a: a.get("date", ""), reverse=True)
 
-    # article pages
-    for a in arts:
-        sec = SECTIONS.get(a["section"], a["section"])
-        body = f"""<article class="article">
-  <a class="sec-tag" href="/{a['section']}/">{sec}</a>
+        # homepage: matraqa box (ar only) + lead + grid
+        idx = ""
+        if lang == "ar" and matraqa:
+            mdate, mhtml = matraqa[0]
+            idx += f"""<aside class="matraqa-box">
+  <div class="matraqa-head"><span class="matraqa-title">{L['matraqa']}</span><span class="matraqa-date">{mdate}</span></div>
+  <div class="matraqa-body">{mhtml}</div>
+  <p class="matraqa-more"><a href="/matraqa/">{L['matraqa_more']}</a></p>
+</aside>"""
+        if arts:
+            idx += card(arts[0], lead=True, lang=lang) + '<div class="grid">' + "".join(
+                card(a, lang=lang) for a in arts[1:]) + "</div>"
+        else:
+            idx += f"<p>{L['no_arts_all']}</p>"
+        (base / "index.html").write_text(
+            page(L["home"], idx, lang=lang), encoding="utf-8")
+
+        # section pages
+        for slug, names in SECTIONS.items():
+            d = base / slug
+            d.mkdir(exist_ok=True)
+            sel = [a for a in arts if a.get("section") == slug]
+            body = f'<h2 class="section-title">{names[lang]}</h2>' + (
+                '<div class="grid">' + "".join(card(a, lang=lang) for a in sel) + "</div>"
+                if sel else f"<p>{L['no_arts']}</p>")
+            switch = {lg: lang_root(lg) + slug + "/" for lg in LANGS}
+            (d / "index.html").write_text(
+                page(names[lang], body, section=slug, lang=lang, switch=switch),
+                encoding="utf-8")
+
+        # article pages — cross-link translations that exist
+        for a in arts:
+            sec = SECTIONS.get(a["section"], {}).get(lang, a["section"])
+            switch = {}
+            for lg in LANGS:
+                if lg == lang:
+                    switch[lg] = lang_root(lg) + f"a/{a['slug']}.html"
+                elif lg in versions[a["slug"]]:
+                    switch[lg] = lang_root(lg) + f"a/{a['slug']}.html"
+                else:
+                    switch[lg] = lang_root(lg)
+            other = " · ".join(
+                f'<a href="{lang_root(lg)}a/{a["slug"]}.html">{name}</a>'
+                for lg, name in L["other_langs"].items() if lg in versions[a["slug"]])
+            other_html = f'  <p class="lang-note">{other}</p>\n' if other else ""
+            body = f"""<article class="article">
+  <a class="sec-tag" href="{root}{a['section']}/">{sec}</a>
   <h1>{html.escape(a['title'])}</h1>
-  <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
-  <hr>
+  <p class="meta">{a.get('author', L['author_default'])} · {a.get('date', '')}</p>
+{other_html}  <hr>
 {a['body']}
-  <p class="back"><a href="/{a['section']}/">→ المزيد في قسم {sec}</a></p>
+  <p class="back"><a href="{root}{a['section']}/">→ {L['more_in']} {sec}</a></p>
 </article>"""
-        (OUT / "a" / f"{a['slug']}.html").write_text(page(a["title"], body), encoding="utf-8")
+            (base / "a" / f"{a['slug']}.html").write_text(
+                page(a["title"], body, lang=lang, switch=switch), encoding="utf-8")
 
-    # jobs page — latest postings from career-agent jobs.db
-    jobs = []
-    if JOBS_DB.exists():
-        db = sqlite3.connect(str(JOBS_DB))
-        for r in db.execute(
-            "SELECT title, employer, location, url, salary_text, posted "
-            "FROM jobs WHERE url != '' ORDER BY first_seen DESC LIMIT 60"
-        ):
-            jobs.append(r)
-        db.close()
-    d = OUT / "jobs"
-    d.mkdir(exist_ok=True)
-    rows = []
-    seen = set()
-    for title, employer, location, url, salary, posted in jobs:
-        k = (title or "").strip().lower() + "|" + (employer or "").strip().lower()
-        if k in seen:
-            continue
-        seen.add(k)
-        salary = re.sub(r"\s+", " ", salary or "").replace("Salary", "").strip(" :\t")
-        rows.append(f"""<tr>
+        # jobs page
+        d = base / "jobs"
+        d.mkdir(exist_ok=True)
+        jobs = []
+        if JOBS_DB.exists():
+            db = sqlite3.connect(str(JOBS_DB))
+            for r in db.execute(
+                "SELECT title, employer, location, url, salary_text, posted "
+                "FROM jobs WHERE url != '' ORDER BY first_seen DESC LIMIT 60"
+            ):
+                jobs.append(r)
+            db.close()
+        rows, seen = [], set()
+        for title, employer, location, url, salary, posted in jobs:
+            k = (title or "").strip().lower() + "|" + (employer or "").strip().lower()
+            if k in seen:
+                continue
+            seen.add(k)
+            salary = re.sub(r"\s+", " ", salary or "").replace("Salary", "").strip(" :\t")
+            rows.append(f"""<tr>
   <td><a href="{html.escape(url)}" target="_blank" rel="noopener"><strong>{html.escape(title or '')}</strong></a></td>
   <td>{html.escape(employer or '')}</td>
   <td>{html.escape(location or '')}</td>
   <td>{html.escape(salary)}</td>
   <td>{html.escape(posted or '')}</td>
-  <td><a class="apply" href="{html.escape(url)}" target="_blank" rel="noopener">قدّم الآن</a></td>
+  <td><a class="apply" href="{html.escape(url)}" target="_blank" rel="noopener">{L['apply']}</a></td>
 </tr>""")
-    jbody = """<article class="article jobs-page">
-<h1>وظائف في كندا</h1>
-<p class="jobs-note">فرص عمل محدّثة يوميًا — مخصّصة لأبناء الجالية. للتقديم، اضغط على المسمّى الوظيفي أو «قدّم الآن». المصادر: Guichet-Emplois (Job Bank)، البلديات والمؤسسات العامة في كيبيك.</p>
-""" + ("<table class='jobs'><tr><th>الوظيفة</th><th>جهة العمل</th><th>المكان</th><th>الراتب</th><th>التاريخ</th><th></th></tr>" + "".join(rows) + "</table>" if rows else "<p>لا وظائف حاليًا — تحديث يومي.</p>") + "</article>"
-    (d / "index.html").write_text(page("وظائف في كندا", jbody), encoding="utf-8")
+        c = L["jobs_cols"]
+        jbody = f"""<article class="article jobs-page">
+<h1>{L['jobs_title']}</h1>
+<p class="jobs-note">{L['jobs_note']}</p>
+""" + (f"<table class='jobs'><tr><th>{c[0]}</th><th>{c[1]}</th><th>{c[2]}</th><th>{c[3]}</th><th>{c[4]}</th><th></th></tr>" + "".join(rows) + "</table>" if rows else f"<p>{L['jobs_empty']}</p>") + "</article>"
+        (d / "index.html").write_text(
+            page(L["jobs_title"], jbody, section="jobs", lang=lang), encoding="utf-8")
 
-    # about page
-    d = OUT / "about"
-    d.mkdir(exist_ok=True)
-    (d / "index.html").write_text(page("من نحن", """<article class="article">
-<h1>من نحن</h1>
-<p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
-<p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
-<p>للتواصل والمساهمة: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
-</article>"""), encoding="utf-8")
+        # about page
+        d = base / "about"
+        d.mkdir(exist_ok=True)
+        (d / "index.html").write_text(
+            page(L["about"], f'<article class="article"><h1>{L["about"]}</h1>\n{ABOUT[lang]}</article>',
+                 section="about", lang=lang), encoding="utf-8")
+
+    total = sum(len(v) for v in versions.values())
 
     shutil.copy(ROOT / "style.css", OUT / "assets" / "style.css")
     if (ROOT / "flag.jpg").exists():
         shutil.copy(ROOT / "flag.jpg", OUT / "assets" / "flag.jpg")
-    print(f"Built {len(arts)} articles -> docs/")
+    print(f"Built {len(versions)} articles ({total} versions) -> docs/")
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -13,8 +13,12 @@ diaspora libanaise (surtout au Canada) + lecteurs du Liban.
   Amiri, Cairo, Noto Naskh Arabic ou équivalent).
 - Articles : fichiers **Markdown** dans `articles/` avec front-matter YAML
   (title, section, date, author, image, summary). Un script Python `build.py`
-  (stdlib seule, pas de dépendances externes) génère le site dans `site/` :
+  (stdlib seule, pas de dépendances externes) génère le site dans `docs/` :
   `index.html`, une page par section, une page par article.
+- **Trilingue** : `articles/<slug>.md` = arabe (défaut), `<slug>.fr.md` =
+  français, `<slug>.en.md` = anglais. Même slug = traductions liées.
+  Arborescence : arabe à la racine `/`, français sous `/fr/`, anglais sous
+  `/en/` (pages LTR). المطرقة reste en arabe seulement (`/matraqa/`).
 - Les articles d'exemple actuels sont des **placeholders** — Hicham rédigera
   les vrais articles. Publication peu fréquente prévue : le générateur doit
   rester simple, `python build.py` suffit.

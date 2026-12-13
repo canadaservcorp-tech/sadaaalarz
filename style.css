@@ -30,6 +30,15 @@ a:hover { color: var(--brand-2); }
   max-width: 1180px; margin: 0 auto; padding: .35rem 1rem;
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
 }
+.langswitch { display: flex; gap: .15rem; }
+.langswitch .lang {
+  color: #cfe0d8; text-decoration: none; padding: 0 .5rem;
+  border-radius: 3px; font-weight: 600; letter-spacing: .03em;
+}
+.langswitch .lang:hover { background: rgba(255,255,255,.18); color: #fff; }
+.langswitch .lang.on { background: #fff; color: var(--brand); }
+.lang-note { font-size: .82rem; color: var(--ink-soft); margin: .1rem 0 0; }
+.lang-note a { color: var(--brand); }
 
 /* Masthead */
 .masthead { background: var(--paper); }

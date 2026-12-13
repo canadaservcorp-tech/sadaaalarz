@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>من نحن | صدى الأرز</title>
+<title>عن الصحيفة | صدى الأرز</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,25 +13,27 @@
 <body>
 <div class="topbar"><div class="inner">
   <span>sadaalarz.com</span>
+  <span class="langswitch"><a class="lang on" href="/">AR</a><a class="lang" href="/fr/">FR</a><a class="lang" href="/en/">EN</a></span>
   <span id="ar-date">2026-12-13</span>
 </div></div>
 <header class="masthead"><div class="inner">
   <h1 class="brand"><a class="logo" href="/"><span class="wordmark">صدى الأرز<small class="latin">SADAA ALARZ</small></span><img class="mark flag-photo" src="/assets/flag.jpg" alt="العلم اللبناني"></a></h1>
   <p class="tagline">صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ</p>
 </div></header>
-<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/">رأي</a><a href="/matraqa/">المطرقة</a><a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/">رأي</a><a href="/matraqa/">المطرقة</a><a href="/jobs/">وظائف</a><a href="/about/" class="active">عن الصحيفة</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
 </div></div>
 <script>
 (function () {
+  var LOCALE = "ar-LB", CITY = "مونتريال", C1 = "مونتريال", C2 = "بيروت";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
-    var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
-    var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
-    document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
-    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat("ar-LB", { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
+    var mtl = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
+    var bey = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
+    document.getElementById("clocks").textContent = C1 + " " + mtl + "  |  " + C2 + " " + bey;
+    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat(LOCALE, { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
   }
   tick(); setInterval(tick, 30000);
   var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
@@ -39,18 +41,16 @@
     .then(function (r) { return r.json(); })
     .then(function (d) {
       var c = d.current;
-      document.getElementById("wx").textContent = "مونتريال " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
+      document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
 })();
 </script>
 <main>
-<article class="article">
-<h1>من نحن</h1>
+<article class="article"><h1>عن الصحيفة</h1>
 <p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
 <p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
-<p>للتواصل والمساهمة: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
-</article>
+<p>للتواصل والمساهمة: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p></article>
 </main>
 <footer>
   <p class="logo-sm">صدى الأرز</p>

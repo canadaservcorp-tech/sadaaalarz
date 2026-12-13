@@ -13,6 +13,7 @@
 <body>
 <div class="topbar"><div class="inner">
   <span>sadaalarz.com</span>
+  <span class="langswitch"><a class="lang on" href="/opinion/">AR</a><a class="lang" href="/fr/opinion/">FR</a><a class="lang" href="/en/opinion/">EN</a></span>
   <span id="ar-date">2026-12-13</span>
 </div></div>
 <header class="masthead"><div class="inner">
@@ -26,12 +27,13 @@
 </div></div>
 <script>
 (function () {
+  var LOCALE = "ar-LB", CITY = "مونتريال", C1 = "مونتريال", C2 = "بيروت";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
-    var mtl = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
-    var bey = new Intl.DateTimeFormat("ar-LB", Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
-    document.getElementById("clocks").textContent = "مونتريال " + mtl + "  |  بيروت " + bey;
-    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat("ar-LB", { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
+    var mtl = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
+    var bey = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "Asia/Beirut" }, o)).format(new Date());
+    document.getElementById("clocks").textContent = C1 + " " + mtl + "  |  " + C2 + " " + bey;
+    document.getElementById("ar-date").textContent = new Intl.DateTimeFormat(LOCALE, { weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(new Date());
   }
   tick(); setInterval(tick, 30000);
   var W = {0:"☀️",1:"🌤️",2:"⛅",3:"☁️",45:"🌫️",48:"🌫️",51:"🌦️",53:"🌦️",55:"🌦️",61:"🌧️",63:"🌧️",65:"🌧️",71:"🌨️",73:"🌨️",75:"❄️",77:"❄️",80:"🌦️",81:"🌧️",82:"🌧️",85:"🌨️",86:"🌨️",95:"⛈️",96:"⛈️",99:"⛈️"};
@@ -39,7 +41,7 @@
     .then(function (r) { return r.json(); })
     .then(function (d) {
       var c = d.current;
-      document.getElementById("wx").textContent = "مونتريال " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
+      document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
 })();
