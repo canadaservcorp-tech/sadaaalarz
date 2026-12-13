@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build sadaaalarz.com — Arabic newspaper static site. Stdlib only.
+"""Build sadaalarz.com — Arabic newspaper static site. Stdlib only.
 
 Usage: python build.py
 Reads articles/*.md (YAML front-matter + Markdown), writes the site to docs/.
@@ -122,7 +122,7 @@ def page(title, content, section=None):
 </head>
 <body>
 <div class="topbar"><div class="inner">
-  <span>sadaaalarz.com</span>
+  <span>sadaalarz.com</span>
   <span>{date.today().strftime("%Y-%m-%d")}</span>
 </div></div>
 <header class="masthead"><div class="inner">
@@ -141,7 +141,7 @@ def page(title, content, section=None):
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{TAGLINE}</p>
-  <p class="fine">© {date.today().year} sadaaalarz.com — جميع الحقوق محفوظة</p>
+  <p class="fine">© {date.today().year} sadaalarz.com — جميع الحقوق محفوظة</p>
 </footer>
 </body>
 </html>"""
@@ -189,7 +189,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     (OUT / "assets").mkdir(exist_ok=True)
     (OUT / "a").mkdir(exist_ok=True)
-    (OUT / "CNAME").write_text("sadaaalarz.com\n", encoding="utf-8")
+    (OUT / "CNAME").write_text("sadaalarz.com\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
     # front page: latest article as lead + rest as cards
@@ -263,7 +263,7 @@ def main():
 <h1>من نحن</h1>
 <p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
 <p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
-<p>للتواصل والمساهمة: <a href="mailto:info@sadaaalarz.com">info@sadaaalarz.com</a></p>
+<p>للتواصل والمساهمة: <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 </article>"""), encoding="utf-8")
 
     shutil.copy(ROOT / "style.css", OUT / "assets" / "style.css")

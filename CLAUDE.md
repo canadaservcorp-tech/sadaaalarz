@@ -1,4 +1,4 @@
-# sadaaalarz.com — صدى الأرز
+# sadaalarz.com — صدى الأرز
 
 Journal en ligne **arabe (RTL)** de Hicham. Ligne éditoriale : **non-partisan,
 laïque** — critique politique sans affiliation à aucun parti. Public cible :
@@ -7,7 +7,7 @@ diaspora libanaise (surtout au Canada) + lecteurs du Liban.
 ## Stack
 
 - Site **statique** (HTML/CSS/JS vanilla, pas de framework lourd) — hébergé sur
-  GitHub Pages (`canadaservcorp-tech/sadaaalarz`), domaine `sadaaalarz.com`
+  GitHub Pages (`canadaservcorp-tech/sadaaalarz`), domaine `sadaalarz.com`
   (DNS chez IONOS).
 - `dir="rtl" lang="ar"` partout. Police arabe de qualité (Google Fonts :
   Amiri, Cairo, Noto Naskh Arabic ou équivalent).

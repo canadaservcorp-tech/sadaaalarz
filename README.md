@@ -1,4 +1,4 @@
-# صدى الأرز — sadaaalarz.com
+# صدى الأرز — sadaalarz.com
 
 Journal en ligne arabe (RTL), non-partisan et laïque, pour la diaspora
 libanaise (Canada) et le Liban. Site statique généré — hébergé sur GitHub
@@ -30,4 +30,4 @@ summary: ملخّص قصير يظهر في الصفحة الرئيسية
 - `build.py` — générateur (→ `docs/`)
 - `style.css` — copié dans `docs/assets/` par le build
 - `docs/` — **sortie générée, ne pas éditer à la main** ; source Pages = `/docs`
-- `docs/CNAME` — `sadaaalarz.com`
+- `docs/CNAME` — `sadaalarz.com`
