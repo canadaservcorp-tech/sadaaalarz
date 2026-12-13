@@ -94,6 +94,66 @@ LANGS = {
     },
 }
 
+OWNER = {"ar": "هشام زين الدين", "fr": "Hicham Zein Eddine", "en": "Hicham Zein Eddine"}
+
+MASTHEAD = {
+    "ar": "هيئة التحرير", "fr": "Comité de rédaction", "en": "Masthead",
+}
+ETHICS = {
+    "ar": "ميثاق الشرف التحريري", "fr": "Charte éthique", "en": "Editorial Code",
+}
+
+MASTHEAD_BODY = {
+    "ar": f"""<p><strong>الناشر ورئيس التحرير:</strong> {OWNER['ar']}</p>
+<p><strong>الصحيفة:</strong> «صدى الأرز» — صحيفة إلكترونية مستقلّة، مونتريال (كيبيك، كندا).</p>
+<p><strong>عمود «المطرقة»:</strong> يوميات نقديّة بقلم {OWNER['ar']}.</p>
+<p><strong>المراسلة والمساهمة:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+<p>الآراء المنشورة في زاوية «رأي» تُعبّر عن كتّابها ولا تُلزم الصحيفة بالضرورة.</p>""",
+    "fr": f"""<p><strong>Éditeur et rédacteur en chef :</strong> {OWNER['fr']}</p>
+<p><strong>Le journal :</strong> « Sadaa Alarz » — journal numérique indépendant, Montréal (Québec, Canada).</p>
+<p><strong>Chronique « المطرقة » :</strong> notes quotidiennes de critique par {OWNER['fr']}.</p>
+<p><strong>Correspondance et contributions :</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+<p>Les opinions publiées dans la section « Opinion » sont celles de leurs auteurs et n'engagent pas nécessairement le journal.</p>""",
+    "en": f"""<p><strong>Publisher and Editor-in-Chief:</strong> {OWNER['en']}</p>
+<p><strong>The newspaper:</strong> «Sadaa Alarz» — independent online newspaper, Montreal (Quebec, Canada).</p>
+<p><strong>«المطرقة» column:</strong> daily critical notes by {OWNER['en']}.</p>
+<p><strong>Correspondence and contributions:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+<p>Opinions published in the «Opinion» section are those of their authors and do not necessarily commit the newspaper.</p>""",
+}
+
+ETHICS_BODY = {
+    "ar": """<p>تلتزم «صدى الأرز» بالمبادئ التالية في كلّ ما تنشر:</p>
+<ul>
+<li><strong>استقلالية كاملة:</strong> لا انتماء حزبيًا ولا طائفيًا ولا تجاريًا. لا نتلقّى توجيهات من أيّ جهة سياسية أو دينية.</li>
+<li><strong>نقدٌ بلا إهانة:</strong> ننتقد الأفكار والمؤسسات والعادات والسياسات — لا الأشخاص ولا الشعوب. الرأي الحادّ جائز، الإساءة ممنوعة.</li>
+<li><strong>الفصل بين الخبر والرأي:</strong> التغطيات الإخبارية تقوم على الوقائع والمصادر؛ الرأي موسومٌ بوصفه رأيًا.</li>
+<li><strong>الدقّة والتصحيح:</strong> إن أخطأنا نصحّح علنًا وبسرعة، مع إشارة واضحة إلى التصحيح في نصّ المادة.</li>
+<li><strong>حقّ الردّ:</strong> لكلّ شخص أو جهة نُقدُها الحقّ في الردّ، وننشر الردود الموضوعية.</li>
+<li><strong>لا خطاب كراهية:</strong> لا ننشر ما يحرّض على العنف أو التمييز ضدّ أيّ جماعة إثنية أو دينية أو ثقافية.</li>
+<li><strong>حماية المصادر:</strong> لا نكشف هوية مصادرنا إلّا بموافقتها أو بأمرٍ قضائي.</li>
+</ul>""",
+    "fr": """<p>« Sadaa Alarz » s'engage à respecter les principes suivants dans toutes ses publications :</p>
+<ul>
+<li><strong>Indépendance totale :</strong> aucune affiliation partisane, confessionnelle ou commerciale. Nous ne recevons de consignes d'aucune entité politique ou religieuse.</li>
+<li><strong>Critique sans insulte :</strong> nous critiquons les idées, les institutions, les habitudes et les politiques — jamais les personnes ni les peuples. L'opinion tranchée est permise, l'insulte interdite.</li>
+<li><strong>Distinction fait/opinion :</strong> nos couvertures reposent sur les faits et les sources ; l'opinion est toujours identifiée comme telle.</li>
+<li><strong>Exactitude et correction :</strong> si nous nous trompons, nous corrigeons publiquement et rapidement, avec une mention claire dans le texte.</li>
+<li><strong>Droit de réponse :</strong> toute personne ou entité critiquée a le droit de répondre ; nous publions les réponses de fond.</li>
+<li><strong>Aucun discours haineux :</strong> nous ne publions rien qui incite à la violence ou à la discrimination envers un groupe ethnique, religieux ou culturel.</li>
+<li><strong>Protection des sources :</strong> nous ne révélons l'identité de nos sources qu'avec leur accord ou sur ordre d'un tribunal.</li>
+</ul>""",
+    "en": """<p>«Sadaa Alarz» commits to the following principles in everything it publishes:</p>
+<ul>
+<li><strong>Full independence:</strong> no partisan, sectarian or commercial affiliation. We take no direction from any political or religious body.</li>
+<li><strong>Criticism without insult:</strong> we criticize ideas, institutions, habits and policies — never persons or peoples. Sharp opinion is allowed; abuse is not.</li>
+<li><strong>Facts vs opinion:</strong> our reporting rests on facts and sources; opinion is always labeled as such.</li>
+<li><strong>Accuracy and correction:</strong> if we err, we correct publicly and promptly, with a clear note in the text.</li>
+<li><strong>Right of reply:</strong> any person or entity we criticize has the right to respond; we publish substantive replies.</li>
+<li><strong>No hate speech:</strong> we publish nothing inciting violence or discrimination against any ethnic, religious or cultural group.</li>
+<li><strong>Source protection:</strong> we do not reveal our sources' identity except with their consent or by court order.</li>
+</ul>""",
+}
+
 ABOUT = {
     "ar": """<p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
 <p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
@@ -253,6 +313,7 @@ def page(title, content, section=None, lang="ar", switch=None):
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{L['tagline']}</p>
+  <p class="footlinks"><a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
 </footer>
 </body>
@@ -340,6 +401,7 @@ def main():
     mbody = f"""<article class="article matraqa-page">
 <h1>{L['matraqa']}</h1>
 <p class="matraqa-intro">{L['matraqa_intro']}</p>
+<p class="matraqa-byline">بقلم: {OWNER['ar']}</p>
 """
     if matraqa:
         for mdate, mhtml in matraqa:
@@ -366,7 +428,7 @@ def main():
         if lang == "ar" and matraqa:
             mdate, mhtml = matraqa[0]
             idx += f"""<aside class="matraqa-box">
-  <div class="matraqa-head"><span class="matraqa-title">{L['matraqa']}</span><span class="matraqa-date">{mdate}</span></div>
+  <div class="matraqa-head"><span class="matraqa-title">{L['matraqa']} <small>بقلم: {OWNER['ar']}</small></span><span class="matraqa-date">{mdate}</span></div>
   <div class="matraqa-body">{mhtml}</div>
   <p class="matraqa-more"><a href="/matraqa/">{L['matraqa_more']}</a></p>
 </aside>"""
@@ -458,6 +520,15 @@ def main():
         (d / "index.html").write_text(
             page(L["about"], f'<article class="article"><h1>{L["about"]}</h1>\n{ABOUT[lang]}</article>',
                  section="about", lang=lang), encoding="utf-8")
+
+        # masthead + ethics (grant applications need a named masthead)
+        for name, bodydict in (("masthead", MASTHEAD_BODY), ("ethics", ETHICS_BODY)):
+            d = base / name
+            d.mkdir(exist_ok=True)
+            title = MASTHEAD[lang] if name == "masthead" else ETHICS[lang]
+            (d / "index.html").write_text(
+                page(title, f'<article class="article"><h1>{title}</h1>\n{bodydict[lang]}</article>',
+                     lang=lang), encoding="utf-8")
 
     total = sum(len(v) for v in versions.values())
 
