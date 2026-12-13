@@ -17,3 +17,26 @@ PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
 
 **Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
 résolveur local peut montrer l'ancien parking jusqu'à ~1h.
+
+## Subventions presse — TODO (revoir ~juin 2026)
+
+| Programme | Quand | Pré-requis |
+|---|---|---|
+| Canada Periodical Fund — Aid to Publishers (digital) | intake oct-nov 2027 | 12 mois de publication + revenus $10K/an (ou dépenses édit. $5K — ethnoculturel) + masthead nommé |
+| Local Journalism Initiative (News Media Canada) | printemps 2026 | embauche d'un journaliste, journalisme civique, org. enregistrée |
+| Changing Narratives Fund (via LJI) | AVANT 31 mars 2027 | même — fin du programme le 2027-03-31 |
+| QC aide adaptation numérique presse | appel ~juin 2026 | entreprise de presse établie |
+| Crédit d'impôt QC soutien presse écrite | annuel | journalistes salariés |
+
+**Blocage actuel :** il faut une entité légale pour le journal — voir
+« Entité légale » ci-dessous.
+
+## Entité légale — à faire (manuel, REQ)
+
+Enregistrer le journal au Registraire des entreprises (registraire-entreprises.gouv.qc.ca) :
+- Option simple : « autre nom » sous la NEQ existante d'Entretien Laval
+  (2280629637) — rapide, ~$50
+- Option propre : nouvelle entreprise individuelle « Sadaa Alarz » ~$75
+- Option OBNL (médias communautaires) : plus lourd mais ouvre les
+  subventions réservées aux OBNL
+Nom vérifié libre dans le registre : voir résultat ci-dessous.
