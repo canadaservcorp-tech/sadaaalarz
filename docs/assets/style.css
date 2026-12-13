@@ -1,0 +1,147 @@
+/* صدى الأرز — newspaper style */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #1a1a1a;
+  --paper: #fbf9f4;
+  --accent: #1d5c3f;      /* cedar green */
+  --rule: #d8d2c4;
+  --muted: #6b6558;
+}
+body {
+  font-family: "Noto Naskh Arabic", "Amiri", serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.9;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+/* Masthead */
+.masthead {
+  text-align: center;
+  border-bottom: 3px double var(--ink);
+  padding: 1.2rem 1rem 0;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.dateline {
+  font-family: "Cairo", sans-serif;
+  font-size: .8rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: .5rem;
+  letter-spacing: .05em;
+}
+.logo {
+  font-family: "Amiri", serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  line-height: 1.2;
+  padding: .5rem 0 0;
+}
+.logo a:hover { color: var(--accent); }
+.tagline {
+  font-family: "Cairo", sans-serif;
+  font-size: .95rem;
+  color: var(--muted);
+  padding-bottom: .8rem;
+}
+.sections {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .2rem 1.4rem;
+  border-top: 1px solid var(--ink);
+  padding: .55rem 0;
+  font-family: "Cairo", sans-serif;
+  font-weight: 600;
+  font-size: .95rem;
+}
+.sections a.active, .sections a:hover { color: var(--accent); }
+
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+
+/* Front page */
+.card.lead {
+  border-bottom: 3px double var(--ink);
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+.card.lead h3 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
+.card.lead .summary { max-width: 700px; margin: 0 auto; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1rem;
+}
+.card h3 {
+  font-family: "Amiri", serif;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  margin: .4rem 0;
+}
+.summary { color: var(--muted); font-size: .95rem; }
+.meta {
+  font-family: "Cairo", sans-serif;
+  font-size: .78rem;
+  color: var(--muted);
+  margin-top: .5rem;
+}
+.sec-tag {
+  display: inline-block;
+  font-family: "Cairo", sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 3px;
+  padding: 0 .6rem;
+}
+
+.section-title {
+  font-family: "Amiri", serif;
+  font-size: 2.2rem;
+  border-bottom: 3px double var(--ink);
+  padding-bottom: .4rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Article page */
+.article { max-width: 720px; margin: 0 auto; }
+.article h1 {
+  font-family: "Amiri", serif;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  line-height: 1.5;
+  margin: .8rem 0 .3rem;
+}
+.article h2 { font-size: 1.4rem; margin: 1.4rem 0 .4rem; }
+.article h3 { font-size: 1.15rem; margin: 1.2rem 0 .3rem; }
+.article p { margin: .8rem 0; text-align: justify; }
+.article hr { border: 0; border-top: 1px solid var(--rule); margin: 1rem 0; }
+.article blockquote {
+  border-right: 3px solid var(--accent);
+  padding: .3rem 1rem;
+  margin: 1rem 0;
+  color: var(--muted);
+  font-style: italic;
+}
+.article ul { padding-right: 1.4rem; margin: .8rem 0; }
+.article img { max-width: 100%; height: auto; }
+.back { font-family: "Cairo", sans-serif; font-size: .85rem; }
+
+/* Footer */
+footer {
+  border-top: 3px double var(--ink);
+  text-align: center;
+  padding: 1.5rem 1rem 2.5rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+.logo-sm { font-family: "Amiri", serif; font-size: 1.6rem; color: var(--ink); }
+.fine { font-family: "Cairo", sans-serif; font-size: .75rem; margin-top: .4rem; }
