@@ -106,17 +106,17 @@ ETHICS = {
 MASTHEAD_BODY = {
     "ar": f"""<p><strong>الناشر ورئيس التحرير:</strong> {OWNER['ar']}</p>
 <p><strong>الصحيفة:</strong> «صدى الأرز» — صحيفة إلكترونية مستقلّة، مونتريال (كيبيك، كندا).</p>
-<p><strong>عمود «المطرقة»:</strong> يوميات نقديّة بقلم {OWNER['ar']}.</p>
+<p><strong>عمود «المطرقة»:</strong> يوميات نقديّة بقلم «صدى الأرز».</p>
 <p><strong>المراسلة والمساهمة:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>الآراء المنشورة في زاوية «رأي» تُعبّر عن كتّابها ولا تُلزم الصحيفة بالضرورة.</p>""",
     "fr": f"""<p><strong>Éditeur et rédacteur en chef :</strong> {OWNER['fr']}</p>
 <p><strong>Le journal :</strong> « Sadaa Alarz » — journal numérique indépendant, Montréal (Québec, Canada).</p>
-<p><strong>Chronique « المطرقة » :</strong> notes quotidiennes de critique par {OWNER['fr']}.</p>
+<p><strong>Chronique « المطرقة » :</strong> notes quotidiennes de critique par « Sadaa Alarz ».</p>
 <p><strong>Correspondance et contributions :</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>Les opinions publiées dans la section « Opinion » sont celles de leurs auteurs et n'engagent pas nécessairement le journal.</p>""",
     "en": f"""<p><strong>Publisher and Editor-in-Chief:</strong> {OWNER['en']}</p>
 <p><strong>The newspaper:</strong> «Sadaa Alarz» — independent online newspaper, Montreal (Quebec, Canada).</p>
-<p><strong>«المطرقة» column:</strong> daily critical notes by {OWNER['en']}.</p>
+<p><strong>«المطرقة» column:</strong> daily critical notes by «Sadaa Alarz».</p>
 <p><strong>Correspondence and contributions:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>Opinions published in the «Opinion» section are those of their authors and do not necessarily commit the newspaper.</p>""",
 }
@@ -401,7 +401,7 @@ def main():
     mbody = f"""<article class="article matraqa-page">
 <h1>{L['matraqa']}</h1>
 <p class="matraqa-intro">{L['matraqa_intro']}</p>
-<p class="matraqa-byline">بقلم: {OWNER['ar']}</p>
+<p class="matraqa-byline">بقلم: {SITE_NAME}</p>
 """
     if matraqa:
         for mdate, mhtml in matraqa:
@@ -428,7 +428,7 @@ def main():
         if lang == "ar" and matraqa:
             mdate, mhtml = matraqa[0]
             idx += f"""<aside class="matraqa-box">
-  <div class="matraqa-head"><span class="matraqa-title">{L['matraqa']} <small>بقلم: {OWNER['ar']}</small></span><span class="matraqa-date">{mdate}</span></div>
+  <div class="matraqa-head"><span class="matraqa-title">{L['matraqa']} <small>بقلم: {SITE_NAME}</small></span><span class="matraqa-date">{mdate}</span></div>
   <div class="matraqa-body">{mhtml}</div>
   <p class="matraqa-more"><a href="/matraqa/">{L['matraqa_more']}</a></p>
 </aside>"""

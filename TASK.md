@@ -23,6 +23,15 @@ PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
 **Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
 résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
+## Calendrier éditorial
+
+- **Rythme : bi-hebdomadaire** — nouveaux articles toutes les 2 semaines
+- Hicham envoie des suggestions de sujets → Devin rédige des brouillons
+  (ar/fr/en) → Hicham révise et/ou écrit les siens
+- المطرقة : quotidien (matraqa.md ou e-mail → info@sadaalarz.com),
+  signé «صدى الأرز» — Hicham nommé au /masthead/ comme éditeur
+- Le 7:05 AM job republie automatiquement (build + push)
+
 ## Subventions presse — TODO (revoir ~juin 2026)
 
 | Programme | Quand | Pré-requis |
