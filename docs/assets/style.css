@@ -49,7 +49,12 @@ a:hover { color: var(--brand-2); }
   color: var(--brand);
 }
 .logo:hover { color: var(--brand-2); }
-.logo .mark { height: 1.05em; width: auto; }
+.logo .mark {
+  height: .95em;
+  width: auto;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.18);
+}
 .wordmark { display: inline-flex; flex-direction: column; align-items: flex-start; }
 .latin {
   font-family: "Cairo", sans-serif;
