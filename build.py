@@ -12,6 +12,7 @@ ROOT = Path(__file__).parent
 ARTICLES = ROOT / "articles"
 OUT = ROOT / "docs"
 JOBS_DB = ROOT.parent / "career-agent" / "data" / "jobs.db"
+MATRAQA = ROOT / "matraqa.md"
 
 SECTIONS = {
     "politics": "سياسة",
@@ -139,7 +140,7 @@ def page(title, content, section=None):
   <h1 class="brand"><a class="logo" href="/"><span class="wordmark">{SITE_NAME}<span class="dot">.</span><small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
   <p class="tagline">{TAGLINE}</p>
 </div></header>
-<nav class="sections"><div class="inner">{nav}<a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>المطرقة</a><a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
@@ -175,6 +176,26 @@ def card(a, lead=False):
   <p class="meta">{a.get('author', 'صدى الأرز')} · {a.get('date', '')}</p>
 </article>"""
 
+def parse_matraqa():
+    """matraqa.md -> list of (date_str, html) entries, newest first."""
+    if not MATRAQA.exists():
+        return []
+    text = MATRAQA.read_text(encoding="utf-8")
+    entries = []
+    cur_date, cur_lines = None, []
+    for line in text.splitlines():
+        m = re.match(r"^##\s+(\d{4}-\d{2}-\d{2})\s*$", line.strip())
+        if m:
+            if cur_date:
+                entries.append((cur_date, md_to_html("\n".join(cur_lines))))
+            cur_date, cur_lines = m.group(1), []
+        elif cur_date is not None:
+            cur_lines.append(line)
+        # comment lines (# ...) before the first ## are ignored
+    if cur_date:
+        entries.append((cur_date, md_to_html("\n".join(cur_lines))))
+    return entries
+
 def main():
     arts = []
     for f in sorted(ARTICLES.glob("*.md")):
@@ -202,12 +223,37 @@ def main():
     (OUT / "CNAME").write_text("sadaalarz.com\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
-    # front page: latest article as lead + rest as cards
+    matraqa = parse_matraqa()
+
+    # front page: manchette "المطرقة" + latest article as lead + rest as cards
+    idx = ""
+    if matraqa:
+        latest_date, latest_html = matraqa[0]
+        idx += f"""<aside class="matraqa-box">
+  <div class="matraqa-head"><span class="matraqa-title">المطرقة</span><span class="matraqa-date">{latest_date}</span></div>
+  <div class="matraqa-body">{latest_html}</div>
+  <p class="matraqa-more"><a href="/matraqa/">كل ملاحظات المطرقة ←</a></p>
+</aside>"""
     if arts:
-        idx = card(arts[0], lead=True) + '<div class="grid">' + "".join(card(a) for a in arts[1:]) + "</div>"
+        idx += card(arts[0], lead=True) + '<div class="grid">' + "".join(card(a) for a in arts[1:]) + "</div>"
     else:
-        idx = "<p>لا مقالات بعد.</p>"
+        idx += "<p>لا مقالات بعد.</p>"
     (OUT / "index.html").write_text(page("الصفحة الرئيسية", idx), encoding="utf-8")
+
+    # المطرقة — chronicle of daily sharp notes
+    d = OUT / "matraqa"
+    d.mkdir(exist_ok=True)
+    mbody = """<article class="article matraqa-page">
+<h1>المطرقة</h1>
+<p class="matraqa-intro">ملاحظات يومية في سطور عابرة — نقدٌ حرّ لما يُفسِد مجتمعنا: عاداتٌ بالية، عنصرية، تعصّب، وكلّ استغلالٍ للدين والثقافة. بلا مجاملة، وفي سطورٍ قصيرة.</p>
+"""
+    if matraqa:
+        for mdate, mhtml in matraqa:
+            mbody += f'<div class="matraqa-entry"><h3 class="matraqa-entry-date">{mdate}</h3>{mhtml}</div>\n'
+    else:
+        mbody += "<p>لا ملاحظات بعد.</p>"
+    mbody += "</article>"
+    (d / "index.html").write_text(page("المطرقة", mbody, section="matraqa"), encoding="utf-8")
 
     # section pages
     for slug, name in SECTIONS.items():
