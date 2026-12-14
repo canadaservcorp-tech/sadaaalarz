@@ -37,13 +37,21 @@ résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
 ## Calendrier éditorial
 
-- **Rythme : bi-hebdomadaire** — nouveaux articles toutes les 2 semaines
-- Hicham envoie des suggestions de sujets → Devin rédige des brouillons
-  (ar/fr/en) → Hicham révise et/ou écrit les siens
-- المطرقة : quotidien (matraqa.md ou e-mail → info@sadaalarz.com),
-  signé «صدى الأرز» — Hicham nommé au /masthead/ comme éditeur
-- Le 7:05 AM job republie automatiquement (build + push) + poll toutes les
-  15 min pour les notes envoyées par courriel (voir « Fait par Devin »)
+- **Rythme : 2 numéros/mois** — préparation vendredi + samedi (Hicham envoie
+  sujets/articles/nouvelles → Devin rédige/traduit ar-fr-en), **publication
+  le dimanche**. Tout contenu livré avant dimanche matin paraît ce dimanche.
+- المطرقة : quotidien, **Hicham envoie uniquement depuis
+  canada.servcorp@gmail.com** → info@sadaalarz.com (allowlist
+  `matraqa/senders.txt`). Chaque ligne du corps = une ligne publiée.
+  Poll 15 min + job 7h05 + matraqa-publish.bat instant.
+- **Historique** : rien n'est supprimé — /archive/ liste tous les articles
+  par mois ; git + GitHub horodatent chaque publication (preuve pour CPF) ;
+  BAnQ dépôt légal archivera officiellement une fois le compte extranet actif.
+- **Revue de presse** : `press_scan.py` scanne quotidiennement Google News
+  (Liban/diaspora libanaise, presse canadienne) → `press/inbox.md` (file de
+  revue, sources 🇨🇦 en premier) + `press/seen.tsv` (historique complet).
+  Choix → `press/items.tsv` → rendus sur /press/ avec attribution source —
+  titre+lien seulement (droits réservés aux médias originaux).
 
 ## Subventions presse — TODO (revoir ~juin 2026)
 

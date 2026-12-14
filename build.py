@@ -44,6 +44,9 @@ LANGS = {
         "matraqa_more": "كل ملاحظات المطرقة ←",
         "matraqa_intro": "ملاحظات يومية في سطور عابرة — نقدٌ حرّ لما يُفسِد مجتمعنا: عاداتٌ بالية، عنصرية، تعصّب، وكلّ استغلالٍ للدين والثقافة. بلا مجاملة، وفي سطورٍ قصيرة.",
         "matraqa_empty": "لا ملاحظات بعد.",
+        "archive": "الأرشيف", "press": "من الصحافة الكندية",
+        "press_note": "مختارات من تغطية الصحافة الكندية لشؤون لبنان والجالية اللبنانية — ننقل العنوان والرابط فقط، والحقوق محفوظة للمصادر الأصلية.",
+        "press_src": "المصدر",
         "wx_city": "مونتريال", "clock_cities": ("مونتريال", "بيروت"),
         "rights": "جميع الحقوق محفوظة",
         "other_langs": {"fr": "Version française", "en": "English version"},
@@ -66,6 +69,9 @@ LANGS = {
         "matraqa_more": "Toutes les notes de المطرقة →",
         "matraqa_intro": "Notes quotidiennes en quelques lignes — une critique libre de ce qui abîme notre société : vieilles habitudes, racisme, extrémisme, et toute exploitation de la religion et de la culture. Sans ménagement, en lignes courtes.",
         "matraqa_empty": "Aucune note pour le moment.",
+        "archive": "Archives", "press": "Revue de presse",
+        "press_note": "Sélection de la couverture du Liban et de la diaspora libanaise par la presse canadienne — titre et lien seulement, droits réservés aux sources originales.",
+        "press_src": "Source",
         "wx_city": "Montréal", "clock_cities": ("Montréal", "Beyrouth"),
         "rights": "Tous droits réservés",
         "other_langs": {"ar": "النسخة العربية", "en": "English version"},
@@ -88,11 +94,37 @@ LANGS = {
         "matraqa_more": "All المطرقة notes →",
         "matraqa_intro": "Daily notes in passing lines — a free critique of what corrodes our society: stale habits, racism, extremism, and every exploitation of religion and culture. No flattery, in short lines.",
         "matraqa_empty": "No notes yet.",
+        "archive": "Archive", "press": "Canadian press review",
+        "press_note": "Selected Canadian press coverage of Lebanon and the Lebanese diaspora — headlines and links only; rights remain with the original outlets.",
+        "press_src": "Source",
         "wx_city": "Montreal", "clock_cities": ("Montreal", "Beirut"),
         "rights": "All rights reserved",
         "other_langs": {"ar": "النسخة العربية", "fr": "Version française"},
     },
 }
+
+MONTHS = {
+    "ar": ["كانون الثاني", "شباط", "آذار", "نيسان", "أيار", "حزيران",
+           "تموز", "آب", "أيلول", "تشرين الأول", "تشرين الثاني", "كانون الأول"],
+    "fr": ["janvier", "février", "mars", "avril", "mai", "juin",
+           "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "en": ["January", "February", "March", "April", "May", "June",
+           "July", "August", "September", "October", "November", "December"],
+}
+
+PRESS_TSV = ROOT / "press" / "items.tsv"
+
+def press_items():
+    """Curated Canadian-press picks: date<TAB>title<TAB>source<TAB>url<TAB>note."""
+    rows = []
+    if PRESS_TSV.exists():
+        for line in PRESS_TSV.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            p = line.split("\t")
+            if len(p) >= 4:
+                rows.append((p[0], p[1], p[2], p[3], p[4] if len(p) > 4 else ""))
+    return sorted(rows, reverse=True)
 
 OWNER = {"ar": "هشام زين الدين", "fr": "Hicham Zein Eddine", "en": "Hicham Zein Eddine"}
 
@@ -381,7 +413,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{L['tagline']}</p>
-  <p class="footlinks"><a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+  <p class="footlinks"><a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
 </footer>
 </body>
@@ -409,6 +441,10 @@ def card(a, lead=False, lang="ar"):
   <p class="meta">{author} · {a.get('date', '')}</p>
 </article>"""
 
+def matraqa_html(lines):
+    """Each non-empty line is its own published note — المطرقة is one-liners."""
+    return "\n".join(f"<p>{md_inline(l.strip())}</p>" for l in lines if l.strip())
+
 def parse_matraqa():
     """matraqa.md -> list of (date_str, html) entries, newest first."""
     if not MATRAQA.exists():
@@ -420,13 +456,13 @@ def parse_matraqa():
         m = re.match(r"^##\s+(\d{4}-\d{2}-\d{2})\s*$", line.strip())
         if m:
             if cur_date:
-                entries.append((cur_date, md_to_html("\n".join(cur_lines))))
+                entries.append((cur_date, matraqa_html(cur_lines)))
             cur_date, cur_lines = m.group(1), []
         elif cur_date is not None:
             cur_lines.append(line)
         # comment lines (# ...) before the first ## are ignored
     if cur_date:
-        entries.append((cur_date, md_to_html("\n".join(cur_lines))))
+        entries.append((cur_date, matraqa_html(cur_lines)))
     return entries
 
 def main():
@@ -626,6 +662,51 @@ def main():
                 page(title, f'<article class="article"><h1>{title}</h1>\n{bodydict[lang]}</article>',
                      lang=lang), encoding="utf-8")
 
+        # archive — every article ever published, grouped by month
+        # (publication history: keeps the record visible + proves track record)
+        d = base / "archive"
+        d.mkdir(exist_ok=True)
+        bymonth = {}
+        for a in arts:
+            bymonth.setdefault(a.get("date", "")[:7], []).append(a)
+        abody = f'<article class="article"><h1>{L["archive"]}</h1>\n'
+        for ym in sorted(bymonth, reverse=True):
+            if not ym:
+                continue
+            y, m = ym.split("-")
+            abody += f'<h3 class="arch-month">{MONTHS[lang][int(m) - 1]} {y}</h3><ul class="arch-list">'
+            for a in bymonth[ym]:
+                sec = SECTIONS.get(a["section"], {}).get(lang, a["section"])
+                abody += (f'<li><span class="arch-date">{a.get("date", "")}</span> '
+                          f'<a href="{root}a/{a["slug"]}.html">{html.escape(a["title"])}</a> '
+                          f'<span class="arch-sec">{sec}</span></li>\n')
+            abody += "</ul>"
+        abody += "</article>"
+        (d / "index.html").write_text(
+            page(L["archive"], abody, lang=lang), encoding="utf-8")
+
+        # press review — curated Canadian-press links (press_scan.py feeds the
+        # inbox; editors copy picks into press/items.tsv)
+        d = base / "press"
+        d.mkdir(exist_ok=True)
+        picks = press_items()
+        pbody = (f'<article class="article"><h1>{L["press"]}</h1>\n'
+                 f'<p class="jobs-note">{L["press_note"]}</p>\n')
+        if picks:
+            pbody += '<ul class="press-list">\n'
+            for pdate, ptitle, psrc, purl, pnote in picks:
+                note = f' <em>— {html.escape(pnote)}</em>' if pnote else ""
+                pbody += (f'<li><span class="arch-date">{pdate}</span> '
+                          f'<a href="{html.escape(purl)}" target="_blank" rel="noopener">'
+                          f'{html.escape(ptitle)}</a> '
+                          f'<span class="arch-sec">{L["press_src"]}: {html.escape(psrc)}</span>{note}</li>\n')
+            pbody += "</ul>"
+        else:
+            pbody += f"<p>{L['no_arts_all']}</p>"
+        pbody += "</article>"
+        (d / "index.html").write_text(
+            page(L["press"], pbody, lang=lang), encoding="utf-8")
+
     total = sum(len(v) for v in versions.values())
 
     # ---- sitemap.xml + robots.txt (SEO) ----
@@ -637,7 +718,7 @@ def main():
         for lg in vers:
             urls.append((lang_root(lg) + "a/" + slug + ".html", vers[lg].get("date")))
     for lg in LANGS:
-        for p in ("", "jobs/", "about/", "masthead/", "ethics/"):
+        for p in ("", "jobs/", "about/", "masthead/", "ethics/", "archive/", "press/"):
             urls.append((lang_root(lg) + p, None))
     urls.append(("/matraqa/", None))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',

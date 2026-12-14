@@ -369,3 +369,11 @@ footer .footlinks a:hover { color: #fff; }
 .matraqa-entry { border-top: 2px solid rgba(238,22,31,.3); padding-top: .6rem; margin-top: 1.6rem; }
 .matraqa-entry-date { color: var(--accent); font-family: "Cairo", sans-serif; font-size: .95rem; margin: 0 0 .4rem; }
 .matraqa-entry p { font-size: 1.12rem; line-height: 2; }
+
+/* archive + press review */
+.arch-month { color: var(--accent); font-family: "Cairo", sans-serif; font-size: 1.05rem; margin: 1.4rem 0 .5rem; border-bottom: 1px solid rgba(238,22,31,.25); padding-bottom: .3rem; }
+.arch-list, .press-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.arch-list li, .press-list li { padding: .45rem 0; border-bottom: 1px dashed rgba(0,0,0,.08); font-size: 1rem; line-height: 1.7; }
+.arch-date { color: var(--muted); font-size: .82rem; font-family: "Cairo", sans-serif; }
+.arch-sec { color: var(--brand); font-size: .78rem; font-family: "Cairo", sans-serif; font-weight: 700; }
+.press-list em { color: var(--muted); font-size: .85rem; }
