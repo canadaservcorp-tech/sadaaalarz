@@ -5,6 +5,11 @@ Reads canada.servcorp@gmail.com via IMAP (app password in outils-ventes/.env).
 Each mail's plain-text body becomes notes under its date's `## YYYY-MM-DD`
 block in matraqa.md. Processed Message-IDs are logged in matraqa/processed.txt.
 Stdlib only. Run before `python build.py` (run-scan.bat does both at 7:05).
+
+Searches [Gmail]/All Mail (not just INBOX): mail Hicham sends to himself
+from the same Gmail never enters INBOX — Gmail dedupes it. Only mail From
+an address in matraqa/senders.txt is published (the column is Hicham's
+voice; reader/official mail to info@ must never leak into it).
 """
 import imaplib, re, sys, email
 from email.utils import parsedate_to_datetime
@@ -13,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 MATRAQA = ROOT / "matraqa.md"
 PROCESSED = ROOT / "matraqa" / "processed.txt"
+SENDERS = ROOT / "matraqa" / "senders.txt"
 ENV = Path(r"C:\Users\hisha\outils-ventes\.env")
 
 IMAP_HOST = "imap.gmail.com"
@@ -106,6 +112,20 @@ def is_target(msg):
     return TARGET in addr
 
 
+def allowed_senders():
+    """Only mail From these addresses may publish — one per line, substring match."""
+    if not SENDERS.exists():
+        return {ACCOUNT.lower()}
+    return {l.strip().lower() for l in
+            SENDERS.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.startswith("#")}
+
+
+def is_allowed_sender(msg, senders):
+    frm = (msg.get("From") or "").lower()
+    return any(s in frm for s in senders)
+
+
 def insert_entries(md, entries):
     """entries: {date: [body1, body2...]} — append to existing date blocks or create."""
     if not md.strip():
@@ -137,31 +157,34 @@ def main():
 
     M = imaplib.IMAP4_SSL(IMAP_HOST)
     M.login(ACCOUNT, pw)
-    M.select("INBOX")
-    _, data = M.search(None, "UNSEEN")
+    senders = allowed_senders()
+    # All Mail catches self-sent mail (Gmail keeps it out of INBOX) and mail
+    # already read elsewhere; processed.txt prevents re-publishing.
+    M.select('"[Gmail]/All Mail"', readonly=True)
+    from datetime import date, timedelta
+    since = (date.today() - timedelta(days=30)).strftime("%d-%b-%Y")
+    _, data = M.search(None, "TO", TARGET, "SINCE", since)
     entries = {}
     new_ids = []
     for num in data[0].split():
-        _, hdr = M.fetch(num, "(BODY.PEEK[HEADER.FIELDS (TO CC DELIVERED-TO X-FORWARDED-TO X-ORIGINAL-TO MESSAGE-ID DATE)])")
+        _, hdr = M.fetch(num, "(BODY.PEEK[HEADER.FIELDS (FROM TO CC DELIVERED-TO X-FORWARDED-TO X-ORIGINAL-TO MESSAGE-ID DATE)])")
         if not hdr or not hdr[0]:
             continue
         msg = email.message_from_bytes(hdr[0][1])
         mid = (msg.get("Message-ID") or f"uid-{num.decode()}").strip()
-        if mid in processed or not is_target(msg):
+        if mid in processed or not is_target(msg) or not is_allowed_sender(msg, senders):
             continue
         _, full = M.fetch(num, "(RFC822)")
         fullmsg = email.message_from_bytes(full[0][1])
         try:
             day = parsedate_to_datetime(fullmsg.get("Date")).date().isoformat()
         except Exception:
-            from datetime import date as d
-            day = d.today().isoformat()
+            day = date.today().isoformat()
         body = clean_body(body_text(fullmsg))
         if not body:
             continue
         entries.setdefault(day, []).append(body)
         new_ids.append(mid)
-        M.store(num, "+FLAGS", "\\Seen")
     M.logout()
 
     if not new_ids:
