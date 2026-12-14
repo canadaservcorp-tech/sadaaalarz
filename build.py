@@ -389,6 +389,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS" href="{root}feed.xml">
 <link rel="icon" href="{FAVICON}">{jsonld_tag}
 </head>
 <body>
@@ -734,8 +735,67 @@ def main():
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     (OUT / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\nSitemap: " + BASE_URL + "/sitemap.xml\n",
+        "User-agent: *\nAllow: /\nSitemap: " + BASE_URL + "/sitemap.xml\n"
+        "Sitemap: " + BASE_URL + "/news-sitemap.xml\n",
         encoding="utf-8")
+
+    # ---- RSS feeds (one per language) + Google News sitemap ----
+    from email.utils import format_datetime
+    from datetime import datetime, timezone, timedelta
+    for lang in LANGS:
+        base = OUT if lang == "ar" else OUT / lang
+        arts = sorted(
+            (v[lang] for v in versions.values() if lang in v),
+            key=lambda a: a.get("date", ""), reverse=True)
+        items = []
+        for a in arts[:60]:
+            u = BASE_URL + lang_root(lang) + "a/" + a["slug"] + ".html"
+            try:
+                dt = datetime.strptime(a.get("date", ""), "%Y-%m-%d").replace(
+                    tzinfo=timezone.utc)
+                pub = format_datetime(dt)
+            except Exception:
+                pub = format_datetime(datetime.now(timezone.utc))
+            items.append(
+                "  <item><title>" + html.escape(a["title"]) + "</title>"
+                "<link>" + u + "</link>"
+                '<guid isPermaLink="true">' + u + "</guid>"
+                "<pubDate>" + pub + "</pubDate>"
+                "<description>" + html.escape(a.get("summary", "")) + "</description>"
+                "</item>")
+        feed = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<rss version="2.0"><channel>'
+                "<title>" + SITE_NAME + " — Sadaa Alarz</title>"
+                "<link>" + BASE_URL + lang_root(lang) + "</link>"
+                "<description>" + html.escape(LANGS[lang]["tagline"]) + "</description>"
+                "<language>" + lang + "</language>"
+                "<lastBuildDate>" + format_datetime(datetime.now(timezone.utc)) + "</lastBuildDate>"
+                + "\n".join(items) + "</channel></rss>")
+        (base / "feed.xml").write_text(feed, encoding="utf-8")
+
+    # Google News sitemap — only articles from the last 48h
+    cutoff = date.today() - timedelta(days=2)
+    ns = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
+    for slug, vers in versions.items():
+        for lg, meta in vers.items():
+            try:
+                pub_d = datetime.strptime(meta.get("date", ""), "%Y-%m-%d").date()
+            except Exception:
+                continue
+            if pub_d < cutoff:
+                continue
+            ns.append("  <url>")
+            ns.append(f"    <loc>{BASE_URL}{lang_root(lg)}a/{slug}.html</loc>")
+            ns.append("    <news:news>")
+            ns.append('      <news:publication><news:name>Sadaa Alarz</news:name>'
+                      f"<news:language>{lg}</news:language></news:publication>")
+            ns.append(f"      <news:publication_date>{pub_d.isoformat()}</news:publication_date>")
+            ns.append(f"      <news:title>{html.escape(meta['title'])}</news:title>")
+            ns.append("    </news:news>")
+            ns.append("  </url>")
+    ns.append("</urlset>")
+    (OUT / "news-sitemap.xml").write_text("\n".join(ns), encoding="utf-8")
 
     shutil.copy(ROOT / "style.css", OUT / "assets" / "style.css")
     if (ROOT / "flag.jpg").exists():

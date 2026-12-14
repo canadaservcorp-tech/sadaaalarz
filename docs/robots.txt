@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://sadaalarz.com/sitemap.xml
+Sitemap: https://sadaalarz.com/news-sitemap.xml
