@@ -16,6 +16,18 @@
 - Logo : cèdre plat en SVG (masthead + favicon)
 - Préview secondaire : repo `sadaaalarz-preview` →
   https://canadaservcorp-tech.github.io/sadaaalarz-preview/ (paths préfixés)
+- **SEO** : sitemap.xml + robots.txt + hreflang ar/fr/en/x-default + canonicals
+  + JSON-LD (Newspaper accueil, NewsArticle articles) + meta/OG/Twitter/geo.
+  Reste à faire : Search Console + GA4 + Google News (login Google de Hicham).
+- **Pubs** : liste `ADS` dans build.py — rails sticky gauche/droite sur
+  l'accueil (Bouclier Radon + Atelier Sur Mesure actuellement), label
+  إعلان/Publicité, rel="sponsored". Vendre un slot = ajouter une entrée.
+- **المطرقة quasi-instant** : Task Scheduler `sadaaalarz-matraqa-poll` toutes
+  les 15 min → matraqa-poll.bat (fetch IMAP ; build+push seulement si nouveau
+  courriel — matraqa_mail.py exit 42). matraqa-publish.bat = instant manuel.
+- **Prêt pour agents Claude** : .claude/settings.json autorise
+  `python *`/`git *`/`pip *` (y compris push) ; deny garde `.env`, `gh`, `curl`.
+  Playbook complet dans CLAUDE.md (« Pour les agents Claude »).
 
 **Attention :** le domaine réel est `sadaalarz.com` (a×2 après d),
 PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
@@ -30,7 +42,8 @@ résolveur local peut montrer l'ancien parking jusqu'à ~1h.
   (ar/fr/en) → Hicham révise et/ou écrit les siens
 - المطرقة : quotidien (matraqa.md ou e-mail → info@sadaalarz.com),
   signé «صدى الأرز» — Hicham nommé au /masthead/ comme éditeur
-- Le 7:05 AM job republie automatiquement (build + push)
+- Le 7:05 AM job republie automatiquement (build + push) + poll toutes les
+  15 min pour les notes envoyées par courriel (voir « Fait par Devin »)
 
 ## Subventions presse — TODO (revoir ~juin 2026)
 
@@ -67,6 +80,7 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
 - Nom : vérifier « Sadaa Alarz » libre dans le registre avant de payer
   (Rechercher une entreprise — gratuit). NB : sadalarz.com (a×1) existe
   déjà — autre orthographe, pas un blocage légal, mais risque de confusion.
-- Hicham a choisi d'être PUBLIC : « Hicham Zein Eddine » figure sur
-  /masthead/ (éditeur + rédacteur en chef) et comme signature de المطرقة.
-  Page /ethics/ (charte éthique ar/fr/en) ajoutée — requis subventions.
+- Hicham est PUBLIC au /masthead/ (« Hicham Zein Eddine », éditeur +
+  rédacteur en chef — requis CPF). MAIS المطرقة est signée «صدى الأرز»
+  (décision de Hicham : la colonne s'attribue au journal, pas à lui).
+- Page /ethics/ (charte éthique ar/fr/en) ajoutée — requis subventions.
