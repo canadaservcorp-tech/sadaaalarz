@@ -12,7 +12,7 @@ stay with the original outlets.
 
 Stdlib only. Run daily (run-scan.bat calls it after build inputs change).
 """
-import re, sys, html, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import re, sys, html, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -25,6 +25,7 @@ INBOX = PRESS / "inbox.md"         # rolling review queue
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 QUERIES = [
+    # Lebanon + diaspora
     ("en", "Lebanese community Canada"),
     ("en", "Lebanese Montreal"),
     ("en", "Lebanese Canadians"),
@@ -33,6 +34,16 @@ QUERIES = [
     ("fr", "Liban diaspora"),
     ("fr", "communauté libanaise"),
     ("fr", "Liban Montréal"),
+    # Middle East
+    ("en", "Middle East"),
+    ("fr", "Moyen-Orient"),
+    ("fr", "Israël Liban"),
+    ("en", "Syria Lebanon Israel"),
+    # Quebec + Montreal news
+    ("fr", "Québec"),
+    ("en", "Quebec news"),
+    ("fr", "Montréal"),
+    ("en", "Montreal news"),
 ]
 
 CA_SOURCES = {
@@ -81,6 +92,7 @@ def main():
 
     new = []  # (url, day, source, title, is_ca)
     for lang, q in QUERIES:
+        time.sleep(4)  # stay under Google's RSS rate limit
         root = feed(lang, q)
         if root is None:
             continue
