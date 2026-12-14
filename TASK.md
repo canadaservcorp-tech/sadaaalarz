@@ -92,3 +92,24 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
   rédacteur en chef — requis CPF). MAIS المطرقة est signée «صدى الأرز»
   (décision de Hicham : la colonne s'attribue au journal, pas à lui).
 - Page /ethics/ (charte éthique ar/fr/en) ajoutée — requis subventions.
+
+## Feuille de route 6 mois — présence, crédibilité, trafic (déc 2026 → mai 2027)
+
+- **Mois 1 (déc)** : Search Console + GA4 + Google News (login Google de
+  Hicham) ; infolettre live ; page Facebook + canal WhatsApp créés ;
+  REQ autre nom ; éditions du dimanche + المطرقة quotidien en continu.
+- **Mois 2 (janv)** : routine FB/WhatsApp hebdo ; inscriptions annuaires
+  (Mondo Times, w3newspapers, ABYZ) ; demande NEPMCC envoyée ; Google
+  Business Profile « Journal Sadaa Alarz ».
+- **Mois 3 (févr)** : backlinks (orgs libanaises, échanges réciproques) ;
+  republications The Conversation (CC) pour combler les trous ;
+  auto-évaluation JTI (badge confiance) ; premier bilan GA4 → orienter
+  le contenu vers ce qui est lu.
+- **Mois 4 (mars)** : ISSN dans le footer ; dépôts BAnQ dès l'extranet
+  actif ; **Changing Narratives Fund avant le 31 mars** si l'entité est
+  enregistrée ; adhésion FPJQ ; démarchage partenariats diaspora.
+- **Mois 5 (avr)** : reportages communautaires locaux (preuve pour CPF) ;
+  poussée abonnés infolettre (chiffre = preuve d'audience) ; contenus
+  saisonniers (Pâques/Ramadan).
+- **Mois 6 (mai)** : préparation appel QC aide numérique (~juin) + LJI ;
+  bilan trafic 6 mois ; archive = preuve de régularité pour les demandes.
