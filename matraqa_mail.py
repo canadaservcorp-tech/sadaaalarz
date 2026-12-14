@@ -174,6 +174,7 @@ def main():
         for mid in new_ids:
             f.write(mid + "\n")
     print(f"Added {len(new_ids)} mail(s) to matraqa.md")
+    sys.exit(42)  # exit code 42 = new mail was added (used by matraqa-poll.bat)
 
 
 if __name__ == "__main__":

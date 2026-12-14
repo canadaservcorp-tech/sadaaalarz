@@ -42,6 +42,28 @@ diaspora libanaise (surtout au Canada) + lecteurs du Liban.
   règles globales).
 - Registre : `devin\projects\PROJECTS.md` — mis à jour par Devin.
 
+## Pour les agents Claude — flux complet autorisé
+
+Tu peux exécuter tout le cycle de publication (allow dans `.claude/settings.json`) :
+
+```bash
+python matraqa_mail.py   # lit info@sadaalarz.com via IMAP -> matraqa.md (exit 42 si nouveau)
+python build.py          # génère docs/ (ar / + fr/ + en/, sitemap, SEO)
+git add -A && git commit -m "..." && git push   # GitHub Pages publie docs/ en ~5 min
+```
+
+- **Articles** : `articles/<slug>.md` (ar), `<slug>.fr.md`, `<slug>.en.md`
+  (même slug = traductions liées). Front-matter : title, section, date,
+  author, summary. Sections : politics | society | activities |
+  lebanese-canada | lebanon | opinion.
+- **المطرقة** : `matraqa.md`, sections `## AAAA-MM-JJ` (récent en haut).
+  Signé « صدى الأرز » — jamais de nom de personne dans la colonne.
+- **Pubs** : liste `ADS` dans `build.py` (rails gauche/droite de l'accueil).
+- **Poll auto** : Task Scheduler `sadaaalarz-matraqa-poll` toutes les 15 min
+  (matraqa-poll.bat). `matraqa-publish.bat` = instant manuel.
+- Ne jamais éditer `docs/` à la main — généré par build.py.
+- Éditorial : non-partisan, laïque, «نقدٌ بلا إهانة» — voir /ethics/.
+
 ## المطرقة (daily notes by email — ghost-written)
 
 - Hicham emails **info@sadaalarz.com** → ImprovMX → canada.servcorp Gmail →

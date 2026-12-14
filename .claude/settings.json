@@ -5,6 +5,8 @@
       "Bash(python3 *)",
       "Bash(git add *)",
       "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
       "Bash(git status)",
       "Bash(git log *)",
       "Bash(git diff *)",
@@ -19,7 +21,6 @@
       "Grep(*)"
     ],
     "deny": [
-      "Bash(git push *)",
       "Bash(gh *)",
       "Bash(curl *)",
       "Read(**/.env)",
