@@ -154,6 +154,44 @@ ETHICS_BODY = {
 </ul>""",
 }
 
+# Sponsored slots — left/right rails on the homepage.
+# To sell a slot later: add an entry here (name, url, tagline per language).
+ADS = [
+    {
+        "key": "bouclier",
+        "name": "Bouclier Radon",
+        "url": "https://bouclier-radon.com",
+        "glyph": "🛡️",
+        "tag": {
+            "ar": "فحص الرادون المعتمد — احمِ منزلك وعائلتك",
+            "fr": "Test de radon certifié — protégez votre maison",
+            "en": "Certified radon testing — protect your home",
+        },
+    },
+    {
+        "key": "atelier",
+        "name": "Atelier Sur Mesure",
+        "url": "https://ateliersurmesure.ca",
+        "glyph": "🪵",
+        "tag": {
+            "ar": "أثاث خشبي مصنوع يدويًا حسب الطلب",
+            "fr": "Meubles en bois faits sur mesure",
+            "en": "Custom-made wooden furniture",
+        },
+    },
+]
+AD_LABEL = {"ar": "إعلان", "fr": "Publicité", "en": "Advertisement"}
+AD_CTA = {"ar": "زوروا الموقع", "fr": "Visiter le site", "en": "Visit site"}
+
+def adbox(ad, lang):
+    return f"""<aside class="adbox">
+  <p class="adlabel">{AD_LABEL[lang]}</p>
+  <p class="adglyph">{ad['glyph']}</p>
+  <p class="adname">{html.escape(ad['name'])}</p>
+  <p class="adtag">{html.escape(ad['tag'][lang])}</p>
+  <a class="adcta" href="{ad['url']}" target="_blank" rel="noopener sponsored">{AD_CTA[lang]}</a>
+</aside>"""
+
 ABOUT = {
     "ar": """<p><strong>صدى الأرز</strong> صحيفة إلكترونية مستقلّة تُعنى بأخبار اللبنانيين في الوطن والمهجر، وبخاصة الجالية اللبنانية في كندا.</p>
 <p>نلتزم بخطّ تحريري لا حزبيّ ولا طائفيّ: ننقل الخبر بمهنية، ونفتح صفحاتنا للنقد البنّاء والرأي الحرّ بعيدًا عن اصطفافات الأحزاب.</p>
@@ -437,6 +475,11 @@ def main():
                 card(a, lang=lang) for a in arts[1:]) + "</div>"
         else:
             idx += f"<p>{L['no_arts_all']}</p>"
+        idx = f"""<div class="with-ads">
+  <aside class="adrail">{adbox(ADS[0], lang)}</aside>
+  <div class="maincol">{idx}</div>
+  <aside class="adrail">{adbox(ADS[1], lang)}</aside>
+</div>"""
         (base / "index.html").write_text(
             page(L["home"], idx, lang=lang), encoding="utf-8")
 

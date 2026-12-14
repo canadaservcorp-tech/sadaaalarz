@@ -264,6 +264,64 @@ a.apply:hover { background: var(--brand-2); }
 .article img { max-width: 100%; height: auto; }
 .back { font-family: "Cairo", sans-serif; font-size: .85rem; }
 
+/* Sponsored rails — left/right ad slots on the homepage */
+.with-ads {
+  display: grid;
+  grid-template-columns: 175px minmax(0,1fr) 175px;
+  gap: 1.4rem;
+  align-items: start;
+}
+.adrail { position: sticky; top: 1rem; }
+.adbox {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: .9rem .7rem;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,.05);
+}
+.adbox .adlabel {
+  font-family: "Cairo", sans-serif;
+  font-size: .6rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: .45rem;
+  margin-bottom: .7rem;
+}
+.adbox .adglyph { font-size: 1.7rem; margin: 0 0 .3rem; }
+.adbox .adname {
+  font-family: "Cairo", sans-serif;
+  font-weight: 900;
+  font-size: .95rem;
+  color: var(--ink);
+}
+.adbox .adtag {
+  font-family: "Cairo", sans-serif;
+  font-size: .75rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  margin: .4rem 0 .7rem;
+}
+.adbox .adcta {
+  display: inline-block;
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+  font-size: .72rem;
+  background: var(--brand);
+  color: #fff;
+  padding: .28rem .75rem;
+  border-radius: 3px;
+  text-decoration: none;
+}
+.adbox .adcta:hover { background: var(--brand-2); }
+@media (max-width: 900px) {
+  .with-ads { grid-template-columns: 1fr; }
+  .with-ads .maincol { order: -1; }
+  .adrail { position: static; }
+}
+
 /* Footer */
 footer {
   background: var(--brand);
