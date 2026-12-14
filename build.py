@@ -303,7 +303,10 @@ def md_to_html(md):
 def lang_root(lang):
     return "/" if lang == "ar" else f"/{lang}/"
 
-def page(title, content, section=None, lang="ar", switch=None):
+BASE_URL = "https://sadaalarz.com"
+
+def page(title, content, section=None, lang="ar", switch=None, desc=None,
+         canonical=None, og_type="website", jsonld=None):
     """switch: dict lang->url for the language switcher (default: homepages)."""
     L = LANGS[lang]
     root = lang_root(lang)
@@ -317,17 +320,44 @@ def page(title, content, section=None, lang="ar", switch=None):
         f'<a class="lang{" on" if lg == lang else ""}" href="{u}">{lg.upper()}</a>'
         for lg, u in switch.items()
     )
+    desc = desc or L["tagline"]
+    canonical = canonical or (BASE_URL + root)
+    altlang = "".join(
+        f'<link rel="alternate" hreflang="{lg}" href="{BASE_URL}{u}">'
+        for lg, u in switch.items()
+    ) + f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}/">'
+    og_locale = {"ar": "ar_LB", "fr": "fr_CA", "en": "en_CA"}[lang]
+    jsonld_tag = ""
+    if jsonld:
+        import json
+        jsonld_tag = '\n<script type="application/ld+json">' + json.dumps(
+            jsonld, ensure_ascii=False) + "</script>"
     return f"""<!DOCTYPE html>
 <html dir="{L['dir']}" lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} | {SITE_NAME}</title>
+<meta name="description" content="{html.escape(desc)[:160]}">
+<meta name="keywords" content="صدى الأرز, Sadaa Alarz, Lebanese newspaper, journal libanais, جريدة لبنانية, Lebanese community Canada, Libanais au Canada, diaspora libanaise, Montreal, مونتريال">
+<meta name="geo.region" content="CA-QC">
+<meta name="geo.placename" content="Montreal">
+<link rel="canonical" href="{canonical}">
+{altlang}
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="{SITE_NAME} — Sadaa Alarz">
+<meta property="og:title" content="{html.escape(title)} | {SITE_NAME}">
+<meta property="og:description" content="{html.escape(desc)[:200]}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:locale" content="{og_locale}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{html.escape(title)} | {SITE_NAME}">
+<meta name="twitter:description" content="{html.escape(desc)[:200]}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="icon" href="{FAVICON}">
+<link rel="icon" href="{FAVICON}">{jsonld_tag}
 </head>
 <body>
 <div class="topbar"><div class="inner">
@@ -480,8 +510,18 @@ def main():
   <div class="maincol">{idx}</div>
   <aside class="adrail">{adbox(ADS[1], lang)}</aside>
 </div>"""
+        newspaper_ld = {
+            "@context": "https://schema.org", "@type": "Newspaper",
+            "name": SITE_NAME, "alternateName": "Sadaa Alarz",
+            "url": BASE_URL, "inLanguage": ["ar", "fr", "en"],
+            "description": L["tagline"],
+            "publisher": {"@type": "Organization", "name": "Journal Sadaa Alarz",
+                          "email": "info@sadaalarz.com"},
+            "founder": {"@type": "Person", "name": "Hicham Zein Eddine"},
+            "publishingPrinciples": BASE_URL + root + "ethics/",
+        }
         (base / "index.html").write_text(
-            page(L["home"], idx, lang=lang), encoding="utf-8")
+            page(L["home"], idx, lang=lang, jsonld=newspaper_ld), encoding="utf-8")
 
         # section pages
         for slug, names in SECTIONS.items():
@@ -519,8 +559,21 @@ def main():
 {a['body']}
   <p class="back"><a href="{root}{a['section']}/">→ {L['more_in']} {sec}</a></p>
 </article>"""
+            canon = BASE_URL + root + f"a/{a['slug']}.html"
+            art_ld = {
+                "@context": "https://schema.org", "@type": "NewsArticle",
+                "headline": a["title"],
+                "description": a.get("summary", ""),
+                "datePublished": a.get("date", ""),
+                "inLanguage": lang, "articleSection": sec,
+                "author": {"@type": "Organization", "name": a.get("author", L["author_default"])},
+                "publisher": {"@type": "Organization", "name": "Journal Sadaa Alarz"},
+                "mainEntityOfPage": canon,
+            }
             (base / "a" / f"{a['slug']}.html").write_text(
-                page(a["title"], body, lang=lang, switch=switch), encoding="utf-8")
+                page(a["title"], body, lang=lang, switch=switch,
+                     desc=a.get("summary", ""), canonical=canon,
+                     og_type="article", jsonld=art_ld), encoding="utf-8")
 
         # jobs page
         d = base / "jobs"
@@ -574,6 +627,34 @@ def main():
                      lang=lang), encoding="utf-8")
 
     total = sum(len(v) for v in versions.values())
+
+    # ---- sitemap.xml + robots.txt (SEO) ----
+    today = date.today().isoformat()
+    urls = []
+    for slug, names in SECTIONS.items():
+        urls += [(lang_root(lg) + slug + "/", None) for lg in LANGS]
+    for slug, vers in versions.items():
+        for lg in vers:
+            urls.append((lang_root(lg) + "a/" + slug + ".html", vers[lg].get("date")))
+    for lg in LANGS:
+        for p in ("", "jobs/", "about/", "masthead/", "ethics/"):
+            urls.append((lang_root(lg) + p, None))
+    urls.append(("/matraqa/", None))
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for u, d in urls:
+        sm.append("  <url>")
+        sm.append(f"    <loc>{BASE_URL}{u}</loc>")
+        if d:
+            sm.append(f"    <lastmod>{d}</lastmod>")
+        else:
+            sm.append(f"    <lastmod>{today}</lastmod>")
+        sm.append("  </url>")
+    sm.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+    (OUT / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\nSitemap: " + BASE_URL + "/sitemap.xml\n",
+        encoding="utf-8")
 
     shutil.copy(ROOT / "style.css", OUT / "assets" / "style.css")
     if (ROOT / "flag.jpg").exists():
