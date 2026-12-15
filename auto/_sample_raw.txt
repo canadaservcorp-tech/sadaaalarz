@@ -1,0 +1,41 @@
+===SLUG===
+montreal-college-student-deportation
+
+===AR===
+title: طالب في كلية مونتريال سيواجه الترحيل
+section: lebanese-canada
+summary: بحسب Yahoo News Canada، قررت السلطات الكندية ترحيل طالب في كلية مونتريال.
+---
+أعلنت Yahoo News Canada أن طالباً في كلية بمونتريال سيتم ترحيله من كندا.
+
+لم تحدد المصادر المتاحة التفاصيل الكاملة بشأن هوية الطالب أو الأسباب المحددة للقرار.
+
+بحسب التقرير، تتعلق القضية بإجراءات الهجرة والترحيل التي تتخذها السلطات الكندية.
+
+لم يتم الإعلان عن موعد محدد لتنفيذ قرار الترحيل في التقرير المتاح.
+
+===FR===
+title: Un étudiant du collège de Montréal sera expulsé
+section: lebanese-canada
+summary: Selon Yahoo News Canada, les autorités canadiennes ont décidé d'expulser un étudiant du collège de Montréal.
+---
+Yahoo News Canada a annoncé qu'un étudiant dans un collège de Montréal sera expulsé du Canada.
+
+Le rapport n'a pas fourni de détails complets sur l'identité de l'étudiant ou les raisons spécifiques de cette décision.
+
+Selon le rapport, l'affaire concerne les procédures d'immigration et d'expulsion mises en œuvre par les autorités canadiennes.
+
+Aucune date précise pour l'exécution de la décision d'expulsion n'a été annoncée dans le rapport disponible.
+
+===EN===
+title: Montreal College Student to Be Deported
+section: lebanese-canada
+summary: According to Yahoo News Canada, Canadian authorities have decided to deport a college student from Montreal.
+---
+Yahoo News Canada reported that a student at a college in Montreal will be deported from Canada.
+
+The report did not provide full details regarding the student's identity or the specific reasons for the decision.
+
+According to the report, the matter involves immigration and deportation procedures carried out by Canadian authorities.
+
+No specific date for the execution of the deportation decision was announced in the available report.

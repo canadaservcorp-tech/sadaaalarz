@@ -1,13 +1,37 @@
 @echo off
-REM Daily 6:00 AM Montreal edition: scan press -> generate 7 articles -> publish
-set PY="C:\Users\hisha\AppData\Local\Programs\Python\Python312\python.exe"
-set LOG=%~dp0auto-articles.log
-cd /d "%~dp0"
-echo === %date% %time% === >> %LOG%
-%PY% press_scan.py >> %LOG% 2>&1
-%PY% auto_articles.py >> %LOG% 2>&1
-%PY% build.py >> %LOG% 2>&1
-git add articles/ docs/ auto/ >> %LOG% 2>&1
-git diff --cached --quiet || git commit -m "auto edition %date%" >> %LOG% 2>&1
-git push >> %LOG% 2>&1
+chcp 65001 >nul
+REM Daily 6:00 AM Montreal edition: scan press -> generate articles -> publish
+set "ROOT=%~dp0"
+set "LOG=%ROOT%auto-articles.log"
+cd /d "%ROOT%"
+
+echo ============================================================ >> "%LOG%"
+echo [%DATE% %TIME%] auto-articles run started >> "%LOG%"
+echo ============================================================ >> "%LOG%"
+
+echo [%DATE% %TIME%] step: press_scan.py >> "%LOG%"
+python "%ROOT%press_scan.py" >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] press_scan.py exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] step: auto_articles.py >> "%LOG%"
+python "%ROOT%auto_articles.py" >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] auto_articles.py exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] step: build.py >> "%LOG%"
+python "%ROOT%build.py" >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] build.py exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] step: git add >> "%LOG%"
+git add articles/ docs/ auto/ press/ >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] git add exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] step: git commit >> "%LOG%"
+git diff --cached --quiet || git commit -m "auto: daily edition" >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] git commit exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] step: git push >> "%LOG%"
+git push >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] git push exit=%ERRORLEVEL% >> "%LOG%"
+
+echo [%DATE% %TIME%] auto-articles run finished >> "%LOG%"
 exit /b 0
