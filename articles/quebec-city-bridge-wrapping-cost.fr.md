@@ -3,15 +3,15 @@ title: Ville de Québec - Une petite fortune pour emballer des ponts
 section: society
 date: 2026-12-14
 author: صدى الأرز — متابعة
-summary: Selon La Presse, la Ville de Québec a dépensé une somme importante pour un projet d'emballage de ponts.
+summary: La Ville de Québec a dépensé une somme importante pour un projet d'emballage de ponts.
 ---
 
-Selon La Presse, la Ville de Québec a engagé des dépenses importantes pour un projet impliquant l'emballage de ponts dans la ville.
+La Ville de Québec a engagé des dépenses importantes pour un projet impliquant l'emballage de ponts dans la ville.
 
-Les détails précis du montant dépensé et de la portée complète du projet n'ont pas été spécifiés dans les informations disponibles.
+Les détails précis du montant dépensé et de la portée complète du projet n'ont pas été spécifiés.
 
 Le projet s'inscrit dans les travaux d'infrastructure menés par la municipalité de Québec.
 
-Les raisons précises derrière le choix de ce projet et son calendrier de réalisation n'ont pas été communiqués publiquement.
+Les raisons précises derrière le choix de ce projet et son calendrier de réalisation n'ont pas été communiqués publiquement, selon La Presse.
 
 > Source : La Presse

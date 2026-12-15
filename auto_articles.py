@@ -11,10 +11,12 @@ Tracks used URLs in auto/used.tsv so a story is never covered twice.
 Stdlib only.
 """
 
+import os
 import re
 import sys
 import json
 import time
+import shutil
 import subprocess
 import datetime
 from pathlib import Path
@@ -73,6 +75,10 @@ def parse_env_key(env_path: Path):
 
 
 def find_api_key() -> str:
+    env_key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if env_key:
+        log("[env] API key loaded from ANTHROPIC_API_KEY environment variable")
+        return env_key
     # career-agent is a SIBLING repo of sadaaalarz, not a subfolder
     candidates = [
         Path(r"C:\Users\hisha\outils-ventes\.env"),
@@ -84,7 +90,7 @@ def find_api_key() -> str:
         if key:
             log(f"[env] API key loaded from {p}")
             return key
-    raise RuntimeError("ANTHROPIC_API_KEY not found in any known .env path")
+    raise RuntimeError("ANTHROPIC_API_KEY not found in environment or any known .env path")
 
 
 def read_seen_tsv() -> list:
@@ -190,7 +196,8 @@ HARD RULES:
 - Only who / what / when / where facts. The event exactly as reported.
 - NO evaluative adjectives or adverbs (no "brutal", "shocking", "heroic", "widely", etc.).
 - NO analysis, implications, predictions, or opinion.
-- Attribute every claim to the named source (Arabic: قال / أعلن / بحسب + outlet name; French: selon / a annoncé / a déclaré; English: according to / announced / said).
+- Do NOT mention the source outlet anywhere in the title, summary, or opening/middle paragraphs — never start with "According to <source>", "Selon <source>", "بحسب <source>", "<source> published...", or "نشرت <source>...". State the reported subject/facts directly.
+- Mention the source outlet ONLY in the last sentence of the final paragraph as a complete sentence (Arabic: «وذكرت <source> هذه التفاصيل.» or «... بحسب ما أفادت به <source>.»; French: «Ces informations ont été rapportées par <source>.»; English: «These details were reported by <source>.»).
 - If there is a dispute, state each side dryly without favoring one.
 - 4 to 5 short paragraphs per language.
 - Produce Arabic, French, and English versions.
@@ -241,8 +248,9 @@ def call_anthropic(api_key: str, brief: str) -> str:
     tmp_body = AUTO_DIR / "_api_body.json"
     tmp_body.write_text(body_json, encoding="utf-8")
 
+    curl_bin = shutil.which("curl") or "curl.exe"
     cmd = [
-        "curl.exe",
+        curl_bin,
         "-sS",
         "-X", "POST",
         API_URL,

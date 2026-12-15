@@ -57,7 +57,7 @@ Hicham's own signed Sunday column.
    impossible to read as praise OR attack — no wording that makes any reader
    happy or angry about any side.
 3. **No analysis, implications, predictions, conclusions.**
-4. Attribute every claim to its source («قال/أعلن/بحسب» + outlet).
+4. Do not mention the source outlet in the title, summary, or opening paragraphs — place the source attribution in the last sentence of the article.
 5. For conflict/dispute stories: state each side's position in the same dry
    tone — nothing more.
 6. Every article ends with a source-credit line.
