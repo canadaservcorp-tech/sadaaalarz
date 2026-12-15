@@ -1,0 +1,69 @@
+name: Daily Auto-Articles Edition
+
+on:
+  schedule:
+    # 6:00 AM America/Toronto (EST = 11:00 UTC; EDT = 10:00 UTC)
+    # Run at 10:00 and 11:00 UTC and guard on America/Toronto hour == 06
+    - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check 6 AM Montreal time (for scheduled runs)
+        id: tz
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            HOUR=$(TZ="America/Toronto" date +%H)
+            echo "Montreal hour: $HOUR"
+            if [ "$HOUR" != "06" ]; then
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repo
+        if: steps.tz.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        if: steps.tz.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan press, generate articles, and build site
+        if: steps.tz.outputs.run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TZ: America/Toronto
+        run: |
+          python press_scan.py
+          python auto_articles.py
+          python build.py
+
+      - name: Commit and push daily edition
+        if: steps.tz.outputs.run == 'true'
+        run: |
+          git config user.name "sadaaalarz-bot"
+          git config user.email "info@sadaalarz.com"
+          git add articles/ docs/ auto/ press/
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: daily edition $(TZ='America/Toronto' date +%Y-%m-%d)"
+            git pull --rebase --autostash
+            git push
+          else
+            echo "No changes to publish."
+          fi

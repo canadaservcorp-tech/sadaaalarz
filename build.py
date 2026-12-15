@@ -556,6 +556,13 @@ def main():
         meta["body"] = md_to_html(body)
         versions.setdefault(stem, {})[lang] = meta
 
+    saved_jobs = {}
+    if not JOBS_DB.exists():
+        for lg in LANGS:
+            jp = (OUT if lg == "ar" else OUT / lg) / "jobs" / "index.html"
+            if jp.exists():
+                saved_jobs[lg] = jp.read_text(encoding="utf-8")
+
     for attempt in range(4):  # OneDrive peut verrouiller docs/ quelques secondes
         try:
             if OUT.exists():
@@ -689,26 +696,29 @@ def main():
                      desc=a.get("summary", ""), canonical=canon,
                      og_type="article", jsonld=art_ld), encoding="utf-8")
 
-        # jobs page
+        # jobs page (preserve existing generated page if JOBS_DB is unavailable, e.g. in CI)
         d = base / "jobs"
         d.mkdir(exist_ok=True)
-        jobs = []
-        if JOBS_DB.exists():
-            db = sqlite3.connect(str(JOBS_DB))
-            for r in db.execute(
-                "SELECT title, employer, location, url, salary_text, posted "
-                "FROM jobs WHERE url != '' ORDER BY first_seen DESC LIMIT 60"
-            ):
-                jobs.append(r)
-            db.close()
-        rows, seen = [], set()
-        for title, employer, location, url, salary, posted in jobs:
-            k = (title or "").strip().lower() + "|" + (employer or "").strip().lower()
-            if k in seen:
-                continue
-            seen.add(k)
-            salary = re.sub(r"\s+", " ", salary or "").replace("Salary", "").strip(" :\t")
-            rows.append(f"""<tr>
+        if not JOBS_DB.exists() and lang in saved_jobs:
+            (d / "index.html").write_text(saved_jobs[lang], encoding="utf-8")
+        else:
+            jobs = []
+            if JOBS_DB.exists():
+                db = sqlite3.connect(str(JOBS_DB))
+                for r in db.execute(
+                    "SELECT title, employer, location, url, salary_text, posted "
+                    "FROM jobs WHERE url != '' ORDER BY first_seen DESC LIMIT 60"
+                ):
+                    jobs.append(r)
+                db.close()
+            rows, seen = [], set()
+            for title, employer, location, url, salary, posted in jobs:
+                k = (title or "").strip().lower() + "|" + (employer or "").strip().lower()
+                if k in seen:
+                    continue
+                seen.add(k)
+                salary = re.sub(r"\s+", " ", salary or "").replace("Salary", "").strip(" :\t")
+                rows.append(f"""<tr>
   <td><a href="{html.escape(url)}" target="_blank" rel="noopener"><strong>{html.escape(title or '')}</strong></a></td>
   <td>{html.escape(employer or '')}</td>
   <td>{html.escape(location or '')}</td>
@@ -716,13 +726,13 @@ def main():
   <td>{html.escape(posted or '')}</td>
   <td><a class="apply" href="{html.escape(url)}" target="_blank" rel="noopener">{L['apply']}</a></td>
 </tr>""")
-        c = L["jobs_cols"]
-        jbody = f"""<article class="article jobs-page">
+            c = L["jobs_cols"]
+            jbody = f"""<article class="article jobs-page">
 <h1>{L['jobs_title']}</h1>
 <p class="jobs-note">{L['jobs_note']}</p>
 """ + (f"<table class='jobs'><tr><th>{c[0]}</th><th>{c[1]}</th><th>{c[2]}</th><th>{c[3]}</th><th>{c[4]}</th><th></th></tr>" + "".join(rows) + "</table>" if rows else f"<p>{L['jobs_empty']}</p>") + "</article>"
-        (d / "index.html").write_text(
-            page(L["jobs_title"], jbody, section="jobs", lang=lang), encoding="utf-8")
+            (d / "index.html").write_text(
+                page(L["jobs_title"], jbody, section="jobs", lang=lang), encoding="utf-8")
 
         # about page
         d = base / "about"

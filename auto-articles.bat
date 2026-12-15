@@ -9,6 +9,10 @@ echo ============================================================ >> "%LOG%"
 echo [%DATE% %TIME%] auto-articles run started >> "%LOG%"
 echo ============================================================ >> "%LOG%"
 
+echo [%DATE% %TIME%] step: git pull >> "%LOG%"
+git pull --rebase --autostash >> "%LOG%" 2>&1
+echo [%DATE% %TIME%] git pull exit=%ERRORLEVEL% >> "%LOG%"
+
 echo [%DATE% %TIME%] step: press_scan.py >> "%LOG%"
 python "%ROOT%press_scan.py" >> "%LOG%" 2>&1
 echo [%DATE% %TIME%] press_scan.py exit=%ERRORLEVEL% >> "%LOG%"
