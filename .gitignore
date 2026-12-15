@@ -2,3 +2,4 @@ subscribers.txt
 subscribers-processed.txt
 .digest-payload.json
 matraqa-poll.log
+__pycache__/
