@@ -377,3 +377,7 @@ footer .footlinks a:hover { color: #fff; }
 .arch-date { color: var(--muted); font-size: .82rem; font-family: "Cairo", sans-serif; }
 .arch-sec { color: var(--brand); font-size: .78rem; font-family: "Cairo", sans-serif; font-weight: 700; }
 .press-list em { color: var(--muted); font-size: .85rem; }
+
+.dir-cat { font-family: var(--head); font-size: 1.15rem; color: var(--brand); margin: 1.4rem 0 .5rem; padding-bottom: .3rem; border-bottom: 2px solid var(--brand); }
+.livebar #prayer { color: var(--muted); }
+.livebar #fx { color: var(--muted); }

@@ -50,6 +50,13 @@ LANGS = {
         "sub_thanks": "شكرًا — تمّ تسجيل اشتراكك في نشرة «صدى الأرز» الأسبوعية. ستصلك النشرة كل أحد.",
         "press_note": "مختارات من تغطية الصحافة الكندية لشؤون لبنان والجالية اللبنانية — ننقل العنوان والرابط فقط، والحقوق محفوظة للمصادر الأصلية.",
         "press_src": "المصدر",
+        "events": "فعاليات الجالية",
+        "ev_note": "مواعيد ونشاطات الجالية اللبنانية في مونتريال ولافال — لإضافة نشاطكم: info@sadaalarz.com",
+        "ev_when": "الموعد", "ev_where": "المكان", "ev_none": "لا فعاليات معلنة حاليًا — أرسلوا نشاطكم لنشره مجانًا.",
+        "directory": "دليل الجالية",
+        "dir_note": "أبرز مؤسسات ومحلات الجالية اللبنانية في مونتريال ولافال — لإضافة مؤسستكم: info@sadaalarz.com",
+        "fx_label": "دولار كندي ≈", "prayer_next": "الصلاة القادمة:",
+        "p_names": {"Fajr": "الفجر", "Dhuhr": "الظهر", "Asr": "العصر", "Maghrib": "المغرب", "Isha": "العشاء"},
         "wx_city": "مونتريال", "clock_cities": ("مونتريال", "بيروت"),
         "rights": "جميع الحقوق محفوظة",
         "other_langs": {"fr": "Version française", "en": "English version"},
@@ -78,6 +85,13 @@ LANGS = {
         "sub_thanks": "Merci — votre abonnement à l'infolettre hebdomadaire de « Sadaa Alarz » est enregistré. Vous la recevrez chaque dimanche.",
         "press_note": "Sélection de la couverture du Liban et de la diaspora libanaise par la presse canadienne — titre et lien seulement, droits réservés aux sources originales.",
         "press_src": "Source",
+        "events": "Événements",
+        "ev_note": "Activités de la communauté libanaise à Montréal et Laval — pour annoncer votre événement : info@sadaalarz.com",
+        "ev_when": "Date", "ev_where": "Lieu", "ev_none": "Aucun événement annoncé — envoyez le vôtre pour le publier gratuitement.",
+        "directory": "Répertoire",
+        "dir_note": "Institutions et commerces de la communauté libanaise à Montréal et Laval — pour y ajouter votre organisme : info@sadaalarz.com",
+        "fx_label": "1 CAD ≈", "prayer_next": "Prochaine prière :",
+        "p_names": {"Fajr": "Fajr", "Dhuhr": "Dohr", "Asr": "Asr", "Maghrib": "Maghreb", "Isha": "Isha"},
         "wx_city": "Montréal", "clock_cities": ("Montréal", "Beyrouth"),
         "rights": "Tous droits réservés",
         "other_langs": {"ar": "النسخة العربية", "en": "English version"},
@@ -106,6 +120,13 @@ LANGS = {
         "sub_thanks": "Thank you — your subscription to the «Sadaa Alarz» weekly newsletter is registered. It arrives every Sunday.",
         "press_note": "Selected Canadian press coverage of Lebanon and the Lebanese diaspora — headlines and links only; rights remain with the original outlets.",
         "press_src": "Source",
+        "events": "Community events",
+        "ev_note": "Lebanese community events in Montreal and Laval — to announce yours: info@sadaalarz.com",
+        "ev_when": "Date", "ev_where": "Venue", "ev_none": "No events announced — send yours to be listed free.",
+        "directory": "Community directory",
+        "dir_note": "Lebanese community institutions and businesses in Montreal and Laval — to add yours: info@sadaalarz.com",
+        "fx_label": "1 CAD ≈", "prayer_next": "Next prayer:",
+        "p_names": {"Fajr": "Fajr", "Dhuhr": "Dhuhr", "Asr": "Asr", "Maghrib": "Maghrib", "Isha": "Isha"},
         "wx_city": "Montreal", "clock_cities": ("Montreal", "Beirut"),
         "rights": "All rights reserved",
         "other_langs": {"ar": "النسخة العربية", "fr": "Version française"},
@@ -122,6 +143,40 @@ MONTHS = {
 }
 
 PRESS_TSV = ROOT / "press" / "items.tsv"
+EVENTS_TSV = ROOT / "events" / "items.tsv"
+DIR_TSV = ROOT / "directory" / "items.tsv"
+
+DIR_CATS = {
+    "worship": {"ar": "دور عبادة", "fr": "Lieux de culte", "en": "Places of worship"},
+    "org": {"ar": "جمعيات ومؤسسات", "fr": "Associations et organismes", "en": "Associations & organizations"},
+    "food": {"ar": "مطاعم وأطعمة", "fr": "Restaurants et épiceries", "en": "Restaurants & grocery"},
+    "annual": {"ar": "مواعيد سنوية", "fr": "Rendez-vous annuels", "en": "Annual fixtures"},
+}
+
+
+def _read_tsv(path, min_cols):
+    rows = []
+    if not path.exists():
+        return rows
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        while len(parts) < min_cols:
+            parts.append("")
+        rows.append([p.strip() for p in parts[:min_cols]])
+    return rows
+
+
+def events_items():
+    """Community events: date-or-recurring<TAB>title<TAB>place<TAB>url<TAB>note."""
+    return _read_tsv(EVENTS_TSV, 5)
+
+
+def dir_items():
+    """Community directory: category<TAB>name<TAB>area<TAB>detail<TAB>url."""
+    return _read_tsv(DIR_TSV, 5)
+
 
 def press_items():
     """Curated Canadian-press picks: date<TAB>title<TAB>source<TAB>url<TAB>note."""
@@ -273,15 +328,48 @@ LIVE_JS = """<script>
       document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
+  fetch("https://open.er-api.com/v6/latest/CAD")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var v = d && d.rates && d.rates.LBP;
+      if (v) document.getElementById("fx").textContent = FX + " " + Math.round(v).toLocaleString(LOCALE) + " LBP";
+      else document.getElementById("fx").textContent = "";
+    })
+    .catch(function () { document.getElementById("fx").textContent = ""; });
+  fetch("https://api.aladhan.com/v1/timingsByCity?city=Montreal&country=Canada&method=2")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var t = d && d.data && d.data.timings;
+      var el = document.getElementById("prayer");
+      if (!t) { el.textContent = ""; return; }
+      var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), nxt = null;
+      for (var i = 0; i < PORDER.length; i++) {
+        var hm = t[PORDER[i]].split(":");
+        if ((+hm[0]) * 60 + (+hm[1]) > cur) { nxt = PNAMES[PORDER[i]] + " " + t[PORDER[i]]; break; }
+      }
+      if (!nxt) nxt = PNAMES.Fajr + " " + t.Fajr;
+      el.textContent = PNEXT + " " + nxt;
+    })
+    .catch(function () { document.getElementById("prayer").textContent = ""; });
 })();
 </script>"""
 
 def live_js(lang):
+    import json
     L = LANGS[lang]
-    return (LIVE_JS.replace("__LOCALE__", L["locale"])
+    js = (LIVE_JS.replace("__LOCALE__", L["locale"])
                   .replace("__CITY__", L["wx_city"])
                   .replace("__C1__", L["clock_cities"][0])
                   .replace("__C2__", L["clock_cities"][1]))
+    inject = ("var FX = " + _js_str(L["fx_label"]) + ";\n"
+              "  var PNEXT = " + _js_str(L["prayer_next"]) + ";\n"
+              "  var PORDER = [\"Fajr\",\"Dhuhr\",\"Asr\",\"Maghrib\",\"Isha\"];\n"
+              "  var PNAMES = " + json.dumps(L["p_names"], ensure_ascii=False) + ";\n  ")
+    return js.replace("(function () {\n", "(function () {\n  " + inject, 1)
+
+def _js_str(s):
+    import json as _j
+    return _j.dumps(s, ensure_ascii=False)
 
 # ---------- tiny front-matter + markdown ----------
 
@@ -411,10 +499,12 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
   <h1 class="brand"><a class="logo" href="{root}"><span class="wordmark">{SITE_NAME}<small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
   <p class="tagline">{L['tagline']}</p>
 </div></header>
-<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{" class=\"active\"" if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}about/"{" class=\"active\"" if section == "about" else ""}>{L['about']}</a></div></nav>
+<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{" class=\"active\"" if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}events/"{" class=\"active\"" if section == "events" else ""}>{L['events']}</a><a href="{root}about/"{" class=\"active\"" if section == "about" else ""}>{L['about']}</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
+  <span id="fx">…</span>
+  <span id="prayer">…</span>
 </div></div>
 {live_js(lang)}
 <main>
@@ -423,7 +513,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{L['tagline']}</p>
-  <p class="footlinks"><a href="{root}subscribe/">{L['newsletter']}</a> · <a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+  <p class="footlinks"><a href="{root}subscribe/">{L['newsletter']}</a> · <a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}events/">{L['events']}</a> · <a href="{root}directory/">{L['directory']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
 </footer>
 </body>
@@ -717,6 +807,54 @@ def main():
         (d / "index.html").write_text(
             page(L["press"], pbody, lang=lang), encoding="utf-8")
 
+        # community events — events/items.tsv: date<TAB>title<TAB>place<TAB>url<TAB>note
+        d = base / "events"
+        d.mkdir(exist_ok=True)
+        evs = events_items()
+        ebody = (f'<article class="article"><h1>{L["events"]}</h1>\n'
+                 f'<p class="jobs-note">{L["ev_note"]}</p>\n')
+        if evs:
+            ebody += '<ul class="press-list">\n'
+            for edate, etitle, eplace, eurl, enote in evs:
+                ttl = (f'<a href="{html.escape(eurl)}" target="_blank" rel="noopener">'
+                       f'{html.escape(etitle)}</a>' if eurl else html.escape(etitle))
+                en = f' <em>— {html.escape(enote)}</em>' if enote else ""
+                ebody += (f'<li><span class="arch-date">{html.escape(edate)}</span> {ttl}'
+                          f' <span class="arch-sec">{L["ev_where"]}: {html.escape(eplace)}</span>{en}</li>\n')
+            ebody += "</ul>"
+        else:
+            ebody += f"<p>{L['ev_none']}</p>"
+        ebody += "</article>"
+        (d / "index.html").write_text(
+            page(L["events"], ebody, section="events", lang=lang), encoding="utf-8")
+
+        # community directory — directory/items.tsv:
+        # category<TAB>name<TAB>area<TAB>detail<TAB>url
+        d = base / "directory"
+        d.mkdir(exist_ok=True)
+        ents = dir_items()
+        db2 = (f'<article class="article"><h1>{L["directory"]}</h1>\n'
+               f'<p class="jobs-note">{L["dir_note"]}</p>\n')
+        if ents:
+            groups = {}
+            for cat, name, area, detail, url in ents:
+                groups.setdefault(cat, []).append((name, area, detail, url))
+            for cat in DIR_CATS:
+                if cat not in groups:
+                    continue
+                db2 += f'<h2 class="dir-cat">{DIR_CATS[cat][lang]}</h2>\n<ul class="press-list">\n'
+                for name, area, detail, url in groups[cat]:
+                    nm = (f'<a href="{html.escape(url)}" target="_blank" rel="noopener">'
+                          f'{html.escape(name)}</a>' if url else f'<strong>{html.escape(name)}</strong>')
+                    det = f' <em>— {html.escape(detail)}</em>' if detail else ""
+                    db2 += f'<li>{nm} <span class="arch-sec">{html.escape(area)}</span>{det}</li>\n'
+                db2 += "</ul>"
+        else:
+            db2 += f"<p>{L['no_arts_all']}</p>"
+        db2 += "</article>"
+        (d / "index.html").write_text(
+            page(L["directory"], db2, lang=lang), encoding="utf-8")
+
         # newsletter signup — posts to formsubmit -> info@sadaalarz.com,
         # subscribers.py harvests it into subscribers.txt, digest.py mails Sundays
         d = base / "subscribe"
@@ -753,7 +891,8 @@ def main():
         for lg in vers:
             urls.append((lang_root(lg) + "a/" + slug + ".html", vers[lg].get("date")))
     for lg in LANGS:
-        for p in ("", "jobs/", "about/", "masthead/", "ethics/", "archive/", "press/", "subscribe/"):
+        for p in ("", "jobs/", "about/", "masthead/", "ethics/", "archive/", "press/",
+                  "subscribe/", "events/", "directory/"):
             urls.append((lang_root(lg) + p, None))
     urls.append(("/matraqa/", None))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',

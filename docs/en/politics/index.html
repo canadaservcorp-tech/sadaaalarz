@@ -36,14 +36,20 @@
   <h1 class="brand"><a class="logo" href="/en/"><span class="wordmark">صدى الأرز<small class="latin">SADAA ALARZ</small></span><img class="mark flag-photo" src="/assets/flag.jpg" alt="العلم اللبناني"></a></h1>
   <p class="tagline">An independent voice for Lebanese at home and abroad — non-partisan, non-sectarian</p>
 </div></header>
-<nav class="sections"><div class="inner"><a href="/en/politics/" class="active">Politics</a><a href="/en/society/">Society</a><a href="/en/activities/">Events</a><a href="/en/lebanese-canada/">Lebanese in Canada</a><a href="/en/lebanon/">Lebanon</a><a href="/en/opinion/">Opinion</a><a href="/matraqa/">المطرقة</a><a href="/en/jobs/">Jobs</a><a href="/en/about/">About</a></div></nav>
+<nav class="sections"><div class="inner"><a href="/en/politics/" class="active">Politics</a><a href="/en/society/">Society</a><a href="/en/activities/">Events</a><a href="/en/lebanese-canada/">Lebanese in Canada</a><a href="/en/lebanon/">Lebanon</a><a href="/en/opinion/">Opinion</a><a href="/matraqa/">المطرقة</a><a href="/en/jobs/">Jobs</a><a href="/en/events/">Community events</a><a href="/en/about/">About</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
+  <span id="fx">…</span>
+  <span id="prayer">…</span>
 </div></div>
 <script>
 (function () {
-  var LOCALE = "en-CA", CITY = "Montreal", C1 = "Montreal", C2 = "Beirut";
+  var FX = "1 CAD ≈";
+  var PNEXT = "Next prayer:";
+  var PORDER = ["Fajr","Dhuhr","Asr","Maghrib","Isha"];
+  var PNAMES = {"Fajr": "Fajr", "Dhuhr": "Dhuhr", "Asr": "Asr", "Maghrib": "Maghrib", "Isha": "Isha"};
+    var LOCALE = "en-CA", CITY = "Montreal", C1 = "Montreal", C2 = "Beirut";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
     var mtl = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
@@ -60,6 +66,29 @@
       document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
+  fetch("https://open.er-api.com/v6/latest/CAD")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var v = d && d.rates && d.rates.LBP;
+      if (v) document.getElementById("fx").textContent = FX + " " + Math.round(v).toLocaleString(LOCALE) + " LBP";
+      else document.getElementById("fx").textContent = "";
+    })
+    .catch(function () { document.getElementById("fx").textContent = ""; });
+  fetch("https://api.aladhan.com/v1/timingsByCity?city=Montreal&country=Canada&method=2")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var t = d && d.data && d.data.timings;
+      var el = document.getElementById("prayer");
+      if (!t) { el.textContent = ""; return; }
+      var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), nxt = null;
+      for (var i = 0; i < PORDER.length; i++) {
+        var hm = t[PORDER[i]].split(":");
+        if ((+hm[0]) * 60 + (+hm[1]) > cur) { nxt = PNAMES[PORDER[i]] + " " + t[PORDER[i]]; break; }
+      }
+      if (!nxt) nxt = PNAMES.Fajr + " " + t.Fajr;
+      el.textContent = PNEXT + " " + nxt;
+    })
+    .catch(function () { document.getElementById("prayer").textContent = ""; });
 })();
 </script>
 <main>
@@ -83,7 +112,7 @@
 <footer>
   <p class="logo-sm">صدى الأرز</p>
   <p>An independent voice for Lebanese at home and abroad — non-partisan, non-sectarian</p>
-  <p class="footlinks"><a href="/en/subscribe/">Newsletter</a> · <a href="/en/archive/">Archive</a> · <a href="/en/press/">Canadian press review</a> · <a href="/en/masthead/">Masthead</a> · <a href="/en/ethics/">Editorial Code</a> · <a href="/en/about/">About</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+  <p class="footlinks"><a href="/en/subscribe/">Newsletter</a> · <a href="/en/archive/">Archive</a> · <a href="/en/press/">Canadian press review</a> · <a href="/en/events/">Community events</a> · <a href="/en/directory/">Community directory</a> · <a href="/en/masthead/">Masthead</a> · <a href="/en/ethics/">Editorial Code</a> · <a href="/en/about/">About</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© 2026 sadaalarz.com — All rights reserved</p>
 </footer>
 </body>

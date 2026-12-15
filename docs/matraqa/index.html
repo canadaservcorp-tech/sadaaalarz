@@ -36,14 +36,20 @@
   <h1 class="brand"><a class="logo" href="/"><span class="wordmark">صدى الأرز<small class="latin">SADAA ALARZ</small></span><img class="mark flag-photo" src="/assets/flag.jpg" alt="العلم اللبناني"></a></h1>
   <p class="tagline">صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ</p>
 </div></header>
-<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/">رأي</a><a href="/matraqa/" class="active">المطرقة</a><a href="/jobs/">وظائف</a><a href="/about/">عن الصحيفة</a></div></nav>
+<nav class="sections"><div class="inner"><a href="/politics/">سياسة</a><a href="/society/">مجتمع</a><a href="/activities/">أنشطة</a><a href="/lebanese-canada/">لبنانيون في كندا</a><a href="/lebanon/">لبنان</a><a href="/opinion/">رأي</a><a href="/matraqa/" class="active">المطرقة</a><a href="/jobs/">وظائف</a><a href="/events/">فعاليات الجالية</a><a href="/about/">عن الصحيفة</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>
+  <span id="fx">…</span>
+  <span id="prayer">…</span>
 </div></div>
 <script>
 (function () {
-  var LOCALE = "ar-LB", CITY = "مونتريال", C1 = "مونتريال", C2 = "بيروت";
+  var FX = "دولار كندي ≈";
+  var PNEXT = "الصلاة القادمة:";
+  var PORDER = ["Fajr","Dhuhr","Asr","Maghrib","Isha"];
+  var PNAMES = {"Fajr": "الفجر", "Dhuhr": "الظهر", "Asr": "العصر", "Maghrib": "المغرب", "Isha": "العشاء"};
+    var LOCALE = "ar-LB", CITY = "مونتريال", C1 = "مونتريال", C2 = "بيروت";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
     var mtl = new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: "America/Toronto" }, o)).format(new Date());
@@ -60,6 +66,29 @@
       document.getElementById("wx").textContent = CITY + " " + (W[c.weather_code] || "🌡️") + " " + Math.round(c.temperature_2m) + "°";
     })
     .catch(function () { document.getElementById("wx").textContent = ""; });
+  fetch("https://open.er-api.com/v6/latest/CAD")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var v = d && d.rates && d.rates.LBP;
+      if (v) document.getElementById("fx").textContent = FX + " " + Math.round(v).toLocaleString(LOCALE) + " LBP";
+      else document.getElementById("fx").textContent = "";
+    })
+    .catch(function () { document.getElementById("fx").textContent = ""; });
+  fetch("https://api.aladhan.com/v1/timingsByCity?city=Montreal&country=Canada&method=2")
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var t = d && d.data && d.data.timings;
+      var el = document.getElementById("prayer");
+      if (!t) { el.textContent = ""; return; }
+      var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), nxt = null;
+      for (var i = 0; i < PORDER.length; i++) {
+        var hm = t[PORDER[i]].split(":");
+        if ((+hm[0]) * 60 + (+hm[1]) > cur) { nxt = PNAMES[PORDER[i]] + " " + t[PORDER[i]]; break; }
+      }
+      if (!nxt) nxt = PNAMES.Fajr + " " + t.Fajr;
+      el.textContent = PNEXT + " " + nxt;
+    })
+    .catch(function () { document.getElementById("prayer").textContent = ""; });
 })();
 </script>
 <main>
@@ -76,7 +105,7 @@
 <footer>
   <p class="logo-sm">صدى الأرز</p>
   <p>صوتٌ مستقل للبنانيين في الوطن والمهجر — لا حزبيّ ولا طائفيّ</p>
-  <p class="footlinks"><a href="/subscribe/">النشرة البريدية</a> · <a href="/archive/">الأرشيف</a> · <a href="/press/">من الصحافة الكندية</a> · <a href="/masthead/">هيئة التحرير</a> · <a href="/ethics/">ميثاق الشرف التحريري</a> · <a href="/about/">عن الصحيفة</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+  <p class="footlinks"><a href="/subscribe/">النشرة البريدية</a> · <a href="/archive/">الأرشيف</a> · <a href="/press/">من الصحافة الكندية</a> · <a href="/events/">فعاليات الجالية</a> · <a href="/directory/">دليل الجالية</a> · <a href="/masthead/">هيئة التحرير</a> · <a href="/ethics/">ميثاق الشرف التحريري</a> · <a href="/about/">عن الصحيفة</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© 2026 sadaalarz.com — جميع الحقوق محفوظة</p>
 </footer>
 </body>
