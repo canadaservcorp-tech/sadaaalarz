@@ -2,7 +2,7 @@
 title: Les logements « abordables intermédiaires » en forte croissance à Québec
 section: society
 date: 2026-12-15
-author: صدى الأرز — متابعة
+author: Sadaa Alarz — Veille
 summary: La ville de Québec connaît une augmentation des projets de logements abordables intermédiaires.
 ---
 
@@ -16,4 +16,4 @@ Aucun chiffre précis n'a été fourni concernant le nombre de projets ou d'unit
 
 Ces informations ont été rapportées par Radio-Canada.
 
-> Source : Radio-Canada
+> Source : [Radio-Canada](https://news.google.com/rss/articles/CBMimwFBVV95cUxORWlaMHQ5d0U2Ymg5LXRwOGRaT0xhNnVFcW5oaXhZak5hZXRoMFRNWmEycWlYZmtwYjJkdWNnVndUVzBEbW14OVRqRmc4Y2h5dk5uQmJlcThZUFhlVGVzN0dZT2FPMVBwZG9KczJqUHQ5MlRNY09zaVVUZGdtMjBoZkdiOGItSUNIY3ViV1pSdUpnYzZOTUxCRmhmSQ?oc=5)

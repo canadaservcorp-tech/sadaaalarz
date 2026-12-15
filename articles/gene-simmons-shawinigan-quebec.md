@@ -14,4 +14,4 @@ summary: حضر معجبون من مختلف مناطق كيبيك حدثاً ل
 
 وقد تم الإبلاغ عن هذه المعلومات من قبل راديو كندا.
 
-> المصدر: Radio-Canada
+> المصدر: [Radio-Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQkc2VFkzS2Y0N1BZYU8taXF3X18yRzQ5bWh1SXQya3dpMFV3d0FXTXRRRDBLbGgxd2FnMnhIMURoQ3NfanRyVlFMUTZrUnZNeW14c01uQnQ2RThJR3pNZ3VwRUlHZFg2TTVPLUV6clp4R2dfRTZ1SkRZd0JDNWpRYmpyTTRDd3VjdW5Oanhnbw?oc=5)

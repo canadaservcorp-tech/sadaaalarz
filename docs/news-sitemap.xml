@@ -21,7 +21,7 @@
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>مشاة بعمر 80 سنة في حالة حرجة في كيبيك</news:title>
+      <news:title>مسنّ (80 عامًا) في حالة حرجة بعد حادث في كيبيك</news:title>
     </news:news>
   </url>
   <url>
@@ -69,7 +69,7 @@
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>استقالات جماعية في جمعية الحدائق والبراري الكندية في كيبيك تثير تساؤلات حول التلوين الأخضر</news:title>
+      <news:title>استقالات جماعية في جمعية الحدائق والبراري الكندية في كيبيك تثير تساؤلات حول الغسل الأخضر</news:title>
     </news:news>
   </url>
   <url>
@@ -190,30 +190,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-14</news:publication_date>
       <news:title>طالب في كلية مونتريال سيواجه الترحيل</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/paul-martin-lasalle-emard-2003.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>From the Gazette archives, 2003: Paul Martin comes home to LaSalle–Émard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/paul-martin-lasalle-emard-2003.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Des archives de la Gazette, 2003 : Paul Martin rentre à LaSalle–Émard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/paul-martin-lasalle-emard-2003.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>من أرشيف الغازيت 2003: بول مارتن يعود إلى لاسال-إيمار</news:title>
     </news:news>
   </url>
   <url>

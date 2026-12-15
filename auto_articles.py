@@ -34,6 +34,8 @@ BLOCKLIST_SUBSTRINGS = [
     "lebanese forces", "القوات", "sawt beirut", "al mayadeen", "الميادين",
     "new tv", "الجديد",
     "isis", "daesh", "داعش", "beheading", "porn", "nazi", "نازي", "مذبحة",
+    "from the gazette archives", "archives de la gazette",
+    "retour dans nos archives", "look back at", "years ago",
 ]
 
 LOCAL_KEYWORDS = [
@@ -368,21 +370,31 @@ def sanitize_slug(slug: str) -> str:
     return s
 
 
+AUTHORS = {
+    "ar": "صدى الأرز — متابعة",
+    "fr": "Sadaa Alarz — Veille",
+    "en": "Sadaa Alarz — News Desk",
+}
 CREDIT = {"ar": "> المصدر: {s}", "fr": "> Source : {s}", "en": "> Source: {s}"}
+CREDIT_LINK = {"ar": "> المصدر: [{s}]({u})", "fr": "> Source : [{s}]({u})", "en": "> Source: [{s}]({u})"}
 
 
 def write_article_file(path: Path, lang_block: dict, date_str: str,
-                       source: str, lang: str = "ar") -> None:
+                       source: str, lang: str = "ar", url: str = "") -> None:
+    credit_line = (
+        CREDIT_LINK[lang].format(s=source, u=url)
+        if url else CREDIT[lang].format(s=source)
+    )
     fm = (
         "---\n"
         f"title: {lang_block['title']}\n"
         f"section: {lang_block['section']}\n"
         f"date: {date_str}\n"
-        "author: صدى الأرز — متابعة\n"
+        f"author: {AUTHORS[lang]}\n"
         f"summary: {lang_block['summary']}\n"
         "---\n\n"
         f"{lang_block['body']}\n\n"
-        + CREDIT[lang].format(s=source) + "\n"
+        + credit_line + "\n"
     )
     path.write_text(fm, encoding="utf-8")
 
@@ -451,9 +463,9 @@ def main() -> int:
             continue
 
         try:
-            write_article_file(ARTICLES_DIR / f"{slug}.md", ar, today_str, item["source"], "ar")
-            write_article_file(ARTICLES_DIR / f"{slug}.fr.md", fr, today_str, item["source"], "fr")
-            write_article_file(ARTICLES_DIR / f"{slug}.en.md", en, today_str, item["source"], "en")
+            write_article_file(ARTICLES_DIR / f"{slug}.md", ar, today_str, item["source"], "ar", item["url"])
+            write_article_file(ARTICLES_DIR / f"{slug}.fr.md", fr, today_str, item["source"], "fr", item["url"])
+            write_article_file(ARTICLES_DIR / f"{slug}.en.md", en, today_str, item["source"], "en", item["url"])
         except Exception as e:
             log(f"  [write fail] {e}")
             audit_lines.append(f"- {today_str} SKIP (write): {item['url']} - {e}")

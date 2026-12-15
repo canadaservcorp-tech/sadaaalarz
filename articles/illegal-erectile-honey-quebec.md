@@ -14,4 +14,4 @@ summary: سلطات كيبيك تحقق في بيع عسل يُروّج له ك�
 
 لم تُحدّد تفاصيل إضافية بشأن أماكن البيع أو الكميات المباعة أو الآثار الصحية المحتملة، حسبما أفادت به راديو-كندا.
 
-> المصدر: Radio-Canada
+> المصدر: [Radio-Canada](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONk1hZGZzVEV2cWtVN3JQSGl1eW1kYVp2RmNicE8tUlMxZU5BNFJOWVFibHBXeTNfck1TTktaOHJFUVV1YVN1eENXQmxqOEVLQWNyM0VLeFlnRDRlUzdVVjRkM2plV21zaVVIRnYzdS1HbmoxNUJYc3pTcDFheGVDLXFsVGdtdTVseW5V?oc=5)

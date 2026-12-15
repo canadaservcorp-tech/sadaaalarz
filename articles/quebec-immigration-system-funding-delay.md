@@ -14,4 +14,4 @@ summary: أنفقت مقاطعة كيبيك مبلغًا إضافيًا قدره
 
 تم الإبلاغ عن هذه التفاصيل بحسب ما أفادت به TVA Nouvelles.
 
-> المصدر: TVA Nouvelles
+> المصدر: [TVA Nouvelles](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdG1GRDN3NTNTSUZOU0ZYdVVvcmJpN0t5dTNIcklrX0ZEWW1FT1VWWGN5RnZUYzljNHVlazhjRGNZcXBKNklrMFptWE5fcXpqMWYwVWZ0cUNPWU9CTHlaMDhCV1ZEWVY5eURoUjNPRVBTRHQwcjJfNVdEdEZMOW5BMVlVYlhBLWxNZDNoanRIdXpTXzhvR2ZpNWpBSnlPbTlhNmxoR0pUcG0zVWtaYjdF?oc=5)

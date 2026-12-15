@@ -2,7 +2,7 @@
 title: Des admirateurs de partout au Québec pour Gene Simmons à Shawinigan
 section: activities
 date: 2026-12-15
-author: صدى الأرز — متابعة
+author: Sadaa Alarz — Veille
 summary: Des admirateurs de diverses régions du Québec se sont rassemblés à Shawinigan pour un événement mettant en vedette Gene Simmons.
 ---
 
@@ -14,4 +14,4 @@ Shawinigan est située dans la région de la Mauricie, au centre de la province 
 
 Ces informations ont été rapportées par Radio-Canada.
 
-> Source : Radio-Canada
+> Source : [Radio-Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQkc2VFkzS2Y0N1BZYU8taXF3X18yRzQ5bWh1SXQya3dpMFV3d0FXTXRRRDBLbGgxd2FnMnhIMURoQ3NfanRyVlFMUTZrUnZNeW14c01uQnQ2RThJR3pNZ3VwRUlHZFg2TTVPLUV6clp4R2dfRTZ1SkRZd0JDNWpRYmpyTTRDd3VjdW5Oanhnbw?oc=5)

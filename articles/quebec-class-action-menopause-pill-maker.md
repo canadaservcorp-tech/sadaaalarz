@@ -14,4 +14,4 @@ summary: تم رفع دعوى جماعية في كيبيك ضد شركة مصن�
 
 تسمح الدعوى الجماعية لمجموعة من الأفراد برفع قضية موحدة ضد طرف واحد في كيبيك، وقد أورد موقع unpublished.ca هذه التفاصيل.
 
-> المصدر: unpublished.ca
+> المصدر: [unpublished.ca](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmpxcG55cTlfbUhjeHdOQlhld1dsQjliM1lxY3dJYzZvbGNEbnViWW5LNzlZcDRIVGk5QzN2bEZRME0wVERZSDJ3WjgxYXRKVTFoOEpWZXpza0hDVlgtUVBPVXhOSXR5aHRaZEZUQkFfQUdVVF9IdTIybk1QLWZTT2gzRXRtT2pHZ3l5NnBabzNxWnNUUXUzSlBfa2hMYjdDcUxtS1hhODZIWkJtYXhlSXMtZ3hZeTI5R1ZXSS1paw?oc=5)
