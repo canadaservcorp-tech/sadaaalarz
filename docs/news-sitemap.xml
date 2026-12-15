@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://sadaalarz.com/en/a/anshita-mahrajan-sayfi.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Preparations for a summer community festival in Laval: culture, dabke and theatre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/anshita-mahrajan-sayfi.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Préparatifs d&#x27;un festival d&#x27;été de la communauté à Laval : culture, dabké et théâtre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/anshita-mahrajan-sayfi.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>استعدادات لمهرجان صيفي للجالية في لافال: ثقافة ودبكة ومسرح</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/hawiyya-raai.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>

@@ -45,6 +45,9 @@ LANGS = {
         "matraqa_intro": "ملاحظات يومية في سطور عابرة — نقدٌ حرّ لما يُفسِد مجتمعنا: عاداتٌ بالية، عنصرية، تعصّب، وكلّ استغلالٍ للدين والثقافة. بلا مجاملة، وفي سطورٍ قصيرة.",
         "matraqa_empty": "لا ملاحظات بعد.",
         "archive": "الأرشيف", "press": "من الصحافة الكندية",
+        "newsletter": "النشرة البريدية", "subscribe": "اشترك",
+        "sub_note": "نشرة أسبوعية تصلك كل أحد — أبرز مقالات العدد وملاحظات المطرقة. مجانية، وبلا إعلانات. للإلغاء: ردّ على أي نشرة بكلمة «إلغاء».",
+        "sub_thanks": "شكرًا — تمّ تسجيل اشتراكك في نشرة «صدى الأرز» الأسبوعية. ستصلك النشرة كل أحد.",
         "press_note": "مختارات من تغطية الصحافة الكندية لشؤون لبنان والجالية اللبنانية — ننقل العنوان والرابط فقط، والحقوق محفوظة للمصادر الأصلية.",
         "press_src": "المصدر",
         "wx_city": "مونتريال", "clock_cities": ("مونتريال", "بيروت"),
@@ -70,6 +73,9 @@ LANGS = {
         "matraqa_intro": "Notes quotidiennes en quelques lignes — une critique libre de ce qui abîme notre société : vieilles habitudes, racisme, extrémisme, et toute exploitation de la religion et de la culture. Sans ménagement, en lignes courtes.",
         "matraqa_empty": "Aucune note pour le moment.",
         "archive": "Archives", "press": "Revue de presse",
+        "newsletter": "Infolettre", "subscribe": "S'abonner",
+        "sub_note": "Infolettre hebdomadaire chaque dimanche — les articles de l'édition et les notes de المطرقة. Gratuite, sans publicité. Pour vous désabonner : répondez « unsubscribe » à n'importe quelle infolettre.",
+        "sub_thanks": "Merci — votre abonnement à l'infolettre hebdomadaire de « Sadaa Alarz » est enregistré. Vous la recevrez chaque dimanche.",
         "press_note": "Sélection de la couverture du Liban et de la diaspora libanaise par la presse canadienne — titre et lien seulement, droits réservés aux sources originales.",
         "press_src": "Source",
         "wx_city": "Montréal", "clock_cities": ("Montréal", "Beyrouth"),
@@ -95,6 +101,9 @@ LANGS = {
         "matraqa_intro": "Daily notes in passing lines — a free critique of what corrodes our society: stale habits, racism, extremism, and every exploitation of religion and culture. No flattery, in short lines.",
         "matraqa_empty": "No notes yet.",
         "archive": "Archive", "press": "Canadian press review",
+        "newsletter": "Newsletter", "subscribe": "Subscribe",
+        "sub_note": "A weekly digest every Sunday — the edition's articles and Matraqa notes. Free, no ads. To unsubscribe: reply « unsubscribe » to any digest.",
+        "sub_thanks": "Thank you — your subscription to the «Sadaa Alarz» weekly newsletter is registered. It arrives every Sunday.",
         "press_note": "Selected Canadian press coverage of Lebanon and the Lebanese diaspora — headlines and links only; rights remain with the original outlets.",
         "press_src": "Source",
         "wx_city": "Montreal", "clock_cities": ("Montreal", "Beirut"),
@@ -414,7 +423,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <footer>
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{L['tagline']}</p>
-  <p class="footlinks"><a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
+  <p class="footlinks"><a href="{root}subscribe/">{L['newsletter']}</a> · <a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
   <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
 </footer>
 </body>
@@ -708,6 +717,31 @@ def main():
         (d / "index.html").write_text(
             page(L["press"], pbody, lang=lang), encoding="utf-8")
 
+        # newsletter signup — posts to formsubmit -> info@sadaalarz.com,
+        # subscribers.py harvests it into subscribers.txt, digest.py mails Sundays
+        d = base / "subscribe"
+        d.mkdir(exist_ok=True)
+        sbody = f"""<article class="article">
+<h1>{L['newsletter']}</h1>
+<p class="jobs-note">{L['sub_note']}</p>
+<form class="subform" action="https://formsubmit.co/info@sadaalarz.com" method="POST">
+  <input type="hidden" name="_subject" value="اشتراك نشرة صدى الأرز">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="box">
+  <input type="hidden" name="_next" value="{BASE_URL}{root}thanks/">
+  <input type="text" name="_honey" style="display:none">
+  <input type="email" name="Email" required placeholder="name@example.com">
+  <button type="submit">{L['subscribe']}</button>
+</form>
+</article>"""
+        (d / "index.html").write_text(
+            page(L["newsletter"], sbody, lang=lang), encoding="utf-8")
+        d = base / "thanks"
+        d.mkdir(exist_ok=True)
+        (d / "index.html").write_text(
+            page(L["newsletter"], f'<article class="article"><h1>{L["newsletter"]}</h1><p class="jobs-note">{L["sub_thanks"]}</p><p class="back"><a href="{root}">→ {L["home"]}</a></p></article>',
+                 lang=lang), encoding="utf-8")
+
     total = sum(len(v) for v in versions.values())
 
     # ---- sitemap.xml + robots.txt (SEO) ----
@@ -719,7 +753,7 @@ def main():
         for lg in vers:
             urls.append((lang_root(lg) + "a/" + slug + ".html", vers[lg].get("date")))
     for lg in LANGS:
-        for p in ("", "jobs/", "about/", "masthead/", "ethics/", "archive/", "press/"):
+        for p in ("", "jobs/", "about/", "masthead/", "ethics/", "archive/", "press/", "subscribe/"):
             urls.append((lang_root(lg) + p, None))
     urls.append(("/matraqa/", None))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
