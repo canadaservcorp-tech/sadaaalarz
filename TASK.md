@@ -113,3 +113,13 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
   saisonniers (Pâques/Ramadan).
 - **Mois 6 (mai)** : préparation appel QC aide numérique (~juin) + LJI ;
   bilan trafic 6 mois ; archive = preuve de régularité pour les demandes.
+
+## auto_articles.py — DONE (2026-12-14)
+- Built by DeepSeek from SPEC-auto-articles.md; Devin fixed: SLUG regex bug
+  ([A-Z]{2} -> [A-Z]+), .env path (career-agent is sibling repo), title dedup
+  (same story from 2 outlets), localized credit lines (المصدر/Source :/Source:).
+- Anthropic API via curl.exe, model claude-haiku-4-5-20251001, key from
+  career-agent/chatbot/.env (ANTHROPIC_API_KEY).
+- VERIFIED LIVE: generated 7 articles x3 langs, pushed, site now 18 articles.
+- Task: sadaaalarz-auto-articles daily 6:00AM via C:\hisha-dev junction
+  (register: _regtask-auto.ps1). Log: auto-articles.log, audit: auto/morning.md.
