@@ -16,4 +16,4 @@ summary: محام أصدر إنذارا قانونيا للوزيرة جنتيل
 
 تم الإبلاغ عن هذه التفاصيل من قبل راديو كندا.
 
-> المصدر: Radio-Canada
+> المصدر: [Radio-Canada](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDcyVXdKTkViVWVfbE5zZVRxMDRWLUR3WkV4QUFtbVFUd1RKR2RjREE1T2NrSUNNVHFWcjZ0MGw2LWJNZUZyZGlEdmlDZ1BGb01FeUlSMkV0ekhoX0xPYlZlemlZalVFMmZtT3RXUFBlWXhkUGdxOENNalhsR2xnblo1N21yMzVQU0o0UnlQMA?oc=5)

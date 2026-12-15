@@ -16,4 +16,4 @@ summary: استعراض تاريخي لتطور احتفالات وتقاليد 
 
 وقد أوردت راديو-كندا هذه التفاصيل من خلال مواد من أرشيفاتها.
 
-> المصدر: Radio-Canada
+> المصدر: [Radio-Canada](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFF4SkJZRkh2bi0xdEZxUTRlVTUzODUwX1lCQnI0c2o2Z0tpekpqQjdIeGNaOUozeDZiWmpXZHpSeEF0MHM2VWxkMnZ2WXM2T1FqTVVLcEczby0ycXR0OHpDZjFMclRDSUloZGV6QkhBV0o0UHRXRVUyakdGOG9rYWxMMFBEU0Y3amJwUV9aVXNPTTBBM3lVOERTOEpSYkpKX1E?oc=5)

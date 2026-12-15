@@ -2,7 +2,7 @@
 title: Quebec Spends Additional $3.5 Million on Immigration System Not Yet Ready
 section: politics
 date: 2026-12-15
-author: صدى الأرز — متابعة
+author: Sadaa Alarz — News Desk
 summary: Quebec has spent an additional $3.5 million on an immigration system that remains not operational.
 ---
 
@@ -14,4 +14,4 @@ The additional spending occurs amid ongoing questions about the state of readine
 
 These details were reported by TVA Nouvelles.
 
-> Source: TVA Nouvelles
+> Source: [TVA Nouvelles](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdG1GRDN3NTNTSUZOU0ZYdVVvcmJpN0t5dTNIcklrX0ZEWW1FT1VWWGN5RnZUYzljNHVlazhjRGNZcXBKNklrMFptWE5fcXpqMWYwVWZ0cUNPWU9CTHlaMDhCV1ZEWVY5eURoUjNPRVBTRHQwcjJfNVdEdEZMOW5BMVlVYlhBLWxNZDNoanRIdXpTXzhvR2ZpNWpBSnlPbTlhNmxoR0pUcG0zVWtaYjdF?oc=5)

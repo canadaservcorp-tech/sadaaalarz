@@ -16,4 +16,4 @@ summary: شهدت مدينة كيبيك نموًا ملحوظًا في مشار�
 
 وقد أفادت بهذه المعلومات راديو كندا.
 
-> المصدر: Radio-Canada
+> المصدر: [Radio-Canada](https://news.google.com/rss/articles/CBMimwFBVV95cUxORWlaMHQ5d0U2Ymg5LXRwOGRaT0xhNnVFcW5oaXhZak5hZXRoMFRNWmEycWlYZmtwYjJkdWNnVndUVzBEbW14OVRqRmc4Y2h5dk5uQmJlcThZUFhlVGVzN0dZT2FPMVBwZG9KczJqUHQ5MlRNY09zaVVUZGdtMjBoZkdiOGItSUNIY3ViV1pSdUpnYzZOTUxCRmhmSQ?oc=5)

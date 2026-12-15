@@ -2,7 +2,7 @@
 title: Du miel érectile illégal vendu au Québec
 section: society
 date: 2026-12-15
-author: صدى الأرز — متابعة
+author: Sadaa Alarz — Veille
 summary: Un produit de miel commercialisé comme « Viagra naturel » est vendu illégalement au Québec.
 ---
 
@@ -14,4 +14,4 @@ Les autorités québécoises enquêtent actuellement sur la distribution et la v
 
 Aucun détail supplémentaire n'a été fourni concernant les points de vente, les quantités écoulées ou les effets sanitaires potentiels, selon Radio-Canada.
 
-> Source : Radio-Canada
+> Source : [Radio-Canada](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONk1hZGZzVEV2cWtVN3JQSGl1eW1kYVp2RmNicE8tUlMxZU5BNFJOWVFibHBXeTNfck1TTktaOHJFUVV1YVN1eENXQmxqOEVLQWNyM0VLeFlnRDRlUzdVVjRkM2plV21zaVVIRnYzdS1HbmoxNUJYc3pTcDFheGVDLXFsVGdtdTVseW5V?oc=5)

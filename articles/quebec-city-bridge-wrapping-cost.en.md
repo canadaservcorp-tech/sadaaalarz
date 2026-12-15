@@ -2,7 +2,7 @@
 title: Quebec City Spends Significant Amount on Bridge Wrapping Project
 section: society
 date: 2026-12-14
-author: صدى الأرز — متابعة
+author: Sadaa Alarz — News Desk
 summary: Quebec City spent a substantial sum on a bridge wrapping project.
 ---
 
@@ -14,4 +14,4 @@ The project is part of infrastructure work carried out by the Quebec City munici
 
 Public statements regarding the reasons for undertaking this project and its implementation timeline have not been announced, according to La Presse.
 
-> Source: La Presse
+> Source: [La Presse](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUzFRb0F5NVp2dXhCdUg4VjZqNjVTdzR3OXBvcGJLazdKRHdaWXV2MnlSZFFLREZtRDRPaUJOaGtfZExOVmRLUTBSZjZxVHhNZXZRQlQtYUhCM0V5TEF0LTNoWGw2ck9PeWFVQnhKWUwwVndTcWpMN0lqWHh4S0RCX0ExeWYzcDVOLXN1c2JTWEpNa2ZiSGFKbHVSazhvRVh6c1oxYTQzN2Q3ZnNE?oc=5)

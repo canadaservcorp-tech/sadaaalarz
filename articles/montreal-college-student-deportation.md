@@ -14,4 +14,4 @@ summary: قررت السلطات الكندية ترحيل طالب في كلي�
 
 لم يتم الإفصاح عن موعد تنفيذ قرار الترحيل أو الوجهة المقررة، بحسب ما أفادت به Yahoo News Canada.
 
-> المصدر: Yahoo News Canada
+> المصدر: [Yahoo News Canada](https://news.google.com/rss/articles/CBMif0FVX3lxTE14MTZ6WUtTb0V0VzktNGVwdzc0cTZiSzZ6SGZqMG1pLUo3V3FwdDkza3dCNmNyRUczMlVicEtMcVRNT1dpR3JlSzdjM0Y2WWRIZUcwVXBZTy05OThVc0ZhWWl4WHpqcDBMNnVOdUlIRHRObHZmX3ZTbXdKdWRMWDA?oc=5)
