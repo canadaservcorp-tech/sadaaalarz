@@ -73,30 +73,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hawiyya-raai.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Dual identity: blessing or burden for the children of the diaspora?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/hawiyya-raai.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>La double identité : bénédiction ou fardeau pour les enfants de la diaspora ?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/hawiyya-raai.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>الهوية المزدوجة: نعمة أم عبء على أبناء المهجر؟</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/lebanon-street-vs-gov.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>

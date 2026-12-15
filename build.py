@@ -419,7 +419,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
     L = LANGS[lang]
     root = lang_root(lang)
     nav = "".join(
-        f'<a href="{root}{slug}/"{" class=\"active\"" if slug == section else ""}>{names[lang]}</a>'
+        f'<a href="{root}{slug}/"' + (' class="active"' if slug == section else '') + f'>{names[lang]}</a>'
         for slug, names in SECTIONS.items()
     )
     if switch is None:
@@ -478,7 +478,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
   <h1 class="brand"><a class="logo" href="{root}"><span class="wordmark">{SITE_NAME}<small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
   <p class="tagline">{L['tagline']}</p>
 </div></header>
-<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{" class=\"active\"" if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{" class=\"active\"" if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}events/"{" class=\"active\"" if section == "events" else ""}>{L['events']}</a><a href="{root}about/"{" class=\"active\"" if section == "about" else ""}>{L['about']}</a></div></nav>
+<nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{' class="active"' if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{' class="active"' if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}events/"{' class="active"' if section == "events" else ""}>{L['events']}</a><a href="{root}about/"{' class="active"' if section == "about" else ""}>{L['about']}</a></div></nav>
 <div class="livebar"><div class="inner">
   <span id="wx">…</span>
   <span id="clocks">…</span>

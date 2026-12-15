@@ -190,7 +190,8 @@ HARD RULES:
 - Only who / what / when / where facts. The event exactly as reported.
 - NO evaluative adjectives or adverbs (no "brutal", "shocking", "heroic", "widely", etc.).
 - NO analysis, implications, predictions, or opinion.
-- Attribute every claim to the named source (Arabic: قال / أعلن / بحسب + outlet name; French: selon / a annoncé / a déclaré; English: according to / announced / said).
+- Do NOT mention the source outlet in the title, summary, or opening/middle paragraphs — state the reported facts directly without leading with "According to <source>" / "Selon <source>" / "بحسب <source>".
+- Mention the source outlet ONLY in the last sentence of the final paragraph (Arabic: «... بحسب ما أفادت به <source>.» or «وذكرت <source> هذه التفاصيل.»; French: «... selon <source>.» or «Ces informations ont été rapportées par <source>.»; English: «... according to <source>.» or «These details were reported by <source>.»).
 - If there is a dispute, state each side dryly without favoring one.
 - 4 to 5 short paragraphs per language.
 - Produce Arabic, French, and English versions.
