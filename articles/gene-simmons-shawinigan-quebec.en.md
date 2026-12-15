@@ -12,6 +12,6 @@ Attendees traveled from various parts of Quebec to participate in the gathering,
 
 Shawinigan is located in the Mauricie region in central Quebec.
 
-According to Radio-Canada.
+These details were reported by Radio-Canada.
 
 > Source: Radio-Canada

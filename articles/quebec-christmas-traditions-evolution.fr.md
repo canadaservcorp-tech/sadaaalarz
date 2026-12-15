@@ -3,12 +3,12 @@ title: L'évolution des traditions de Noël au Québec: retour dans les archives
 section: society
 date: 2026-12-15
 author: صدى الأرز — متابعة
-summary: Radio-Canada examine l'évolution des traditions de Noël au Québec à travers ses archives.
+summary: Retour historique sur l'évolution des traditions de Noël au Québec à travers des documents d'archives.
 ---
 
-Radio-Canada a publié un article examinant l'évolution des traditions de Noël dans la province du Québec au fil du temps.
+Un dossier d'archives examine l'évolution des traditions de Noël dans la province du Québec au fil du temps.
 
-Le reportage s'appuie sur des documents et des enregistrements conservés dans les archives de la société de radiodiffusion.
+Le reportage s'appuie sur des documents et des enregistrements historiques conservés dans les archives.
 
 L'article couvre les changements survenus dans les façons de célébrer la période des fêtes de fin d'année par les résidents du Québec.
 
