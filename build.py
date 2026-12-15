@@ -55,8 +55,7 @@ LANGS = {
         "ev_when": "الموعد", "ev_where": "المكان", "ev_none": "لا فعاليات معلنة حاليًا — أرسلوا نشاطكم لنشره مجانًا.",
         "directory": "دليل الجالية",
         "dir_note": "أبرز مؤسسات ومحلات الجالية اللبنانية في مونتريال ولافال — لإضافة مؤسستكم: info@sadaalarz.com",
-        "fx_label": "دولار كندي ≈", "prayer_next": "الصلاة القادمة:",
-        "p_names": {"Fajr": "الفجر", "Dhuhr": "الظهر", "Asr": "العصر", "Maghrib": "المغرب", "Isha": "العشاء"},
+        "fx_label": "دولار كندي ≈",
         "wx_city": "مونتريال", "clock_cities": ("مونتريال", "بيروت"),
         "rights": "جميع الحقوق محفوظة",
         "other_langs": {"fr": "Version française", "en": "English version"},
@@ -90,8 +89,7 @@ LANGS = {
         "ev_when": "Date", "ev_where": "Lieu", "ev_none": "Aucun événement annoncé — envoyez le vôtre pour le publier gratuitement.",
         "directory": "Répertoire",
         "dir_note": "Institutions et commerces de la communauté libanaise à Montréal et Laval — pour y ajouter votre organisme : info@sadaalarz.com",
-        "fx_label": "1 CAD ≈", "prayer_next": "Prochaine prière :",
-        "p_names": {"Fajr": "Fajr", "Dhuhr": "Dohr", "Asr": "Asr", "Maghrib": "Maghreb", "Isha": "Isha"},
+        "fx_label": "1 CAD ≈",
         "wx_city": "Montréal", "clock_cities": ("Montréal", "Beyrouth"),
         "rights": "Tous droits réservés",
         "other_langs": {"ar": "النسخة العربية", "en": "English version"},
@@ -125,8 +123,7 @@ LANGS = {
         "ev_when": "Date", "ev_where": "Venue", "ev_none": "No events announced — send yours to be listed free.",
         "directory": "Community directory",
         "dir_note": "Lebanese community institutions and businesses in Montreal and Laval — to add yours: info@sadaalarz.com",
-        "fx_label": "1 CAD ≈", "prayer_next": "Next prayer:",
-        "p_names": {"Fajr": "Fajr", "Dhuhr": "Dhuhr", "Asr": "Asr", "Maghrib": "Maghrib", "Isha": "Isha"},
+        "fx_label": "1 CAD ≈",
         "wx_city": "Montreal", "clock_cities": ("Montreal", "Beirut"),
         "rights": "All rights reserved",
         "other_langs": {"ar": "النسخة العربية", "fr": "Version française"},
@@ -336,21 +333,6 @@ LIVE_JS = """<script>
       else document.getElementById("fx").textContent = "";
     })
     .catch(function () { document.getElementById("fx").textContent = ""; });
-  fetch("https://api.aladhan.com/v1/timingsByCity?city=Montreal&country=Canada&method=2")
-    .then(function (r) { return r.json(); })
-    .then(function (d) {
-      var t = d && d.data && d.data.timings;
-      var el = document.getElementById("prayer");
-      if (!t) { el.textContent = ""; return; }
-      var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), nxt = null;
-      for (var i = 0; i < PORDER.length; i++) {
-        var hm = t[PORDER[i]].split(":");
-        if ((+hm[0]) * 60 + (+hm[1]) > cur) { nxt = PNAMES[PORDER[i]] + " " + t[PORDER[i]]; break; }
-      }
-      if (!nxt) nxt = PNAMES.Fajr + " " + t.Fajr;
-      el.textContent = PNEXT + " " + nxt;
-    })
-    .catch(function () { document.getElementById("prayer").textContent = ""; });
 })();
 </script>"""
 
@@ -361,10 +343,7 @@ def live_js(lang):
                   .replace("__CITY__", L["wx_city"])
                   .replace("__C1__", L["clock_cities"][0])
                   .replace("__C2__", L["clock_cities"][1]))
-    inject = ("var FX = " + _js_str(L["fx_label"]) + ";\n"
-              "  var PNEXT = " + _js_str(L["prayer_next"]) + ";\n"
-              "  var PORDER = [\"Fajr\",\"Dhuhr\",\"Asr\",\"Maghrib\",\"Isha\"];\n"
-              "  var PNAMES = " + json.dumps(L["p_names"], ensure_ascii=False) + ";\n  ")
+    inject = "var FX = " + _js_str(L["fx_label"]) + ";\n  "
     return js.replace("(function () {\n", "(function () {\n  " + inject, 1)
 
 def _js_str(s):
@@ -504,7 +483,6 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
   <span id="wx">…</span>
   <span id="clocks">…</span>
   <span id="fx">…</span>
-  <span id="prayer">…</span>
 </div></div>
 {live_js(lang)}
 <main>

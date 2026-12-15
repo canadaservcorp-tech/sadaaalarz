@@ -41,14 +41,10 @@
   <span id="wx">…</span>
   <span id="clocks">…</span>
   <span id="fx">…</span>
-  <span id="prayer">…</span>
 </div></div>
 <script>
 (function () {
   var FX = "1 CAD ≈";
-  var PNEXT = "Next prayer:";
-  var PORDER = ["Fajr","Dhuhr","Asr","Maghrib","Isha"];
-  var PNAMES = {"Fajr": "Fajr", "Dhuhr": "Dhuhr", "Asr": "Asr", "Maghrib": "Maghrib", "Isha": "Isha"};
     var LOCALE = "en-CA", CITY = "Montreal", C1 = "Montreal", C2 = "Beirut";
   function tick() {
     var o = { hour: "2-digit", minute: "2-digit" };
@@ -74,21 +70,6 @@
       else document.getElementById("fx").textContent = "";
     })
     .catch(function () { document.getElementById("fx").textContent = ""; });
-  fetch("https://api.aladhan.com/v1/timingsByCity?city=Montreal&country=Canada&method=2")
-    .then(function (r) { return r.json(); })
-    .then(function (d) {
-      var t = d && d.data && d.data.timings;
-      var el = document.getElementById("prayer");
-      if (!t) { el.textContent = ""; return; }
-      var now = new Date(), cur = now.getHours() * 60 + now.getMinutes(), nxt = null;
-      for (var i = 0; i < PORDER.length; i++) {
-        var hm = t[PORDER[i]].split(":");
-        if ((+hm[0]) * 60 + (+hm[1]) > cur) { nxt = PNAMES[PORDER[i]] + " " + t[PORDER[i]]; break; }
-      }
-      if (!nxt) nxt = PNAMES.Fajr + " " + t.Fajr;
-      el.textContent = PNEXT + " " + nxt;
-    })
-    .catch(function () { document.getElementById("prayer").textContent = ""; });
 })();
 </script>
 <main>
