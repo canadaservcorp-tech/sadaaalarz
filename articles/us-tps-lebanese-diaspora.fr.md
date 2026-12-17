@@ -2,7 +2,7 @@
 title: "Washington met fin au statut de protection temporaire des Libanais — ce que cela change pour la diaspora"
 section: lebanese-canada
 date: 2026-12-13
-author: Sadaa Alarz — suivi
+author: Rédaction
 summary: Les États-Unis mettent fin au statut de protection temporaire (TPS) des ressortissants libanais en invoquant l'« apaisement du conflit » — une décision qui inquiète des milliers de familles et questionne les diasporas d'Amérique du Nord.
 ---
 
@@ -14,4 +14,4 @@ Et si la mesure ne concerne que le territoire américain, son écho atteint dire
 
 Pour la communauté libanaise du Canada, le rappel est rude : la stabilité de l'exil n'efface pas que le destin des gens reste suspendu à des décisions prises loin d'eux — à Washington comme à Beyrouth.
 
-> Sources : The Times of Israel, Al Jazeera — couverture de la semaine écoulée. Texte rédigé par « Sadaa Alarz ».
+> Sources : The Times of Israel, Al Jazeera — couverture de la semaine écoulée. 

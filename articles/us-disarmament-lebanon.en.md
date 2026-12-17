@@ -2,7 +2,7 @@
 title: "US disarmament plan shakes Lebanon — and the South under fire"
 section: politics
 date: 2026-12-13
-author: Sadaa Alarz — monitoring
+author: Editorial desk
 summary: Washington delivers Beirut a plan to disarm Hezbollah as part of a "sovereignty initiative," while Israeli strikes continue in the South and UNIFIL packs its bags.
 ---
 

@@ -2,7 +2,7 @@
 title: "Beirut on edge: open standoff between Hezbollah and the government"
 section: lebanon
 date: 2026-12-13
-author: Sadaa Alarz — monitoring
+author: Editorial desk
 summary: For the thirteenth consecutive day, Hezbollah supporters take to the streets against government decisions, amid clashes in Beirut and a postponed cabinet session.
 ---
 

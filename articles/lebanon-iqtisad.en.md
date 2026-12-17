@@ -1,15 +1,9 @@
 ---
-title: "Lebanon's economy between slow recovery and diaspora questions"
+title: "Article withdrawn — Lebanon's economy between slow recovery and diaspora questions"
 section: lebanon
 date: 2026-12-08
-author: Sadaa Alarz — Beirut
-summary: "Mixed economic indicators in Lebanon raise expatriate questions about investment and return, in the absence of a clear official vision."
+author: Editorial desk
+summary: "Article withdrawn"
 ---
 
-Economic indicators in Lebanon remain mixed: signs of relative stability in some sectors on one hand, and the structural challenges that have battered the country for years on the other.
-
-Among expatriates, the same questions recur: is it time to invest back home? What guarantees exist for those who want to return or transfer their savings?
-
-Economists who spoke to «Sadaa Alarz» confirmed that trust is built through reforms, not promises — and that the diaspora's role remains essential, provided there is a sound legal and banking environment.
-
-*Note: placeholder text — to be replaced.*
+**Article withdrawn (December 16, 2026).** This was a sample text containing testimonies and quotes that did not come from real reporting, published under the byline of a correspondent bureau that does not exist. It has been withdrawn in line with our charter (accuracy and corrections). We apologize to our readers.

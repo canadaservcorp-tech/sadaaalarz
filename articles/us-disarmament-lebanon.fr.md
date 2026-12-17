@@ -2,7 +2,7 @@
 title: "Un plan américain de désarmement secoue le Liban — et le Sud sous le feu"
 section: politics
 date: 2026-12-13
-author: Sadaa Alarz — suivi
+author: Rédaction
 summary: Washington remet à Beyrouth un plan de désarmement du Hezbollah dans le cadre d'une « initiative de souveraineté », pendant que les frappes israéliennes se poursuivent au Sud et que la FINUL plie bagage.
 ---
 
@@ -14,4 +14,4 @@ Mais sur le terrain, les faits vont dans l'autre sens : nouvelles frappes israé
 
 Par-dessus tout cela, la FINUL plie bagage — et le vide qu'elle laissera se partagera entre l'autorité libanaise et le feu israélien.
 
-> Sources : Middle East Eye, Ici Beyrouth, L'Orient-Le Jour, Libnanews, La Croix — couverture de la semaine écoulée. Texte rédigé par « Sadaa Alarz ».
+> Sources : Middle East Eye, Ici Beyrouth, L'Orient-Le Jour, Libnanews, La Croix — couverture de la semaine écoulée. 

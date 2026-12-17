@@ -1,19 +1,13 @@
 ---
-title: The Evolution of Christmas Traditions in Quebec: A Look at the Archives
+title: "The Evolution of Christmas Traditions in Quebec"
 section: society
 date: 2026-12-15
-author: Sadaa Alarz — News Desk
-summary: A historical look at how Christmas traditions in Quebec have changed over time using archival material.
+author: Editorial desk
+summary: "A look back through the archives at how Christmas traditions have evolved in Quebec."
 ---
 
-An archival feature examines the evolution of Christmas traditions in the province of Quebec throughout history.
+A look back through the archives at how Christmas traditions have evolved in Quebec.
 
-The report is based on historical documents and recordings preserved in the archives.
-
-The article covers changes in how residents of Quebec have celebrated the year-end holiday period over time.
-
-The archives provide a historical perspective on how these traditions formed and developed across the years in the province.
-
-These details were reported by Radio-Canada.
+**Correction (December 16, 2026)**: an earlier version of this text, produced automatically from the news headline alone, contained details that were not in the source. It has been cut back to what that headline reports; see the source for the full story.
 
 > Source: [Radio-Canada](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFF4SkJZRkh2bi0xdEZxUTRlVTUzODUwX1lCQnI0c2o2Z0tpekpqQjdIeGNaOUozeDZiWmpXZHpSeEF0MHM2VWxkMnZ2WXM2T1FqTVVLcEczby0ycXR0OHpDZjFMclRDSUloZGV6QkhBV0o0UHRXRVUyakdGOG9rYWxMMFBEU0Y3amJwUV9aVXNPTTBBM3lVOERTOEpSYkpKX1E?oc=5)

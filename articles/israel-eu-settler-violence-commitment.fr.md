@@ -1,17 +1,13 @@
 ---
-title: Israël s'engage auprès de l'UE à agir contre la violence des colons
+title: "Israël promet à l'UE d'agir contre la violence des colons"
 section: politics
 date: 2026-12-16
-author: Sadaa Alarz — Veille
-summary: Israël a promis à l'Union européenne de prendre des mesures contre la violence exercée par les colons.
+author: Rédaction
+summary: "Israël promet à l'Union européenne d'agir contre la violence des colons."
 ---
 
-Israël s'est engagé auprès de l'Union européenne à prendre des mesures pour s'attaquer à la violence commise par les colons dans les zones habitées.
+Israël promet à l'Union européenne d'agir contre la violence des colons.
 
-Les rapports n'ont pas précisé la date exacte de cet engagement ni les détails des mesures proposées.
-
-Cet engagement faisait partie des communications entre les autorités israéliennes et les responsables européens concernant les questions de sécurité et les enjeux humanitaires.
-
-Ces informations ont été rapportées par Le Devoir.
+**Correction (16 décembre 2026)** : une version précédente de ce texte, produite automatiquement à partir du seul titre de la nouvelle, contenait des détails qui ne figuraient pas dans la source. Le texte a été réduit à ce que rapporte ce titre ; consultez la source pour l’article complet.
 
 > Source : [Le Devoir](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0RiQVRqdW8yRjZDenUtcFdmb3ozMWFoVHRyUG5FaHo3NmM5NFAwVmpUVWZKVU1nXzhvU3BZcmxpUGxaWlg0UVZHaU8tbU1ncmFBQ1l0SjBPZXJWaWdnNk5kUG9aN2kyRVJBRlY4c21OOUx3cVB3NE1iSnJKNVB6RGRmcDN0Y0NGN3FtVXk1bFhoVTB1M29xOHk0UTU?oc=5)

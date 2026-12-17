@@ -1,17 +1,13 @@
 ---
-title: Understanding how to preserve built heritage
+title: "Understanding How to Preserve Built Heritage"
 section: society
 date: 2026-12-16
-author: Sadaa Alarz — News Desk
-summary: A radio program examines methods for preserving architectural heritage and historic buildings.
+author: Editorial desk
+summary: "This piece looks at how built heritage can be preserved."
 ---
 
-A radio program addressed the preservation of built heritage and architecturally significant properties of historical importance.
+This piece looks at how built heritage can be preserved.
 
-The program focused on understanding the methods and practices related to the maintenance and sustainability of old buildings and structures.
-
-Various strategies used to protect architectural properties from deterioration and loss were examined.
-
-These details were reported by Radio-Canada.
+**Correction (December 16, 2026)**: an earlier version of this text, produced automatically from the news headline alone, contained details that were not in the source. It has been cut back to what that headline reports; see the source for the full story.
 
 > Source: [Radio-Canada](https://news.google.com/rss/articles/CBMingFBVV95cUxNOW1NNTJJWUhHcnNYNWRPWHBOb01PX193Vm53YW9jak5HNEUycWRiX0JCS0R6UFpaSUtyRldkRHBNRklOLVpjZTRwbVVTZXpJRkpYMnVGSUh0NEExTFBVRlMzSkRIS1cxblNOSDZ5dFlSSHhYZ0l5Zm5XdHBwM2YtYlhrNkc5M19xTVBLVnBnNDctVm5FblFQUkoyOW9BUQ?oc=5)

@@ -2,7 +2,7 @@
 title: "US ends temporary protected status for Lebanese — what it means for the diaspora"
 section: lebanese-canada
 date: 2026-12-13
-author: Sadaa Alarz — monitoring
+author: Editorial desk
 summary: Washington ends Temporary Protected Status for Lebanese nationals, citing an "eased conflict" — a decision worrying thousands of families and raising questions for North America's diaspora.
 ---
 

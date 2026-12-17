@@ -1,17 +1,13 @@
 ---
-title: Des démissions massives à la Société pour la protection des parcs et des espaces naturels du Canada au Québec soulèvent des questions sur le verdissage
+title: "Démission massive au Québec et questions sur l'écoblanchiment"
 section: society
 date: 2026-12-14
-author: Sadaa Alarz — Veille
-summary: Plusieurs employés ont démissionné de la branche québécoise de la Société pour la protection des parcs et des espaces naturels du Canada.
+author: Rédaction
+summary: "Une démission massive au sein de la Canadian Parks and Wilderness Society au Québec soulève des questions sur l'écoblanchiment."
 ---
 
-Des démissions massives ont eu lieu au sein de la branche québécoise de la Société pour la protection des parcs et des espaces naturels du Canada.
+Une démission massive au sein de la Canadian Parks and Wilderness Society au Québec soulève des questions sur l'écoblanchiment.
 
-Ces démissions ont soulevé des questions concernant les pratiques de l'organisation en matière de verdissage.
-
-Aucun détail supplémentaire n'a été fourni sur les motifs des démissions ou le nombre d'employés qui ont quitté leurs postes.
-
-La Société pour la protection des parcs et des espaces naturels du Canada est une organisation environnementale qui œuvre à la protection des espaces naturels au Canada, et ces informations ont été rapportées par CBC.
+**Correction (16 décembre 2026)** : une version précédente de ce texte, produite automatiquement à partir du seul titre de la nouvelle, contenait des détails qui ne figuraient pas dans la source. Le texte a été réduit à ce que rapporte ce titre ; consultez la source pour l’article complet.
 
 > Source : [CBC](https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHR3dEg3VGx5UmhLZkRwZTZNRTRNdDZIN3E5aU5ieHlEUHk5bFd2a1VZanl0Ny1KTVpVNzlvVndBYVd4TF8xOFllVUJISHBZOTh6clVzN1Blak9NY0xWSGVCTHNIQUhRTnZSNE55dXAwYlRYcHlwVTVsbXk1djdkYzVR?oc=5)

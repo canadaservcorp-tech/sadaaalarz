@@ -1,19 +1,13 @@
 ---
-title: L'hôtel Le Montagnais passe aux mains d'un groupe de Québec
+title: "Changement de propriétaire pour l'hôtel Le Montagnais"
 section: activities
 date: 2026-12-16
-author: Sadaa Alarz — Veille
-summary: L'hôtel Le Montagnais a changé de propriétaire, passant à un groupe basé à Québec.
+author: Rédaction
+summary: "L'hôtel Le Montagnais passe aux mains d'un groupe de Québec."
 ---
 
-L'hôtel Le Montagnais est passé sous la propriété d'un groupe établi à Québec. Le changement de propriétaire a été annoncé, marquant une transition de direction pour l'établissement.
+L'hôtel Le Montagnais passe aux mains d'un groupe de Québec.
 
-Les détails précis de la transaction, y compris le prix d'achat et la date d'achèvement, n'ont pas été divulgués dans les informations disponibles.
-
-Le groupe acquéreur n'a pas encore communiqué ses plans concernant la gestion future de l'hôtel ni les changements éventuels à ses opérations.
-
-L'hôtel Le Montagnais est un établissement d'hébergement connu qui était auparavant géré sous une direction différente.
-
-Ces informations ont été rapportées par Radio-Canada.
+**Correction (16 décembre 2026)** : une version précédente de ce texte, produite automatiquement à partir du seul titre de la nouvelle, contenait des détails qui ne figuraient pas dans la source. Le texte a été réduit à ce que rapporte ce titre ; consultez la source pour l’article complet.
 
 > Source : [Radio-Canada](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWs2VFdaYlkxa25Pd25HbHluMmRERGpreXNMdE5ZWlJCUHJ2a1NWUlBPTVp0cEloMTgzaU40MWo3M1NCcE5sd2VwQkFNd2VDNGI5RFFYbmtCQktoY3JhSUp3NEluQ2p4X2VOdGR0QzJyY2p3Yy05ekZCNkRKRWVBTTVidGdDTVhQ?oc=5)

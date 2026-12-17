@@ -2,7 +2,7 @@
 title: "Beyrouth sous tension : bras de fer entre le Hezbollah et le gouvernement"
 section: lebanon
 date: 2026-12-13
-author: Sadaa Alarz — suivi
+author: Rédaction
 summary: Pour le treizième jour consécutif, des partisans du Hezbollah manifestent contre les décisions du gouvernement, avec des affrontements à Beyrouth et une séance du cabinet reportée.
 ---
 
@@ -14,4 +14,4 @@ La mobilisation ne se limite pas à la capitale : des rassemblements ont aussi e
 
 Entre la « pression de la rue » et l'« entêtement du gouvernement », les Libanais observent et s'interrogent : cette escalade mènera-t-elle à une sortie de crise ou à un blocage plus profond dans des institutions déjà fragilisées par des années de crises ?
 
-> Sources : La Presse, RFI, France 24, L'Orient-Le Jour — couverture de la semaine écoulée. Texte rédigé par « Sadaa Alarz ».
+> Sources : La Presse, RFI, France 24, L'Orient-Le Jour — couverture de la semaine écoulée. 

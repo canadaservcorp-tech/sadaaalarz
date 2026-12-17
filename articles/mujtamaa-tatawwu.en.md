@@ -1,15 +1,9 @@
 ---
-title: "Volunteering in the community: a culture growing with the new generation"
+title: "Article withdrawn — Volunteering in the community: a culture growing with the new generation"
 section: society
 date: 2026-12-01
-author: Sadaa Alarz — Montreal
-summary: "Rising numbers of young Lebanese-Canadians volunteer in community work — from food-basket distribution to teaching Arabic."
+author: Editorial desk
+summary: "Article withdrawn"
 ---
 
-The image of the volunteer in the Lebanese community is no longer the preserve of the first generation. During holidays and events, associations record growing numbers of Canadian-born youth volunteering — distributing food baskets, organizing activities, teaching Arabic.
-
-"I volunteer because I want my children to know what the word community means," says a young woman in her twenties who supervises a winter-assistance program.
-
-A promising sign: the spirit of solidarity the first migrants carried across the seas has found, in the third generation, who will carry it next.
-
-*Note: placeholder text — to be replaced.*
+**Article withdrawn (December 16, 2026).** This was a sample text containing testimonies and quotes that did not come from real reporting, published under the byline of a correspondent bureau that does not exist. It has been withdrawn in line with our charter (accuracy and corrections). We apologize to our readers.
