@@ -35,6 +35,18 @@ PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
 **Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
 résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
+## Édition auto quotidienne — UNE seule source (2026-12-16, Claude)
+
+- L'édition de 6 h tourne **seulement dans GitHub Actions** (`auto-articles.yml`).
+  La tâche Windows `sadaaalarz-auto-articles` est **désactivée** : les deux
+  tournaient en même temps → clone local divergé (3 en avance / 9 en retard),
+  push locaux refusés (auto-articles.log 2026-12-16 18:48).
+- Clone local réaligné sur origin/main ; anciens commits PC gardés dans la
+  branche locale `backup/pc-editions-2026-12-16` (non poussée).
+- `matraqa-poll.bat`, `matraqa-publish.bat` et la partie sadaaalarz de
+  `career-agent/run-scan.bat` font maintenant `git pull --rebase --autostash`
+  avant de travailler.
+
 ## Calendrier éditorial
 
 - **Rythme : 2 numéros/mois** — préparation vendredi + samedi (Hicham envoie

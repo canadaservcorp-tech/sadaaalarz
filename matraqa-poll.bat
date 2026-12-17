@@ -4,6 +4,8 @@ REM matraqa_mail.py exits 42 when new mail was added, 0 otherwise.
 set PY="C:\Users\hisha\AppData\Local\Programs\Python\Python312\python.exe"
 set LOG=%~dp0matraqa-poll.log
 cd /d "%~dp0"
+REM sync with GitHub first (GitHub Actions also commits daily editions)
+git pull --rebase --autostash -q >> %LOG% 2>&1
 %PY% matraqa_mail.py >> %LOG% 2>&1
 if not %errorlevel%==42 exit /b 0
 %PY% build.py >> %LOG% 2>&1

@@ -1,4 +1,5 @@
 @echo off
+REM DISABLED 2026-12-16 (Task Scheduler sadaaalarz-auto-articles off): the daily edition now runs ONLY in GitHub Actions (.github/workflows/auto-articles.yml). Running both made the PC clone diverge and its pushes fail.
 chcp 65001 >nul
 REM Daily 6:00 AM Montreal edition: scan press -> generate articles -> publish
 set "ROOT=%~dp0"
