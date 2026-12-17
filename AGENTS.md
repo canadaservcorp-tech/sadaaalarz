@@ -37,10 +37,15 @@ Source : `devin\documents\etudes\2026-12-16-evaluation-sadaalarz.md`.
 8. **Pubs des entreprises de Hicham** (Bouclier Radon, Atelier Sur Mesure) :
    ajouter « entreprise liée à l'éditeur » et corriger la phrase de la charte
    « aucune affiliation commerciale » (proposer le texte à Hicham).
-9. **À faire, ouverts** : relire les ~20 articles auto déjà publiés et corriger/
-   retirer les détails invérifiables (correction publique, charte) ; choisir UN
-   nom latin (proposé : « Sada Al-Arz », comme le domaine) ; Search Console +
-   statistiques (connexion Google de Hicham).
+9. **Revue des anciens articles — FAITE le 2026-12-16** : 20 articles du robot v1
+   réduits aux faits du titre + note « Correction (16 décembre 2026) » ;
+   4 textes d'exemple (faux témoignages, faux bureaux, dates avant le lancement :
+   kanada-tawlif, lebanon-iqtisad, mujtamaa-madrasa-arabiyya, mujtamaa-tatawwu)
+   **retirés** avec avis public à la même URL ; ne pas les republier.
+   Reste ouvert : relecture humaine des 3 synthèses de Devin
+   (lebanon-street-vs-gov, us-disarmament-lebanon, us-tps-lebanese-diaspora) ;
+   la note المطرقة du 2026-12-14 sur « المطران » (règle 6) à revoir avec Hicham ;
+   UN nom latin (« Sada Al-Arz ») ; Search Console + statistiques.
 10. **Repo local** : il peut diverger de GitHub. Toujours `git status -sb` puis
     `git pull --rebase --autostash` avant de travailler ; ne jamais résoudre
     à l'aveugle un conflit sur `docs/` (généré) — rebâtir avec `build.py`.
