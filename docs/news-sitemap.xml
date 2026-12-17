@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://sadaalarz.com/en/a/80-year-old-pedestrian-critical-condition-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>80-year-old pedestrian in critical condition in Quebec City</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/80-year-old-pedestrian-critical-condition-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Un piéton de 80 ans dans un état critique à Québec</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/80-year-old-pedestrian-critical-condition-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>مشاة يبلغ من العمر 80 عامًا في حالة حرجة في كيبيك</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/ai-quebec-doctoral-theses.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -46,54 +22,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>الذكاء الاصطناعي حاضر بالفعل في أكثر من نصف أطروحات الدكتوراه في كيبيك</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/asian-chef-death-new-york-montreal.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Death of a cook of Asian origin in New York resonates in Montreal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/asian-chef-death-new-york-montreal.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>La mort d&#x27;un cuisinier d&#x27;origine asiatique à New York résonne à Montréal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/asian-chef-death-new-york-montreal.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>وفاة طاهٍ من أصل آسيوي في نيويورك تتردد أصداؤها في مونتريال</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/canadian-parks-wilderness-society-quebec-resignations.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Mass Resignation in Quebec Raises Greenwashing Questions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/canadian-parks-wilderness-society-quebec-resignations.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Démission massive au Québec et questions sur l&#x27;écoblanchiment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/canadian-parks-wilderness-society-quebec-resignations.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>استقالة جماعية في كيبيك تثير تساؤلات حول التضليل البيئي</news:title>
     </news:news>
   </url>
   <url>
@@ -289,30 +217,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/montreal-college-student-deportation.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Montreal college student to be deported</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/montreal-college-student-deportation.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Un étudiant collégial de Montréal sera expulsé</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/montreal-college-student-deportation.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>طالب كلية في مونتريال سيتم ترحيله</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/preserving-built-heritage.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -358,54 +262,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>تطور تقاليد عيد الميلاد في كيبيك</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/quebec-city-bridge-wrapping-cost.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Quebec City: A Large Sum to Wrap Bridges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/quebec-city-bridge-wrapping-cost.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Ville de Québec : une somme considérable pour emballer des ponts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/quebec-city-bridge-wrapping-cost.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>مدينة كيبك: مبلغ ضخم لتغليف الجسور</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/quebec-class-action-menopause-pill-maker.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Quebec class action against menopause pill maker</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/quebec-class-action-menopause-pill-maker.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Recours collectif au Québec contre le fabricant d&#x27;une pilule contre la ménopause</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/quebec-class-action-menopause-pill-maker.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>دعوى جماعية في كيبيك ضد مصنّع حبوب انقطاع الطمث</news:title>
     </news:news>
   </url>
   <url>
@@ -550,6 +406,30 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>كهربة وسائل النقل: إجابات عن أسئلتكم</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/unifil-naval-force-ends-mission-december.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>UNIFIL Announces End of Naval Task Force Mission in December</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/unifil-naval-force-ends-mission-december.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>La FINUL annonce la fin de la mission de sa force navale fin décembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/unifil-naval-force-ends-mission-december.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>اليونيفيل تعلن إنهاء مهمة فرقتها البحرية في نهاية ديسمبر</news:title>
     </news:news>
   </url>
 </urlset>

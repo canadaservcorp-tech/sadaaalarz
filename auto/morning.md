@@ -31,3 +31,8 @@
 - 2026-12-16 SKIP (fact-check failed twice): https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss
 - 2026-12-16 OK: hezbollah-beirut-clashes-security-forces - BBC - https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss
 - 2026-12-16 OK: sohane-sawa-album-bridges-cultures - RFI - https://www.rfi.fr/fr/podcasts/le-choix-musical-de-rfi/20261215-avec-son-album-sawa-la-libanaise-sohane-jette-un-pont-entre-les-cultures
+- 2026-12-17 OK: unifil-naval-force-ends-mission-december - BBC - https://www.bbc.com/arabic/articles/c4g94qvp95lo?at_medium=RSS&at_campaign=rss
+- 2026-12-17 SKIP (error): https://libnanews.com/birds-of-war-preselectionne-aux-oscars-2027/ - EN: no ---
+- 2026-12-17 SKIP (error): https://libnanews.com/basket-libanais-un-manuel-commun-pour-former-les-jeunes/ - missing sections
+- 2026-12-17 SKIP (fact-check failed twice): https://libnanews.com/a-tyr-des-garanties-demandees-avant-le-retrait-de-la-finul/
+- 2026-12-17 SKIP (fact-check failed twice): https://www.rfi.fr/fr/moyen-orient/20261215-liban-face-aux-manifestations-du-hezbollah-les-autorit%C3%A9s-affichent-leur-fermet%C3%A9-mais-disposent-de-moyens-limit%C3%A9s
