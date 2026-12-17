@@ -3,3 +3,4 @@ subscribers-processed.txt
 .digest-payload.json
 matraqa-poll.log
 __pycache__/
+auto/preview/

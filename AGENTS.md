@@ -7,14 +7,19 @@ laïque) et `TASK.md` pour l'état du projet.
 
 Source : `devin\documents\etudes\2026-12-16-evaluation-sadaalarz.md`.
 
-1. **Édition auto EN PAUSE.** Le workflow GitHub `Daily Auto-Articles Edition`
-   et la tâche Windows `sadaaalarz-auto-articles` sont désactivés. Ne pas les
-   relancer (`gh workflow enable`, `schtasks /ENABLE`) sans l'OK de Hicham.
-2. **Jamais d'article écrit à partir d'un titre seul.** `auto_articles.py`
-   n'envoyait que titre + média + URL : l'IA inventait des détails attribués
-   aux médias. Avant de relancer : soit **revue de presse** (titre + 1-2 phrases
-   + lien, page /press/), soit **texte source complet** fourni à l'IA + résumé
-   fidèle + **relecture humaine** avant publication.
+1. **Édition auto 6 h = robot v2 (réactivé le 2026-12-16 avec l'OK de Hicham).**
+   `auto_articles.py` v2 : flux RSS directs d'outlets neutres (CBC, Radio-Canada,
+   La Presse, Le Devoir filtrés « Liban » ; France 24, RFI, Le Monde, BBC, ONU Info,
+   Libnanews, The961, NNA). Texte source COMPLET obligatoire (page ou description
+   RSS ≥ 300 car.), 2e passe IA qui vérifie chaque phrase contre la source
+   (sinon 1 réécriture puis rejet), rejet si 12 mots copiés d'affilée, max 5/jour
+   et 1 par média, sujets diaspora en premier, pas d'étiquette confessionnelle.
+   Test : `python auto_articles.py --dry-run` (écrit dans auto/preview/, ignoré
+   par git). Ne pas ajouter de média lié à un parti, un camp ou un État
+   (Al Jazeera, The National, Ici Beyrouth… volontairement exclus) sans OK.
+2. **Jamais d'article écrit à partir d'un titre seul** (le v1 le faisait :
+   l'IA inventait des détails). Ne jamais retirer la vérification ni le
+   contrôle de copie du v2.
 3. **Ne rien inventer.** Chaque fait doit venir de la source citée. Pas de
    citation, chiffre, enquête ou réaction qui ne soit pas dans la source.
 4. **Signatures honnêtes.** « Rédaction » / « هيئة التحرير ». Pas de faux

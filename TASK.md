@@ -35,7 +35,11 @@ PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
 **Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
 résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
-## ⏸ Édition auto EN PAUSE (2026-12-16, OK de Hicham)
+## ▶ Édition auto RÉACTIVÉE — robot v2 (2026-12-16, OK de Hicham)
+
+- v2 : sources réelles + texte complet + vérification phrase par phrase + anti-copie + « Rédaction » + mention IA. Détails : CLAUDE.md règle 1.
+
+### Historique : pause du v1 (même jour)
 
 - Workflow GitHub `Daily Auto-Articles Edition` **désactivé** (`gh workflow enable` pour relancer) ; tâche Windows aussi désactivée.
 - Raison : `auto_articles.py` n'envoie à l'IA que le **titre** de la nouvelle → l'IA invente des détails attribués aux médias (ex. « miel érectile » : « les autorités enquêtent »). Voir `documents/etudes/2026-12-16-evaluation-sadaalarz.md`.
