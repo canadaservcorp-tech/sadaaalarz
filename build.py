@@ -264,12 +264,12 @@ ADS = [
     {
         "key": "atelier",
         "name": "Atelier Sur Mesure",
-        "url": "https://ateliersurmesure.ca",
-        "glyph": "🪵",
+        "url": "https://www.ateliersurmesure.ca",
+        "glyph": "💻",
         "tag": {
-            "ar": "أثاث خشبي مصنوع يدويًا حسب الطلب",
-            "fr": "Meubles en bois faits sur mesure",
-            "en": "Custom-made wooden furniture",
+            "ar": "تصميم مواقع إلكترونية للشركات بالعربية والفرنسية والإنجليزية",
+            "fr": "Création de sites web pour PME — dès 490 $",
+            "en": "Website design for small businesses — from 490 $",
         },
     },
 ]
