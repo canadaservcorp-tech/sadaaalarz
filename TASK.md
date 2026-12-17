@@ -35,6 +35,12 @@ PAS `sadaaalarz.com`. Le repo GitHub garde le nom `sadaaalarz` (cosmétique).
 **Reste :** HTTPS forcé déjà actif. AAAA IONOS supprimé — vieux cache
 résolveur local peut montrer l'ancien parking jusqu'à ~1h.
 
+## ⏸ Édition auto EN PAUSE (2026-12-16, OK de Hicham)
+
+- Workflow GitHub `Daily Auto-Articles Edition` **désactivé** (`gh workflow enable` pour relancer) ; tâche Windows aussi désactivée.
+- Raison : `auto_articles.py` n'envoie à l'IA que le **titre** de la nouvelle → l'IA invente des détails attribués aux médias (ex. « miel érectile » : « les autorités enquêtent »). Voir `documents/etudes/2026-12-16-evaluation-sadaalarz.md`.
+- Avant de relancer : revue de presse (titre + 1-2 phrases + lien) OU texte source complet + relecture humaine ; signatures « Rédaction » (pas de faux bureaux Ottawa/Toronto/Beyrouth) ; relire les ~20 articles auto déjà publiés.
+
 ## Édition auto quotidienne — UNE seule source (2026-12-16, Claude)
 
 - L'édition de 6 h tourne **seulement dans GitHub Actions** (`auto-articles.yml`).
