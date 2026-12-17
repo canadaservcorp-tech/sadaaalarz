@@ -44,7 +44,7 @@ Source : `devin\documents\etudes\2026-12-16-evaluation-sadaalarz.md`.
    **retirés** avec avis public à la même URL ; ne pas les republier.
    Reste ouvert : relecture humaine des 3 synthèses de Devin
    (lebanon-street-vs-gov, us-disarmament-lebanon, us-tps-lebanese-diaspora) ;
-   la note المطرقة du 2026-12-14 sur « المطران » (règle 6) à revoir avec Hicham ;
+   (note المطرقة du 2026-12-14 sur « المطران » retirée le 2026-12-16, OK Hicham) ;
    UN nom latin (« Sada Al-Arz ») ; Search Console + statistiques.
 10. **Repo local** : il peut diverger de GitHub. Toujours `git status -sb` puis
     `git pull --rebase --autostash` avant de travailler ; ne jamais résoudre
