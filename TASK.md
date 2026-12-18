@@ -155,5 +155,5 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
   origin. Les .bat font maintenant `pull -X theirs || rebase --abort` — jamais de rebase bloqué.
 - Ouvert : aucune statistique de visites (pas d'outil installé), 0 abonné, Search Console à faire.
 - Compteur de visites GoatCounter ajouté (commit 6f7f302, `COUNTER_TAG` dans build.py ; note
-  confidentialité sur /ethics/). Compte à créer par Hicham : code « sadaalarz » sur goatcounter.com.
+  confidentialité sur /ethics/). Compte créé par Hicham le 2026-12-17 (code « sadaalarz »), comptage vérifié.
   Tableau de bord : https://sadaalarz.goatcounter.com
