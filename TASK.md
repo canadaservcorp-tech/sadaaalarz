@@ -145,3 +145,12 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
 - VERIFIED LIVE: generated 7 articles x3 langs, pushed, site now 18 articles.
 - Task: sadaaalarz-auto-articles daily 6:00AM via C:\hisha-dev junction
   (register: _regtask-auto.ps1). Log: auto-articles.log, audit: auto/morning.md.
+
+## 2026-12-17 — robot v2.1 + sync PC (Claude)
+- 6 h du 17 : 1 seul article sur 6 candidats (arabe coupé, séparateur strict, règle anti-copie trop stricte).
+  Corrigé en v2.1 (commit 1bb681d) : 8000 tokens, 3 essais, anti-copie 20 mots hors citations,
+  + 3 flux neutres (ONU Info arabe, RFI Moyen-Orient, France 24 arabe), groupes de sujets
+  multilingues (max 2 par sujet/jour). Essai à blanc : 2 à 4 articles, vérification inchangée.
+- Ce matin un rebase était bloqué dans le repo local (conflit docs/feed.xml) : annulé, aligné sur
+  origin. Les .bat font maintenant `pull -X theirs || rebase --abort` — jamais de rebase bloqué.
+- Ouvert : aucune statistique de visites (pas d'outil installé), 0 abonné, Search Console à faire.
