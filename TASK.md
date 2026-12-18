@@ -154,3 +154,6 @@ Enregistrer le journal au Registraire des entreprises (registraire-entreprises.g
 - Ce matin un rebase était bloqué dans le repo local (conflit docs/feed.xml) : annulé, aligné sur
   origin. Les .bat font maintenant `pull -X theirs || rebase --abort` — jamais de rebase bloqué.
 - Ouvert : aucune statistique de visites (pas d'outil installé), 0 abonné, Search Console à faire.
+- Compteur de visites GoatCounter ajouté (commit 6f7f302, `COUNTER_TAG` dans build.py ; note
+  confidentialité sur /ethics/). Compte à créer par Hicham : code « sadaalarz » sur goatcounter.com.
+  Tableau de bord : https://sadaalarz.goatcounter.com
