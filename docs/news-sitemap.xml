@@ -25,6 +25,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Arbid warns of the cost of waiting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Charles Arbid met en garde contre le coût de l&#x27;attente</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>تشارلز عربيد يحذر من كلفة الانتظار</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/france-draft-resolution-post-unifil-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -46,30 +70,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>مشروع قرار فرنسي لمرحلة ما بعد اليونيفيل في لبنان يتضمن تنازلات</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/gene-simmons-shawinigan-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Fans from all over Quebec for Gene Simmons in Shawinigan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/gene-simmons-shawinigan-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Des admirateurs venus de partout au Québec pour Gene Simmons à Shawinigan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/gene-simmons-shawinigan-quebec.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>معجبون من كل أنحاء كيبيك لجين سيمونز في شاوينيغان</news:title>
     </news:news>
   </url>
   <url>
@@ -97,6 +97,54 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Beirut Protests Deepen Standoff Over Hezbollah&#x27;s Arms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Manifestations à Beyrouth sur fond de bras de fer autour des armes du Hezbollah</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>احتجاجات في بيروت وسط خلاف متصاعد حول سلاح حزب الله</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Hezbollah protests continue in Lebanon as garbage collection in Beirut is disrupted</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Le Hezbollah poursuit ses manifestations au Liban, la collecte des ordures perturbée à Beyrouth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>احتجاجات حزب الله تتواصل وتتراكم النفايات في شوارع بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/hydro-quebec-northvolt-site-purchase.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -121,51 +169,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/illegal-erectile-honey-quebec.html</loc>
+    <loc>https://sadaalarz.com/en/a/industrial-licences-online-accounts-december-21.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Illegal erectile honey: &#x27;natural Viagra&#x27; sold in Quebec</news:title>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Industrial licences: paper applications end from December 21</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/illegal-erectile-honey-quebec.html</loc>
+    <loc>https://sadaalarz.com/fr/a/industrial-licences-online-accounts-december-21.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Miel érectile illégal : « Viagra naturel » vendu au Québec</news:title>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Licences industrielles : fin des demandes papier à partir du 21 décembre</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/illegal-erectile-honey-quebec.html</loc>
+    <loc>https://sadaalarz.com/a/industrial-licences-online-accounts-december-21.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>عسل منشّط للانتصاب غير قانوني: «فياغرا طبيعية» تُباع في كيبيك</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/immigration-plan-delayed-lawyer-serves-notice-minister-gentilcore.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Immigration plan postponed: lawyer serves formal notice on Minister Gentilcore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/immigration-plan-delayed-lawyer-serves-notice-minister-gentilcore.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/immigration-plan-delayed-lawyer-serves-notice-minister-gentilcore.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>تأجيل خطة الهجرة: محامٍ يوجّه إنذاراً رسمياً إلى الوزيرة جنتيلكور</news:title>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>وزارة الصناعة تتوقف عن قبول الطلبات الورقية اعتباراً من 21 كانون الأول</news:title>
     </news:news>
   </url>
   <url>
@@ -217,6 +241,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Coalition launched for equitable energy transition in Lebanon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Lancement de la coalition « NOUR » pour une transition énergétique équitable au Liban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>إطلاق ائتلاف &#x27;نور&#x27; لانتقال طاقي عادل في لبنان</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/preserving-built-heritage.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -238,78 +286,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>فهم كيفية الحفاظ على التراث المبني</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/quebec-christmas-traditions-evolution.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>The Evolution of Christmas Traditions in Quebec</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/quebec-christmas-traditions-evolution.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>L&#x27;évolution des traditions de Noël au Québec</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/quebec-christmas-traditions-evolution.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>تطور تقاليد عيد الميلاد في كيبيك</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/quebec-immigration-system-funding-delay.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Québec pays $3.5M more for an immigration system still not ready</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/quebec-immigration-system-funding-delay.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Québec paie 3,5 M$ de plus pour un système d&#x27;immigration toujours pas prêt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/quebec-immigration-system-funding-delay.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>كيبك تدفع 3,5 مليون دولار إضافية لنظام هجرة غير جاهز</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/quebec-intermediate-affordable-housing-growth.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Intermediate affordable housing surges in Quebec City</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/quebec-intermediate-affordable-housing-growth.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Explosion des logements « abordables intermédiaires » à Québec</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/quebec-intermediate-affordable-housing-growth.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>طفرة في المساكن الميسورة التكلفة المتوسطة في مدينة كيبيك</news:title>
     </news:news>
   </url>
   <url>
@@ -382,30 +358,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>الفنانة السويسرية اللبنانية سهان تطلق ألبومها الأول &#x27;ساوا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/transport-electrification-qa.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Transport Electrification: Answers to Your Questions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/transport-electrification-qa.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Électrification des transports : les réponses à vos questions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/transport-electrification-qa.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>كهربة وسائل النقل: إجابات عن أسئلتكم</news:title>
     </news:news>
   </url>
   <url>

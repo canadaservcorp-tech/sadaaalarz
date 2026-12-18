@@ -36,3 +36,8 @@
 - 2026-12-17 SKIP (error): https://libnanews.com/basket-libanais-un-manuel-commun-pour-former-les-jeunes/ - missing sections
 - 2026-12-17 SKIP (fact-check failed twice): https://libnanews.com/a-tyr-des-garanties-demandees-avant-le-retrait-de-la-finul/
 - 2026-12-17 SKIP (fact-check failed twice): https://www.rfi.fr/fr/moyen-orient/20261215-liban-face-aux-manifestations-du-hezbollah-les-autorit%C3%A9s-affichent-leur-fermet%C3%A9-mais-disposent-de-moyens-limit%C3%A9s
+- 2026-12-18 OK: hezbollah-protests-continue-beirut-waste-collection-disrupted - BBC - https://www.bbc.com/arabic/articles/cm1dvvwdvqgpo?at_medium=RSS&at_campaign=rss
+- 2026-12-18 OK: nour-coalition-equitable-energy-transition-lebanon - Beirut Today - https://beirut-today.com/2026/12/18/launch-of-nour-energy-coalition-for-an-equitable-energy-transition-in-lebanon/
+- 2026-12-18 OK: industrial-licences-online-accounts-december-21 - Libnanews - https://libnanews.com/licences-industrielles-plus-de-demandes-papier-des-le-21-decembre/
+- 2026-12-18 OK: arbid-warns-cost-of-waiting-lebanon-economy - Libnanews - https://libnanews.com/liban-charles-arbid-alerte-sur-le-cout-de-lattente/
+- 2026-12-18 OK: hezbollah-beirut-protests-arms-standoff - BBC - https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss
