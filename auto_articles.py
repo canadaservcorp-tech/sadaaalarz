@@ -10,10 +10,10 @@ v2 rules (see CLAUDE.md, « Règles de contenu »):
      no article.
   3. The AI writes ONLY from that text, never longer than it.
   4. A second AI pass checks every sentence against the source; anything
-     unsupported -> one rewrite, then skip if still failing.
-  5. No 12-word run copied from the source (copyright).
+     unsupported -> rewrite (max 3 attempts), then skip.
+  5. No 20-word run copied from the source outside quotations (copyright).
   6. Honest byline « Rédaction » + AI disclosure line + source link.
-Max 5 articles/day, max 1 per outlet. Stdlib only.
+Max 5 articles/day, max 2 per outlet, near-duplicate topics skipped. Stdlib only.
 
 Usage: python auto_articles.py            # publish into articles/
        python auto_articles.py --dry-run  # write into auto/preview/ only
@@ -41,8 +41,8 @@ MORNING_MD = AUTO_DIR / "morning.md"
 PREVIEW_DIR = AUTO_DIR / "preview"
 
 MAX_TOTAL = 5
-MAX_PER_SOURCE = 1  # variety: one story per outlet per day
-MAX_AGE_DAYS = 2
+MAX_PER_SOURCE = 2  # plus too_similar() for topic variety
+MAX_AGE_DAYS = 3
 MIN_SOURCE_CHARS = 300
 MAX_SOURCE_CHARS = 7000
 
@@ -71,6 +71,9 @@ FEEDS = [
     ("BBC", "https://feeds.bbci.co.uk/arabic/rss.xml", True, 1),
     ("BBC", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml", True, 1),
     ("ONU Info", "https://news.un.org/feed/subscribe/fr/news/region/middle-east/feed/rss.xml", True, 1),
+    ("ONU Info", "https://news.un.org/feed/subscribe/ar/news/region/middle-east/feed/rss.xml", True, 1),
+    ("RFI", "https://www.rfi.fr/fr/moyen-orient/rss", True, 1),
+    ("France 24", "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/rss", True, 1),
     # Lebanese outlets (non-partisan / official agency). Not used on purpose:
     # outlets tied to a party, camp or foreign state (see BLOCK_RE, CLAUDE.md).
     ("NNA", "https://nna-leb.gov.lb/en/rss", False, 1),
@@ -197,10 +200,22 @@ def read_used():
     return {ln.split("\t")[0].strip() for ln in USED_TSV.read_text(encoding="utf-8", errors="replace").splitlines() if ln.strip()}
 
 
+# Topic clusters work across languages (titles come in ar/fr/en): max 2 stories per cluster per day.
+TOPICS = [re.compile(p, re.I) for p in (
+    r"hezbollah|hizbollah|حزب الله",
+    r"unifil|finul|يونيفيل|اليونيفيل",
+    r"isra[eë]l|إسرائيل",
+    r"iran|إيران|عراقجي",
+)]
+
+
 def too_similar(title, chosen, limit=2):
-    """Variety: skip a story if `limit` stories with overlapping key words were already chosen."""
+    """Variety: skip a story if `limit` chosen stories share its topic cluster or 2+ key words."""
     key = {w for w in re.findall(r"\w{5,}", title.lower())}
     close = sum(1 for c in chosen if len(key & set(re.findall(r"\w{5,}", c.lower()))) >= 2)
+    for t in TOPICS:
+        if t.search(title):
+            close = max(close, sum(1 for c in chosen if t.search(c)))
     return close >= limit
 
 
@@ -247,7 +262,7 @@ def find_api_key():
 _model_ok = None
 
 
-def call_ai(api_key, prompt, max_tokens=4000):
+def call_ai(api_key, prompt, max_tokens=8000):  # 3 languages; Arabic is token-heavy
     global _model_ok
     models = [_model_ok] if _model_ok else MODELS
     last = ""
@@ -346,9 +361,10 @@ def parse(raw):
     if not out["slug"]:
         raise ValueError("empty slug")
     for lang in ("AR", "FR", "EN"):
-        head, sep, body = parts[lang].partition("\n---\n")
-        if not sep:
+        bits = re.split(r"\n\s*-{3,}\s*\n", "\n" + parts[lang] + "\n", maxsplit=1)
+        if len(bits) != 2:
             raise ValueError(f"{lang}: no ---")
+        head, body = bits
         meta = dict((k.strip().lower(), v.strip()) for k, v in
                     (ln.split(":", 1) for ln in head.splitlines() if ":" in ln))
         if not meta.get("title") or meta.get("section") not in SECTIONS or not body.strip():
@@ -364,7 +380,12 @@ def words(s):
     return re.findall(r"\w+", s.lower())
 
 
-def copied_run(src, txt, n=12):
+QUOTE_RE = re.compile(r"«[^»]{0,400}»|“[^”]{0,400}”|\"[^\"]{0,400}\"")
+
+
+def copied_run(src, txt, n=20):
+    """True if n consecutive words of txt (outside quotations) appear in src."""
+    txt = QUOTE_RE.sub(" ", txt)
     s = words(src)
     grams = {" ".join(s[i:i + n]) for i in range(len(s) - n + 1)}
     t = words(txt)
@@ -373,7 +394,7 @@ def copied_run(src, txt, n=12):
 
 def check(api_key, text, art):
     brief = "\n\n".join(f"[{l.upper()}] {art[l]['title']}\n{art[l]['body']}" for l in ("ar", "fr", "en"))
-    raw = call_ai(api_key, CHECK_PROMPT.format(text=text, brief=brief), 1500)
+    raw = call_ai(api_key, CHECK_PROMPT.format(text=text, brief=brief), 2500)
     m = re.search(r"\{.*\}", raw, re.S)
     if not m:
         return False, ["checker gave no JSON"]
@@ -387,11 +408,19 @@ def check(api_key, text, art):
 
 def make_article(api_key, item, text):
     feedback = ""
-    for attempt in (1, 2):
-        art = parse(call_ai(api_key, WRITE_PROMPT.format(
-            outlet=item["outlet"], url=item["url"], text=text, feedback=feedback)))
+    for attempt in (1, 2, 3):
+        try:
+            art = parse(call_ai(api_key, WRITE_PROMPT.format(
+                outlet=item["outlet"], url=item["url"], text=text, feedback=feedback)))
+        except ValueError as e:
+            log(f"    [attempt {attempt}] format: {e} -> retry")
+            feedback = ("\nPREVIOUS ATTEMPT REJECTED: the output format was wrong. Use exactly the markers "
+                        "===SLUG=== ===AR=== ===FR=== ===EN===, and in each language block the lines title:, section:, "
+                        "summary:, then a line with only --- , then the paragraphs.\n")
+            continue
         if any(copied_run(text, art[l]["body"]) for l in ("fr", "en")):
-            feedback = "\nPREVIOUS ATTEMPT REJECTED: it copied long passages from the source. Rephrase everything in your own words.\n"
+            feedback = ("\nPREVIOUS ATTEMPT REJECTED: it copied long passages from the source. Rephrase every sentence "
+                        "with a different structure and your own words; keep only short quotations in « ».\n")
             log(f"    [attempt {attempt}] copied text -> retry")
             continue
         ok, bad = check(api_key, text, art)
