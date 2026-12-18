@@ -214,6 +214,9 @@ MASTHEAD_BODY = {
 <p>Opinions published in the «Opinion» section are those of their authors and do not necessarily commit the newspaper.</p>""",
 }
 
+# Visitor counter: GoatCounter (free, no cookies, no personal data). Account: sadaalarz.goatcounter.com
+COUNTER_TAG = '<script data-goatcounter="https://sadaalarz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
 ETHICS_BODY = {
     "ar": """<p>تلتزم «صدى الأرز» بالمبادئ التالية في كلّ ما تنشر:</p>
 <ul>
@@ -224,7 +227,8 @@ ETHICS_BODY = {
 <li><strong>حقّ الردّ:</strong> لكلّ شخص أو جهة نُقدُها الحقّ في الردّ، وننشر الردود الموضوعية.</li>
 <li><strong>لا خطاب كراهية:</strong> لا ننشر ما يحرّض على العنف أو التمييز ضدّ أيّ جماعة إثنية أو دينية أو ثقافية.</li>
 <li><strong>حماية المصادر:</strong> لا نكشف هوية مصادرنا إلّا بموافقتها أو بأمرٍ قضائي.</li>
-</ul>""",
+</ul>
+<p><strong>الخصوصية:</strong> نحصي عدد الزيارات بأداة GoatCounter، من دون ملفات تعريف الارتباط (cookies) ومن دون جمع أي معلومات شخصية.</p>""",
     "fr": """<p>« Sadaa Alarz » s'engage à respecter les principes suivants dans toutes ses publications :</p>
 <ul>
 <li><strong>Indépendance totale :</strong> aucune affiliation partisane, confessionnelle ou commerciale. Nous ne recevons de consignes d'aucune entité politique ou religieuse.</li>
@@ -234,7 +238,8 @@ ETHICS_BODY = {
 <li><strong>Droit de réponse :</strong> toute personne ou entité critiquée a le droit de répondre ; nous publions les réponses de fond.</li>
 <li><strong>Aucun discours haineux :</strong> nous ne publions rien qui incite à la violence ou à la discrimination envers un groupe ethnique, religieux ou culturel.</li>
 <li><strong>Protection des sources :</strong> nous ne révélons l'identité de nos sources qu'avec leur accord ou sur ordre d'un tribunal.</li>
-</ul>""",
+</ul>
+<p><strong>Confidentialité :</strong> nous comptons les visites avec GoatCounter, sans témoins (cookies) et sans recueillir de renseignements personnels.</p>""",
     "en": """<p>«Sadaa Alarz» commits to the following principles in everything it publishes:</p>
 <ul>
 <li><strong>Full independence:</strong> no partisan, sectarian or commercial affiliation. We take no direction from any political or religious body.</li>
@@ -244,7 +249,8 @@ ETHICS_BODY = {
 <li><strong>Right of reply:</strong> any person or entity we criticize has the right to respond; we publish substantive replies.</li>
 <li><strong>No hate speech:</strong> we publish nothing inciting violence or discrimination against any ethnic, religious or cultural group.</li>
 <li><strong>Source protection:</strong> we do not reveal our sources' identity except with their consent or by court order.</li>
-</ul>""",
+</ul>
+<p><strong>Privacy:</strong> we count visits with GoatCounter, without cookies and without collecting any personal information.</p>""",
 }
 
 # Sponsored slots — left/right rails on the homepage.
@@ -467,6 +473,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS" href="{root}feed.xml">
 <link rel="icon" href="{FAVICON}">{jsonld_tag}
+{COUNTER_TAG}
 </head>
 <body>
 <div class="topbar"><div class="inner">
