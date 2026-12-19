@@ -41,3 +41,8 @@
 - 2026-12-18 OK: industrial-licences-online-accounts-december-21 - Libnanews - https://libnanews.com/licences-industrielles-plus-de-demandes-papier-des-le-21-decembre/
 - 2026-12-18 OK: arbid-warns-cost-of-waiting-lebanon-economy - Libnanews - https://libnanews.com/liban-charles-arbid-alerte-sur-le-cout-de-lattente/
 - 2026-12-18 OK: hezbollah-beirut-protests-arms-standoff - BBC - https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss
+- 2026-12-19 OK: unifil-resolution-retrait-conseil-securite - Radio-Canada - https://ici.radio-canada.ca/article/info/2308402/onu-liban-conditions-retrait-casques-bleus
+- 2026-12-19 OK: un-unifil-mandate-lebanon-2027 - Le Devoir - https://www.ledevoir.com/monde/ameriques/1033670/onu-autorise-force-interimaire-liban-continuer-certaines-missions-2027
+- 2026-12-19 OK: byblos-festive-season-lights-lebanon - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl
+- 2026-12-19 OK: unifil-mandate-extended-2027 - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261219-liban-le-mandat-de-la-finul-prolong%C3%A9-en-2027-faute-d-accord-sur-sa-succession
+- 2026-12-19 OK: costa-brava-ministry-calls-for-municipal-aid-payments - Libnanews - https://libnanews.com/costa-brava-le-ministere-reclame-le-versement-des-aides-aux-communes/
