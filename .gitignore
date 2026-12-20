@@ -4,3 +4,12 @@ subscribers-processed.txt
 matraqa-poll.log
 __pycache__/
 auto/preview/
+
+# Hygiene & secrets (GITHUB-RULES.md)
+.env
+.env.*
+!.env.example
+*.pyc
+data/
+output/
+.DS_Store
