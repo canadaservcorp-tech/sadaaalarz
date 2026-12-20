@@ -46,3 +46,17 @@
 - 2026-12-19 OK: byblos-festive-season-lights-lebanon - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl
 - 2026-12-19 OK: unifil-mandate-extended-2027 - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261219-liban-le-mandat-de-la-finul-prolong%C3%A9-en-2027-faute-d-accord-sur-sa-succession
 - 2026-12-19 OK: costa-brava-ministry-calls-for-municipal-aid-payments - Libnanews - https://libnanews.com/costa-brava-le-ministere-reclame-le-versement-des-aides-aux-communes/
+- 2026-12-20 SKIP (fact-check failed twice): https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss
+- 2026-12-20 OK: beirut-hezbollah-mobilization-disarmament-standoff - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement
+- 2026-12-20 SKIP (no text): https://www.france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office
+- 2026-12-20 OK: hezbollah-calls-supporters-rally-grand-serail - RFI - https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays
+- 2026-12-20 SKIP (fact-check failed twice): https://libnanews.com/barrot-attendu-a-jerusalem-lenjeu-libanais/
+- 2026-12-20 OK: elias-audi-fidelite-epreuve-homelie - Libnanews - https://libnanews.com/avant-noel-elias-audi-preche-la-fidelite-dans-lepreuve/
+- 2026-12-20 OK: geagea-kabalan-resolution-2844-finul - Libnanews - https://libnanews.com/apres-la-finul-geagea-et-kabalan-divergent/
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon
+- 2026-12-20 SKIP (no text): https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon
+- 2026-12-20 OK: un-council-reduces-unifil-powers-replacement-unresolved - Le Monde - https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html
