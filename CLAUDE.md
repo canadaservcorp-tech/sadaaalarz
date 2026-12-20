@@ -1,5 +1,8 @@
 # sadaalarz.com — صدى الأرز
 
+> **GitHub & Agent Rules:** Follow `canadaservcorp-tech/projects` (`PROJECTS.md` + `GITHUB-RULES.md`).
+> Start every session with `git pull --ff-only` and `git log --oneline -10`. Never commit `.env`, secrets, `data/`, or `output/`. Never send emails or rename/delete repos without Hicham's explicit OK.
+
 Journal en ligne **arabe (RTL)** de Hicham. Ligne éditoriale : **non-partisan,
 laïque** — critique politique sans affiliation à aucun parti. Public cible :
 diaspora libanaise (surtout au Canada) + lecteurs du Liban.
