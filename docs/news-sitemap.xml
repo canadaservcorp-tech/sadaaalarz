@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://sadaalarz.com/en/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Arbid warns of the cost of waiting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Charles Arbid met en garde contre le coût de l&#x27;attente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/arbid-warns-cost-of-waiting-lebanon-economy.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>تشارلز عربيد يحذر من كلفة الانتظار</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/beirut-hezbollah-mobilization-disarmament-standoff.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -49,6 +25,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Beirut port blast: four senior officers ordered arrested, including former army chief</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Explosion du port de Beyrouth : arrestation de quatre hauts gradés, dont le général Jean Kahwaji</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>توقيف أربعة ضباط كبار في قضية انفجار مرفأ بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/byblos-festive-season-lights-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -70,6 +70,30 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-19</news:publication_date>
       <news:title>بيبلوس تفتتح موسم الأعياد بالأضواء والأسواق</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>CBC team sees destroyed villages in southern Lebanon under Israeli military presence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Une équipe de CBC constate des villages détruits dans le sud du Liban sous présence militaire israélienne</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>فريق من CBC يرصد قرى مدمّرة في جنوب لبنان تحت الوجود العسكري الإسرائيلي</news:title>
     </news:news>
   </url>
   <url>
@@ -145,27 +169,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-rally-support-decline.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Beirut Protests Deepen Standoff Over Hezbollah&#x27;s Arms</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Hezbollah Rally in Beirut Amid Declining Public Support</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-rally-support-decline.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Manifestations à Beyrouth sur fond de bras de fer autour des armes du Hezbollah</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Mobilisation du Hezbollah à Beyrouth et recul de son soutien populaire</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/hezbollah-beirut-protests-arms-standoff.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-beirut-rally-support-decline.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>احتجاجات في بيروت وسط خلاف متصاعد حول سلاح حزب الله</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>تعبئة لحزب الله في بيروت وتراجع التأييد الشعبي</news:title>
     </news:news>
   </url>
   <url>
@@ -193,51 +217,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Hezbollah protests continue in Lebanon as garbage collection in Beirut is disrupted</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Lebanon: man shot dead after Hezbollah rally in Beirut</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Le Hezbollah poursuit ses manifestations au Liban, la collecte des ordures perturbée à Beyrouth</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Liban : un homme tué par balle au retour d&#x27;un rassemblement du Hezbollah à Beyrouth</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/hezbollah-protests-continue-beirut-waste-collection-disrupted.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>احتجاجات حزب الله تتواصل وتتراكم النفايات في شوارع بيروت</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/industrial-licences-online-accounts-december-21.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Industrial licences: paper applications end from December 21</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/industrial-licences-online-accounts-december-21.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Licences industrielles : fin des demandes papier à partir du 21 décembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/industrial-licences-online-accounts-december-21.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>وزارة الصناعة تتوقف عن قبول الطلبات الورقية اعتباراً من 21 كانون الأول</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>حزب الله يحشد نحو 200 ألف مناصر في بيروت رفضا لخطة نزع السلاح</news:title>
     </news:news>
   </url>
   <url>
@@ -249,27 +249,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <loc>https://sadaalarz.com/en/a/macron-lebanon-french-influence-declined.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Coalition launched for equitable energy transition in Lebanon</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Macron and Lebanon: France&#x27;s weight has declined since 2020</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <loc>https://sadaalarz.com/fr/a/macron-lebanon-french-influence-declined.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Lancement de la coalition « NOUR » pour une transition énergétique équitable au Liban</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Macron et le Liban : le poids de la France en recul depuis 2020</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/nour-coalition-equitable-energy-transition-lebanon.html</loc>
+    <loc>https://sadaalarz.com/a/macron-lebanon-french-influence-declined.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>إطلاق ائتلاف &#x27;نور&#x27; لانتقال طاقي عادل في لبنان</news:title>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>ماكرون ولبنان: نفوذ فرنسي تراجع منذ زيارة 2020</news:title>
     </news:news>
   </url>
   <url>

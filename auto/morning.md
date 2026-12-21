@@ -60,3 +60,13 @@
 - 2026-12-20 SKIP (no text): https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon
 - 2026-12-20 SKIP (no text): https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon
 - 2026-12-20 OK: un-council-reduces-unifil-powers-replacement-unresolved - Le Monde - https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html
+- 2026-12-21 SKIP (fact-check failed twice): https://ici.radio-canada.ca/article/info/2308713/liban-appels-unite-apres-mort-partisan-hezbollah
+- 2026-12-21 SKIP (no text): https://www.lapresse.ca/international/moyen-orient/2026-12-20/manifestation-au-liban/le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah.php
+- 2026-12-21 OK: cbc-team-southern-lebanon-israeli-presence - CBC News - https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss
+- 2026-12-21 OK: hezbollah-rally-beirut-disarmament-man-killed - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth
+- 2026-12-21 SKIP (no text): https://www.france24.com/fr/vid%C3%A9o/20261221-macron-attendu-au-liban-pour-f%C3%AAter-no%C3%ABl-aux-c%C3%B4t%C3%A9s-des-casques-bleus-fran%C3%A7ais
+- 2026-12-21 OK: beirut-port-blast-four-senior-officers-arrested - France 24 - https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s
+- 2026-12-21 SKIP (no text): https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9
+- 2026-12-21 SKIP (fact-check failed twice): https://www.rfi.fr/fr/moyen-orient/20261221-liban-quand-les-mots-deviennent-une-arme-dans-la-confrontation-entre-le-hezbollah-et-le-gouvernement
+- 2026-12-21 OK: hezbollah-beirut-rally-support-decline - RFI - https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban
+- 2026-12-21 OK: macron-lebanon-french-influence-declined - Le Monde - https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html

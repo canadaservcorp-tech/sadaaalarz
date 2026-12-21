@@ -1,0 +1,17 @@
+---
+title: "Une équipe de CBC constate des villages détruits dans le sud du Liban sous présence militaire israélienne"
+section: lebanon
+date: 2026-12-21
+author: Rédaction
+summary: "Une équipe de CBC News, accompagnée d'une escorte de l'ONU, a visité des villages du sud du Liban aux maisons rasées, où les forces israéliennes sont toujours présentes."
+---
+
+Une équipe de CBC News, escortée par les Nations unies, est entrée dans le sud du Liban et a franchi ce que l'armée israélienne appelle la « ligne jaune », une zone de sécurité unilatéralement déclarée, d'environ 10 kilomètres au nord de la frontière israélienne. Dans les villages de Naqoura, Shamaa et Mansouri, l'équipe a constaté des dégâts liés aux combats du printemps entre le Hezbollah et les Forces de défense israéliennes, mais elle a jugé plus frappantes les destructions délibérées effectuées après la fin des combats. CBC a accepté des restrictions imposées par l'ONU, qui invoque la sécurité et l'impartialité, notamment l'interdiction de montrer des soldats, positions ou véhicules libanais ou israéliens.
+
+Après que le Hezbollah a tiré des roquettes vers le nord d'Israël en mars, l'armée israélienne a envoyé cinq divisions, soit plus de 50 000 soldats, au Liban, et s'est emparée de centaines de kilomètres carrés de territoire. Plusieurs ministres israéliens ont défendu cette opération, affirmant qu'elle vise à empêcher les combattants de lancer de nouvelles attaques contre le nord d'Israël. Des enquêteurs onusiens des droits humains ont conclu dans un rapport que les démolitions systématiques et les déplacements forcés de civils par Israël constituent des crimes de guerre, et ont également établi que le Hezbollah a commis des crimes de guerre en tirant des missiles sur des civils israéliens. Israël nie que ses actions constituent des crimes de guerre, qualifiant ces accusations de « bouillie de l'ONU » et affirmant agir en légitime défense. CBC a adressé des questions à l'armée israélienne après sa visite, sans avoir reçu de réponse à ce jour.
+
+Selon l'ONU, plus de 200 000 personnes qui vivaient dans la zone ont été contraintes de partir d'ici octobre, et il ne reste qu'environ 10 000 habitants dans quelques villages, soumis à de fortes restrictions de déplacement. La porte-parole de la Force intérimaire des Nations unies au Liban, Kandice Ardiel, originaire du nord de l'Ontario, a déclaré que les dégâts dans les villages le long de la ligne bleue étaient, dans de nombreux cas, complets, et que les démolitions semblaient systémiques. Des drapeaux israéliens, de nouveaux points de contrôle et des fortifications sont visibles. L'analyste David Wood, de l'International Crisis Group, estime que les paroles et les actes d'Israël indiquent que l'occupation ne prendra pas fin de sitôt tant que le Hezbollah ne sera pas désarmé. Des défoliants et des bulldozers ont par ailleurs modifié le terrain près de la frontière. La mission de la FINUL doit prendre fin en décembre, conformément à un vote du Conseil de sécurité de l'ONU en août 2025, ce qui déclenche un retrait progressif. Quatre officiers des Forces armées canadiennes restent déployés dans le sud du Liban au sein d'une mission distincte de surveillance de la trêve, appelée opération JADE.
+
+*Résumé préparé avec l’aide de l’IA à partir du texte de la source ci-dessous ; chaque information a été vérifiée automatiquement contre ce texte.*
+
+> Source : [CBC News](https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss)
