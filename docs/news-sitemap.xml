@@ -25,6 +25,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/beirut-port-blast-former-officials-detained.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>New detentions and warrants in Beirut port blast case more than six years on</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/beirut-port-blast-former-officials-detained.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Nouvelles arrestations et mandats dans l&#x27;affaire de l&#x27;explosion du port de Beyrouth, plus de six ans après</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/beirut-port-blast-former-officials-detained.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>توقيفات ومذكرات جديدة في ملف انفجار مرفأ بيروت بعد أكثر من ست سنوات</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -49,27 +73,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/byblos-festive-season-lights-lebanon.html</loc>
+    <loc>https://sadaalarz.com/en/a/beirut-port-blast-indictment-bitar.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Byblos kicks off festive season with lights and markets</news:title>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Beirut port blast: judge publishes indictment</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/byblos-festive-season-lights-lebanon.html</loc>
+    <loc>https://sadaalarz.com/fr/a/beirut-port-blast-indictment-bitar.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Byblos lance les fêtes de fin d&#x27;année sous les lumières</news:title>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Explosion du port de Beyrouth : un juge libanais publie un acte d&#x27;accusation</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/byblos-festive-season-lights-lebanon.html</loc>
+    <loc>https://sadaalarz.com/a/beirut-port-blast-indictment-bitar.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>بيبلوس تفتتح موسم الأعياد بالأضواء والأسواق</news:title>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>قاضٍ لبناني يصدر لائحة اتهام في قضية انفجار مرفأ بيروت</news:title>
     </news:news>
   </url>
   <url>
@@ -94,30 +118,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-21</news:publication_date>
       <news:title>فريق من CBC يرصد قرى مدمّرة في جنوب لبنان تحت الوجود العسكري الإسرائيلي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/costa-brava-ministry-calls-for-municipal-aid-payments.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Environment Ministry Calls for Payment of Aid to Municipalities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/costa-brava-ministry-calls-for-municipal-aid-payments.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Le ministère de l&#x27;Environnement demande le versement des aides aux communes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/costa-brava-ministry-calls-for-municipal-aid-payments.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>وزارة البيئة تطالب بصرف المستحقات المالية للبلديات المستضيفة لمنشآت النفايات</news:title>
     </news:news>
   </url>
   <url>
@@ -241,11 +241,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/lebanon-sovereignty-initiative-national-interest.html</loc>
+    <loc>https://sadaalarz.com/en/a/lebanon-port-blast-indictments-issued.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Lebanese Judge Issues Indictments Over 2020 Beirut Port Blast</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/lebanon-port-blast-indictments-issued.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Un juge libanais émet des actes d&#x27;accusation contre d&#x27;anciens responsables dans l&#x27;explosion du port de Beyrouth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/lebanon-port-blast-indictments-issued.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>مبادرة سيادة لبنان: مَن يملك تعريف المصلحة الوطنيّة؟</news:title>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>قاضٍ لبناني يصدر اتهامات بحق مسؤولين سابقين في انفجار مرفأ بيروت</news:title>
     </news:news>
   </url>
   <url>
@@ -273,6 +289,54 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/macron-liban-mission-multinationale-finul.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Macron calls for new multinational mission in Lebanon after UNIFIL drawdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/macron-liban-mission-multinationale-finul.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Macron plaide pour une nouvelle mission multinationale au Liban après la Finul</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/macron-liban-mission-multinationale-finul.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>ماكرون يدعو إلى نشر بعثة متعددة الجنسيات في لبنان بعد انسحاب اليونيفيل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/macron-south-lebanon-mayors-beirut-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Macron meets south Lebanon mayors ahead of Beirut talks with Joseph Aoun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/macron-south-lebanon-mayors-beirut-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Macron rencontre des maires du Sud-Liban avant son entretien avec Joseph Aoun à Beyrouth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/macron-south-lebanon-mayors-beirut-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>ماكرون يلتقي رؤساء بلديات في جنوب لبنان قبل لقائه الرئيس عون في بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/un-council-reduces-unifil-powers-replacement-unresolved.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -294,78 +358,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-20</news:publication_date>
       <news:title>مجلس الأمن يقلّص صلاحيات قوة اليونيفيل في لبنان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/un-unifil-mandate-lebanon-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>UN authorizes UNIFIL to continue some missions until 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/un-unifil-mandate-lebanon-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>L&#x27;ONU autorise la FINUL à poursuivre certaines missions jusqu&#x27;en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/un-unifil-mandate-lebanon-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>مجلس الأمن يجيز لقوة اليونيفيل في لبنان مواصلة بعض مهامها حتى 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/unifil-mandate-extended-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>UN Security Council extends UNIFIL mandate into 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/unifil-mandate-extended-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Le Conseil de sécurité prolonge le mandat de la FINUL jusqu&#x27;en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/unifil-mandate-extended-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>مجلس الأمن يمدد ولاية قوة اليونيفيل حتى عام 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/unifil-resolution-retrait-conseil-securite.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Security Council adopts resolution letting UNIFIL carry out limited tasks during its withdrawal from Lebanon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/unifil-resolution-retrait-conseil-securite.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>Le Conseil de sécurité adopte une résolution permettant à la FINUL de poursuivre certaines activités lors de son retrait du Liban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/unifil-resolution-retrait-conseil-securite.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>مجلس الأمن يقر قراراً يتيح لليونيفيل مواصلة مهام محدودة خلال انسحابها من جنوب لبنان</news:title>
     </news:news>
   </url>
 </urlset>

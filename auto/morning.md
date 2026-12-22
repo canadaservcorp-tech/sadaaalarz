@@ -70,3 +70,10 @@
 - 2026-12-21 SKIP (fact-check failed twice): https://www.rfi.fr/fr/moyen-orient/20261221-liban-quand-les-mots-deviennent-une-arme-dans-la-confrontation-entre-le-hezbollah-et-le-gouvernement
 - 2026-12-21 OK: hezbollah-beirut-rally-support-decline - RFI - https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban
 - 2026-12-21 OK: macron-lebanon-french-influence-declined - Le Monde - https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html
+- 2026-12-22 OK: lebanon-port-blast-indictments-issued - CBC News - https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss
+- 2026-12-22 OK: beirut-port-blast-former-officials-detained - Radio-Canada - https://ici.radio-canada.ca/article/info/2308864/explosion-port-beyrouth-arrestations-responsables
+- 2026-12-22 SKIP (no text): https://www.lapresse.ca/international/moyen-orient/2026-12-21/explosion-au-port-de-beyrouth/d-anciens-responsables-politiques-et-militaires-arretes.php
+- 2026-12-22 SKIP (fact-check failed twice): https://www.ledevoir.com/monde/moyen-orient/1034003/mandat-contre-ex-premier-ministre-arrestations-hauts-grades-concernant-port-beyrouth
+- 2026-12-22 OK: macron-south-lebanon-mayors-beirut-aoun - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban
+- 2026-12-22 OK: macron-liban-mission-multinationale-finul - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul
+- 2026-12-22 OK: beirut-port-blast-indictment-bitar - RFI - https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261222-explosion-du-port-de-beyrouth-en-2020-des-responsables-traduits-en-justice-c-est-un-s%C3%A9isme-politique
