@@ -24,6 +24,7 @@ SECTIONS = {
 }
 
 SITE_NAME = "صدى الأرز"
+ISSN = "ISSN 3111-6183"  # ISSN Canada, online edition; required wording: no colon or #
 
 LANGS = {
     "ar": {
@@ -198,17 +199,17 @@ ETHICS = {
 
 MASTHEAD_BODY = {
     "ar": f"""<p><strong>الناشر ورئيس التحرير:</strong> {OWNER['ar']}</p>
-<p><strong>الصحيفة:</strong> «صدى الأرز» — صحيفة إلكترونية مستقلّة، مونتريال (كيبيك، كندا).</p>
+<p><strong>الصحيفة:</strong> «صدى الأرز» — صحيفة إلكترونية مستقلّة، مونتريال (كيبيك، كندا). <bdi dir="ltr">{ISSN}</bdi></p>
 <p><strong>عمود «المطرقة»:</strong> يوميات نقديّة بقلم «صدى الأرز».</p>
 <p><strong>المراسلة والمساهمة:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>الآراء المنشورة في زاوية «رأي» تُعبّر عن كتّابها ولا تُلزم الصحيفة بالضرورة.</p>""",
     "fr": f"""<p><strong>Éditeur et rédacteur en chef :</strong> {OWNER['fr']}</p>
-<p><strong>Le journal :</strong> « Sadaa Alarz » — journal numérique indépendant, Montréal (Québec, Canada).</p>
+<p><strong>Le journal :</strong> « Sadaa Alarz » — journal numérique indépendant, Montréal (Québec, Canada). <bdi dir="ltr">{ISSN}</bdi></p>
 <p><strong>Chronique « المطرقة » :</strong> notes quotidiennes de critique par « Sadaa Alarz ».</p>
 <p><strong>Correspondance et contributions :</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>Les opinions publiées dans la section « Opinion » sont celles de leurs auteurs et n'engagent pas nécessairement le journal.</p>""",
     "en": f"""<p><strong>Publisher and Editor-in-Chief:</strong> {OWNER['en']}</p>
-<p><strong>The newspaper:</strong> «Sadaa Alarz» — independent online newspaper, Montreal (Quebec, Canada).</p>
+<p><strong>The newspaper:</strong> «Sadaa Alarz» — independent online newspaper, Montreal (Quebec, Canada). <bdi dir="ltr">{ISSN}</bdi></p>
 <p><strong>«المطرقة» column:</strong> daily critical notes by «Sadaa Alarz».</p>
 <p><strong>Correspondence and contributions:</strong> <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
 <p>Opinions published in the «Opinion» section are those of their authors and do not necessarily commit the newspaper.</p>""",
@@ -484,6 +485,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
 <header class="masthead"><div class="inner">
   <h1 class="brand"><a class="logo" href="{root}"><span class="wordmark">{SITE_NAME}<small class="latin">SADAA ALARZ</small></span>{LOGO_MARK}</a></h1>
   <p class="tagline">{L['tagline']}</p>
+  <p class="issn" dir="ltr">{ISSN}</p>
 </div></header>
 <nav class="sections"><div class="inner">{nav}<a href="/matraqa/"{' class="active"' if section == "matraqa" else ""}>{L['matraqa']}</a><a href="{root}jobs/"{' class="active"' if section == "jobs" else ""}>{L['jobs']}</a><a href="{root}events/"{' class="active"' if section == "events" else ""}>{L['events']}</a><a href="{root}about/"{' class="active"' if section == "about" else ""}>{L['about']}</a></div></nav>
 <div class="livebar"><div class="inner">
@@ -499,7 +501,7 @@ def page(title, content, section=None, lang="ar", switch=None, desc=None,
   <p class="logo-sm">{SITE_NAME}</p>
   <p>{L['tagline']}</p>
   <p class="footlinks"><a href="{root}subscribe/">{L['newsletter']}</a> · <a href="{root}archive/">{L['archive']}</a> · <a href="{root}press/">{L['press']}</a> · <a href="{root}events/">{L['events']}</a> · <a href="{root}directory/">{L['directory']}</a> · <a href="{root}masthead/">{MASTHEAD[lang]}</a> · <a href="{root}ethics/">{ETHICS[lang]}</a> · <a href="{root}about/">{L['about']}</a> · <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a></p>
-  <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']}</p>
+  <p class="fine">© {date.today().year} sadaalarz.com — {L['rights']} · <bdi dir="ltr">{ISSN}</bdi></p>
 </footer>
 </body>
 </html>"""

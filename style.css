@@ -47,6 +47,7 @@ a:hover { color: var(--brand-2); }
   text-align: center;
 }
 .brand { margin: 0 0 .3rem; }
+.issn { font-family: "Cairo", sans-serif; font-size: .85rem; font-weight: 600; color: var(--ink-soft); margin: .3rem 0 0; }
 .logo {
   display: inline-flex;
   align-items: center;
