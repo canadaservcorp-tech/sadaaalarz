@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://sadaalarz.com/en/a/beirut-hezbollah-mobilization-disarmament-standoff.html</loc>
+    <loc>https://sadaalarz.com/en/a/al-ahli-al-nassr-super-cup-kuwait-final-time.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>In Beirut, Hezbollah shows its strength as disarmament plan faces resistance</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Al-Ahli vs Al-Nassr Saudi Super Cup final: kickoff time in Kuwait</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/beirut-hezbollah-mobilization-disarmament-standoff.html</loc>
+    <loc>https://sadaalarz.com/fr/a/al-ahli-al-nassr-super-cup-kuwait-final-time.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>À Beyrouth, le Hezbollah affiche sa force face au projet de désarmement</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Finale de la Supercoupe saoudienne Al-Ahli–Al-Nassr : l&#x27;heure du match à Koweït</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/beirut-hezbollah-mobilization-disarmament-standoff.html</loc>
+    <loc>https://sadaalarz.com/a/al-ahli-al-nassr-super-cup-kuwait-final-time.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>حزب الله يستعرض قوته في بيروت في ظل الخلاف حول نزع السلاح</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>موعد نهائي كأس السوبر السعودي بين الأهلي والنصر في الكويت</news:title>
     </news:news>
   </url>
   <url>
@@ -97,6 +97,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/en/a/beirut-port-probe-former-president-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Beirut port blast probe moves toward former president Michel Aoun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/beirut-port-probe-former-president-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Explosion du port de Beyrouth : l&#x27;enquête vise l&#x27;ancien président Michel Aoun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/beirut-port-probe-former-president-aoun.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>تحقيق انفجار مرفأ بيروت يتجه نحو الرئيس الأسبق ميشال عون</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -118,54 +142,6 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-21</news:publication_date>
       <news:title>فريق من CBC يرصد قرى مدمّرة في جنوب لبنان تحت الوجود العسكري الإسرائيلي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/elias-audi-fidelite-epreuve-homelie.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Elias Audi preaches on faithfulness through trials</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/elias-audi-fidelite-epreuve-homelie.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Élias Audi prêche sur la fidélité dans l&#x27;épreuve</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/elias-audi-fidelite-epreuve-homelie.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>إلياس عودي يدعو إلى الثبات في الشدائد</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/geagea-kabalan-resolution-2844-finul.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Geagea welcomes Resolution 2844, Mufti Kabalan urges Aoun to drop negotiation framework</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/geagea-kabalan-resolution-2844-finul.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Geagea salue la résolution 2844, le mufti Kabalan demande à Aoun d&#x27;abandonner le cadre de négociation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/geagea-kabalan-resolution-2844-finul.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>جعجع يرحّب بالقرار 2844 والمفتي كبالان يطالب عون بالتخلي عن إطار التفاوض</news:title>
     </news:news>
   </url>
   <url>
@@ -193,30 +169,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-calls-supporters-rally-grand-serail.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Hezbollah calls supporters to rally outside the Grand Serail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-calls-supporters-rally-grand-serail.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>Le Hezbollah appelle ses partisans à se rassembler devant le Grand Sérail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/hezbollah-calls-supporters-rally-grand-serail.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>حزب الله يدعو أنصاره إلى التجمع أمام السراي الكبير</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -238,6 +190,54 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-21</news:publication_date>
       <news:title>حزب الله يحشد نحو 200 ألف مناصر في بيروت رفضا لخطة نزع السلاح</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/hezbollah-supporters-block-beirut-roads.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Hezbollah supporters block roads in Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-supporters-block-beirut-roads.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Des partisans du Hezbollah bloquent des axes routiers à Beyrouth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/hezbollah-supporters-block-beirut-roads.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>أنصار حزب الله يقطعون 23 طريقا في بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/lebanon-hezbollah-disarmament-dispute-beirut-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Hezbollah–government dispute over disarmament continues, with new actions in Beirut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/lebanon-hezbollah-disarmament-dispute-beirut-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Le différend entre le Hezbollah et le gouvernement libanais sur le désarmement se poursuit, avec de nouvelles actions à Beyrouth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/lebanon-hezbollah-disarmament-dispute-beirut-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>استمرار الخلاف بين حزب الله والحكومة اللبنانية حول نزع السلاح وتحركات في بيروت</news:title>
     </news:news>
   </url>
   <url>
@@ -337,27 +337,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/un-council-reduces-unifil-powers-replacement-unresolved.html</loc>
+    <loc>https://sadaalarz.com/en/a/unifil-south-lebanon-withdrawal.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>UN Security Council reduces UNIFIL&#x27;s powers, replacement question unresolved</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>South Lebanon: UNIFIL prepares to withdraw as Israeli strikes continue</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/un-council-reduces-unifil-powers-replacement-unresolved.html</loc>
+    <loc>https://sadaalarz.com/fr/a/unifil-south-lebanon-withdrawal.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>L&#x27;ONU acte la réduction des pouvoirs de la FINUL, son remplacement reste en suspens</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Sud-Liban : la Finul se prépare à se retirer malgré les bombardements israéliens</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/un-council-reduces-unifil-powers-replacement-unresolved.html</loc>
+    <loc>https://sadaalarz.com/a/unifil-south-lebanon-withdrawal.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>مجلس الأمن يقلّص صلاحيات قوة اليونيفيل في لبنان</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>قوات اليونيفيل تستعد للانسحاب من جنوب لبنان وسط استمرار الغارات الإسرائيلية</news:title>
     </news:news>
   </url>
 </urlset>

@@ -77,3 +77,10 @@
 - 2026-12-22 OK: macron-south-lebanon-mayors-beirut-aoun - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban
 - 2026-12-22 OK: macron-liban-mission-multinationale-finul - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul
 - 2026-12-22 OK: beirut-port-blast-indictment-bitar - RFI - https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261222-explosion-du-port-de-beyrouth-en-2020-des-responsables-traduits-en-justice-c-est-un-s%C3%A9isme-politique
+- 2026-12-23 OK: hezbollah-supporters-block-beirut-roads - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-%C3%A0-beyrouth
+- 2026-12-23 OK: lebanon-hezbollah-disarmament-dispute-beirut-protests - France 24 - https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9
+- 2026-12-23 OK: beirut-port-probe-former-president-aoun - RFI - https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261223-port-de-beyrouth-pourquoi-l-enqu%C3%AAte-sur-l-explosion-vise-t-elle-l-ancien-pr%C3%A9sident
+- 2026-12-23 OK: al-ahli-al-nassr-super-cup-kuwait-final-time - Libnanews - https://libnanews.com/al-ahli-al-nassr-a-quelle-heure-se-joue-la-finale-de-la-supercoupe-saoudienne-au-koweit/
+- 2026-12-23 SKIP (no text): https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html
+- 2026-12-23 SKIP (no text): https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html
+- 2026-12-23 OK: unifil-south-lebanon-withdrawal - RFI - https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens
