@@ -57,6 +57,20 @@ résolveur local peut montrer l'ancien parking jusqu'à ~1h.
   `career-agent/run-scan.bat` font maintenant `git pull --rebase --autostash`
   avant de travailler.
 
+
+## 2026-12-22 — Enregistrements officiels (Devin)
+
+- **ISSN 3111-6183** attribué par Bibliothèque et Archives Canada (courriel du
+  21 déc.) — affiché dans le masthead/header/footer. Réponse de validation
+  envoyée à issn@bac-lac.gc.ca le 22 déc.
+- **BAnQ dépôt légal** : compte extranet éditeur (numéro de client 21836424,
+  mot de passe dans le courriel « Confirmation de votre inscription » du
+  21 déc., extranetediteur@banq.qc.ca). **Licence LW signée le 22 déc.**
+  (signatureLicence id 27112) → sadaalarz.com inscrit au programme de collecte
+  des sites Web québécois : BAnQ archive le site automatiquement, rien à
+  envoyer. Contact : pubelectro@banq.qc.ca, 514 873-1101 poste 6602.
+  Note : les courriels BAnQ arrivent à info@sadaalarz.com mais tombent en
+  Spam dans Gmail — vérifier le dossier Spam.
 ## Calendrier éditorial
 
 - **Rythme : 2 numéros/mois** — préparation vendredi + samedi (Hicham envoie
