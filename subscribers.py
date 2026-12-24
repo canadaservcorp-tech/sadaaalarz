@@ -9,7 +9,7 @@ Two sources, both via IMAP on canada.servcorp@gmail.com (All Mail):
 subscribers.txt and subscribers-processed.txt are gitignored (personal data).
 Stdlib only.
 """
-import imaplib, re, sys, email
+import imaplib, os, re, sys, email
 from pathlib import Path
 from email.utils import parseaddr
 
@@ -26,6 +26,8 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 
 
 def app_password():
+    if os.environ.get("GMAIL_APP_PASSWORD"):  # GitHub Actions
+        return os.environ["GMAIL_APP_PASSWORD"].replace(" ", "")
     for line in ENV.read_text(encoding="utf-8").splitlines():
         m = re.match(r"GMAIL_APP_PASSWORD\s*=\s*(.+)", line.strip())
         if m:

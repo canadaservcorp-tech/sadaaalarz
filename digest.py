@@ -8,7 +8,7 @@ builds an HTML mail, and sends it to every address in subscribers.txt
 
 Run by the Sunday scheduled task after build.py. Stdlib + curl.exe only.
 """
-import json, re, subprocess, sys, html as htmllib
+import json, os, re, shutil, subprocess, sys, html as htmllib
 from pathlib import Path
 from datetime import date, timedelta
 
@@ -33,6 +33,8 @@ BLOCK_TITLE = {"ar": "مقالات هذا الأسبوع", "fr": "Articles de la
 
 
 def env_val(key):
+    if os.environ.get(key):  # GitHub Actions
+        return os.environ[key].strip()
     for line in ENV.read_text(encoding="utf-8").splitlines():
         m = re.match(key + r"\s*=\s*(.+)", line.strip())
         if m:
@@ -126,7 +128,7 @@ def main():
     for chunk in (payload[i:i + 100] for i in range(0, len(payload), 100)):
         p.write_text(json.dumps(chunk, ensure_ascii=False), encoding="utf-8")
         r = subprocess.run(
-            ["curl.exe", "-s", "-X", "POST", "https://api.resend.com/emails/batch",
+            [shutil.which("curl.exe") or "curl", "-s", "-X", "POST", "https://api.resend.com/emails/batch",
              "-H", "Authorization: Bearer " + env_val("RESEND_API_KEY"),
              "-H", "Content-Type: application/json",
              "-H", "User-Agent: Mozilla/5.0",

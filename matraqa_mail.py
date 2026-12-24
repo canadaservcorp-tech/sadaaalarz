@@ -11,7 +11,7 @@ from the same Gmail never enters INBOX — Gmail dedupes it. Only mail From
 an address in matraqa/senders.txt is published (the column is Hicham's
 voice; reader/official mail to info@ must never leak into it).
 """
-import imaplib, re, sys, email
+import imaplib, os, re, sys, email
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -39,6 +39,8 @@ HEADER_BLOCK = (
 
 
 def app_password():
+    if os.environ.get("GMAIL_APP_PASSWORD"):  # GitHub Actions
+        return os.environ["GMAIL_APP_PASSWORD"].replace(" ", "")
     for line in ENV.read_text(encoding="utf-8").splitlines():
         m = re.match(r"GMAIL_APP_PASSWORD\s*=\s*(.+)", line.strip())
         if m:
