@@ -49,30 +49,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Beirut port blast: four senior officers ordered arrested, including former army chief</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Explosion du port de Beyrouth : arrestation de quatre hauts gradés, dont le général Jean Kahwaji</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/beirut-port-blast-four-senior-officers-arrested.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>توقيف أربعة ضباط كبار في قضية انفجار مرفأ بيروت</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://sadaalarz.com/en/a/beirut-port-blast-indictment-bitar.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -121,75 +97,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-road-blockades.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>CBC team sees destroyed villages in southern Lebanon under Israeli military presence</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Hezbollah supporters block roads in Beirut</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-road-blockades.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Une équipe de CBC constate des villages détruits dans le sud du Liban sous présence militaire israélienne</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Des partisans du Hezbollah bloquent des routes à Beyrouth</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/cbc-team-southern-lebanon-israeli-presence.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-beirut-road-blockades.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>فريق من CBC يرصد قرى مدمّرة في جنوب لبنان تحت الوجود العسكري الإسرائيلي</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>أنصار حزب الله يقطعون طرقاً في بيروت احتجاجاً على خطة نزع السلاح</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-rally-support-decline.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Hezbollah Rally in Beirut Amid Declining Public Support</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Hezbollah Supporters Block Roads in Beirut, Intensifying Protest Against Government</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-rally-support-decline.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Mobilisation du Hezbollah à Beyrouth et recul de son soutien populaire</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Des partisans du Hezbollah bloquent des routes à Beyrouth et intensifient leur mobilisation</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/hezbollah-beirut-rally-support-decline.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>تعبئة لحزب الله في بيروت وتراجع التأييد الشعبي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Lebanon: man shot dead after Hezbollah rally in Beirut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Liban : un homme tué par balle au retour d&#x27;un rassemblement du Hezbollah à Beyrouth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/hezbollah-rally-beirut-disarmament-man-killed.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>حزب الله يحشد نحو 200 ألف مناصر في بيروت رفضا لخطة نزع السلاح</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>أنصار حزب الله يقطعون طرقات بيروت ويوسّعون تحركهم ضد الحكومة</news:title>
     </news:news>
   </url>
   <url>
@@ -265,27 +217,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/macron-lebanon-french-influence-declined.html</loc>
+    <loc>https://sadaalarz.com/en/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Macron and Lebanon: France&#x27;s weight has declined since 2020</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Lebanon weather: Christmas warm spell, wind, rain and snow at higher elevations forecast</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/macron-lebanon-french-influence-declined.html</loc>
+    <loc>https://sadaalarz.com/fr/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>Macron et le Liban : le poids de la France en recul depuis 2020</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Météo au Liban : redoux de Noël, vent, pluies et neige en altitude attendus</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/macron-lebanon-french-influence-declined.html</loc>
+    <loc>https://sadaalarz.com/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>ماكرون ولبنان: نفوذ فرنسي تراجع منذ زيارة 2020</news:title>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>الأرصاد الجوية في لبنان: دفء عيد الميلاد يعقبه رياح وأمطار وثلوج على المرتفعات</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/macron-beyrouth-dialogue-sud-liban.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Macron in Beirut: dialogue planned with Israel on South Lebanon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/macron-beyrouth-dialogue-sud-liban.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Macron à Beyrouth : dialogue envisagé avec Israël sur le Sud-Liban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/macron-beyrouth-dialogue-sud-liban.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>ماكرون في مطار بيروت: حوار مرتقب مع إسرائيل حول جنوب لبنان</news:title>
     </news:news>
   </url>
   <url>
@@ -334,6 +310,30 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-22</news:publication_date>
       <news:title>ماكرون يلتقي رؤساء بلديات في جنوب لبنان قبل لقائه الرئيس عون في بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Beirut port blast: dispute over which court would try former ministers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Explosion du port de Beyrouth : débat sur la juridiction compétente pour juger d&#x27;anciens ministres</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>انفجار مرفأ بيروت: خلاف حول الجهة القضائية المختصة بمحاكمة الوزراء السابقين</news:title>
     </news:news>
   </url>
   <url>

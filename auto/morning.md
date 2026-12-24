@@ -84,3 +84,10 @@
 - 2026-12-23 SKIP (no text): https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html
 - 2026-12-23 SKIP (no text): https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html
 - 2026-12-23 OK: unifil-south-lebanon-withdrawal - RFI - https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens
+- 2026-12-24 OK: hezbollah-beirut-road-blockades - Radio-Canada - https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth
+- 2026-12-24 SKIP (no text): https://www.lapresse.ca/international/moyen-orient/2026-12-23/afghanistan/au-moins-huit-civils-tues-dans-des-frappes-pakistanaises.php
+- 2026-12-24 OK: hezbollah-supporters-block-beirut-roads-2026-12-24 - Le Devoir - https://www.ledevoir.com/monde/1034570/mobilisation-hezbollah-intensifie-liban
+- 2026-12-24 OK: lebanon-weather-christmas-warm-spell-wind-rain-snow - Libnanews - https://libnanews.com/meteo-au-liban-vent-a-noel-orages-lundi-et-neige-des-1-700-metres/
+- 2026-12-24 OK: port-beyrouth-conseil-judiciaire-haute-cour-competence - Libnanews - https://libnanews.com/port-de-beyrouth-pourquoi-le-conseil-judiciaire-et-la-haute-cour-ne-se-confondent-pas/
+- 2026-12-24 SKIP (no text): https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html
+- 2026-12-24 OK: macron-beyrouth-dialogue-sud-liban - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban
