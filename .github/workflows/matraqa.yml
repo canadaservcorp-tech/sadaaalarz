@@ -1,0 +1,44 @@
+# المطرقة sans PC : remplace la tâche Windows « sadaaalarz-matraqa-poll ».
+# ÉTEINT tant que la variable du dépôt MATRAQA_NUAGE ne vaut pas « oui ». Détails : SANS-PC.md
+name: Matraqa
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # GitHub peut avoir du retard
+  workflow_dispatch:
+    inputs:
+      publier: { description: "Publier s'il y a une note (sinon : essai, rien n'est publié)", type: boolean, default: false }
+
+permissions: { contents: write }
+concurrency: { group: matraqa, cancel-in-progress: false }
+
+jobs:
+  notes:
+    if: github.event_name == 'workflow_dispatch' || vars.MATRAQA_NUAGE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { TZ: America/Toronto, PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Lire le courriel, publier s'il y a une note
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          PUBLIER: ${{ github.event_name == 'schedule' || inputs.publier }}
+        run: |
+          git config user.name "sadaaalarz-bot"; git config user.email "info@sadaalarz.com"
+          for i in 1 2 3; do
+            rc=0; python matraqa_mail.py || rc=$?
+            [ $rc -eq 0 ] && exit 0                      # rien de nouveau
+            [ $rc -eq 42 ] || exit $rc                   # 42 = nouvelle note
+            [ "$PUBLIER" = true ] || { echo "Essai : rien publié."; exit 0; }
+            python build.py
+            git add docs/ matraqa.md matraqa/
+            git commit -qm "matraqa: mail notes"
+            git push -q origin HEAD:main && exit 0
+            # l'édition du jour a publié entre-temps : repartir de la dernière version
+            git fetch -q origin main; git reset -q --hard origin/main
+          done
+          echo "::error::note non publiée"; exit 1

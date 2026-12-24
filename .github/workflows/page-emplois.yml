@@ -1,0 +1,51 @@
+# Page وظائف sans PC : la fin de run-scan.bat (career-agent) la refaisait chaque matin.
+# ÉTEINT tant que la variable du dépôt EMPLOIS_NUAGE ne vaut pas « oui ». Détails : SANS-PC.md
+name: Page emplois
+
+on:
+  schedule:
+    - cron: "17 13 * * *"    # 8 h 17 à Montréal l'hiver, 9 h 17 l'été : après la recherche d'emplois de 7 h 05
+  workflow_dispatch:
+    inputs:
+      publier: { description: "Publier (sinon : essai)", type: boolean, default: false }
+
+permissions: { contents: write }
+concurrency: { group: page-emplois, cancel-in-progress: false }
+
+jobs:
+  page:
+    if: github.event_name == 'workflow_dispatch' || vars.EMPLOIS_NUAGE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { TZ: America/Toronto, PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Base des emplois (dépôt privé career-agent, lecture seule)
+        uses: actions/checkout@v5
+        with:
+          repository: canadaservcorp-tech/career-agent
+          ref: cloud-state
+          token: ${{ secrets.CAREER_READ_TOKEN }}
+          sparse-checkout: data
+          persist-credentials: false
+          path: _emplois
+      - name: Refaire la page
+        env:
+          PUBLIER: ${{ github.event_name == 'schedule' || inputs.publier }}
+        run: |
+          mkdir -p ../career-agent/data; mv _emplois/data/jobs.db ../career-agent/data/   # hors du dépôt public
+          git config user.name "sadaaalarz-bot"; git config user.email "info@sadaalarz.com"
+          for i in 1 2 3; do
+            python build.py
+            git add docs/
+            git diff --cached --stat | tail -1
+            if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+            [ "$PUBLIER" = true ] || { echo "Essai : rien publié."; exit 0; }
+            git commit -qm "jobs: daily refresh"
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main; git reset -q --hard origin/main
+          done
+          echo "::error::page non publiée"; exit 1
