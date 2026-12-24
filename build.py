@@ -221,7 +221,7 @@ COUNTER_TAG = '<script data-goatcounter="https://sadaalarz.goatcounter.com/count
 ETHICS_BODY = {
     "ar": """<p>تلتزم «صدى الأرز» بالمبادئ التالية في كلّ ما تنشر:</p>
 <ul>
-<li><strong>استقلالية كاملة:</strong> لا انتماء حزبيًا ولا طائفيًا ولا تجاريًا. لا نتلقّى توجيهات من أيّ جهة سياسية أو دينية.</li>
+<li><strong>استقلالية كاملة:</strong> لا انتماء حزبيًا ولا طائفيًا. لا نتلقّى توجيهات من أيّ جهة سياسية أو دينية. الإعلانات موسومة، وبعضها لمؤسسات مرتبطة بالناشر، ولا تؤثّر على التحرير.</li>
 <li><strong>نقدٌ بلا إهانة:</strong> ننتقد الأفكار والمؤسسات والعادات والسياسات — لا الأشخاص ولا الشعوب. الرأي الحادّ جائز، الإساءة ممنوعة.</li>
 <li><strong>الفصل بين الخبر والرأي:</strong> التغطيات الإخبارية تقوم على الوقائع والمصادر؛ الرأي موسومٌ بوصفه رأيًا.</li>
 <li><strong>الدقّة والتصحيح:</strong> إن أخطأنا نصحّح علنًا وبسرعة، مع إشارة واضحة إلى التصحيح في نصّ المادة.</li>
@@ -229,10 +229,12 @@ ETHICS_BODY = {
 <li><strong>لا خطاب كراهية:</strong> لا ننشر ما يحرّض على العنف أو التمييز ضدّ أيّ جماعة إثنية أو دينية أو ثقافية.</li>
 <li><strong>حماية المصادر:</strong> لا نكشف هوية مصادرنا إلّا بموافقتها أو بأمرٍ قضائي.</li>
 </ul>
-<p><strong>الخصوصية:</strong> نحصي عدد الزيارات بأداة GoatCounter، من دون ملفات تعريف الارتباط (cookies) ومن دون جمع أي معلومات شخصية.</p>""",
+<h2>الخصوصية</h2>
+<p>نحصي الزيارات بأداة GoatCounter من دون ملفات تعريف الارتباط (cookies). إذا اشتركت في النشرة نجمع بريدك الإلكتروني عبر خدمة FormSubmit ونستعمله لإرسال النشرة فقط (ترسل عبر Resend). تتصل صفحاتنا بخدمات خارجية (الطقس وسعر الصرف والخطوط) قد تتلقّى عنوان IP الخاص بك.</p>
+<p><strong>المسؤول عن حماية المعلومات الشخصية:</strong> الناشر، <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a>. يمكنك طلب الاطّلاع على معلوماتك أو تصحيحها أو حذفها.</p>""",
     "fr": """<p>« Sadaa Alarz » s'engage à respecter les principes suivants dans toutes ses publications :</p>
 <ul>
-<li><strong>Indépendance totale :</strong> aucune affiliation partisane, confessionnelle ou commerciale. Nous ne recevons de consignes d'aucune entité politique ou religieuse.</li>
+<li><strong>Indépendance totale :</strong> aucune affiliation partisane ou confessionnelle. Nous ne recevons de consignes d'aucune entité politique ou religieuse. Les publicités sont identifiées ; certaines annoncent des entreprises liées à l'éditeur, sans effet sur la rédaction.</li>
 <li><strong>Critique sans insulte :</strong> nous critiquons les idées, les institutions, les habitudes et les politiques — jamais les personnes ni les peuples. L'opinion tranchée est permise, l'insulte interdite.</li>
 <li><strong>Distinction fait/opinion :</strong> nos couvertures reposent sur les faits et les sources ; l'opinion est toujours identifiée comme telle.</li>
 <li><strong>Exactitude et correction :</strong> si nous nous trompons, nous corrigeons publiquement et rapidement, avec une mention claire dans le texte.</li>
@@ -240,10 +242,12 @@ ETHICS_BODY = {
 <li><strong>Aucun discours haineux :</strong> nous ne publions rien qui incite à la violence ou à la discrimination envers un groupe ethnique, religieux ou culturel.</li>
 <li><strong>Protection des sources :</strong> nous ne révélons l'identité de nos sources qu'avec leur accord ou sur ordre d'un tribunal.</li>
 </ul>
-<p><strong>Confidentialité :</strong> nous comptons les visites avec GoatCounter, sans témoins (cookies) et sans recueillir de renseignements personnels.</p>""",
+<h2>Confidentialité</h2>
+<p>Nous comptons les visites avec GoatCounter, sans témoins (cookies). Si vous vous abonnez à l'infolettre, nous recueillons votre adresse courriel au moyen du service FormSubmit et l'utilisons uniquement pour l'envoi de l'infolettre (acheminée par Resend). Nos pages font appel à des services externes (météo, taux de change, polices) qui peuvent recevoir votre adresse IP.</p>
+<p><strong>Responsable de la protection des renseignements personnels :</strong> l'éditeur, <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a>. Vous pouvez demander à consulter, corriger ou supprimer vos renseignements.</p>""",
     "en": """<p>«Sadaa Alarz» commits to the following principles in everything it publishes:</p>
 <ul>
-<li><strong>Full independence:</strong> no partisan, sectarian or commercial affiliation. We take no direction from any political or religious body.</li>
+<li><strong>Full independence:</strong> no partisan or sectarian affiliation. We take no direction from any political or religious body. Advertisements are labelled; some are for businesses linked to the publisher and have no influence on editorial work.</li>
 <li><strong>Criticism without insult:</strong> we criticize ideas, institutions, habits and policies — never persons or peoples. Sharp opinion is allowed; abuse is not.</li>
 <li><strong>Facts vs opinion:</strong> our reporting rests on facts and sources; opinion is always labeled as such.</li>
 <li><strong>Accuracy and correction:</strong> if we err, we correct publicly and promptly, with a clear note in the text.</li>
@@ -251,7 +255,9 @@ ETHICS_BODY = {
 <li><strong>No hate speech:</strong> we publish nothing inciting violence or discrimination against any ethnic, religious or cultural group.</li>
 <li><strong>Source protection:</strong> we do not reveal our sources' identity except with their consent or by court order.</li>
 </ul>
-<p><strong>Privacy:</strong> we count visits with GoatCounter, without cookies and without collecting any personal information.</p>""",
+<h2>Privacy</h2>
+<p>We count visits with GoatCounter, without cookies. If you subscribe to the newsletter, we collect your email address through FormSubmit and use it only to send the newsletter (delivered through Resend). Our pages call external services (weather, exchange rate, fonts) that may receive your IP address.</p>
+<p><strong>Person responsible for personal information:</strong> the publisher, <a href="mailto:info@sadaalarz.com">info@sadaalarz.com</a>. You may ask to see, correct or delete your information.</p>""",
 }
 
 # Sponsored slots — left/right rails on the homepage.
@@ -280,7 +286,7 @@ ADS = [
         },
     },
 ]
-AD_LABEL = {"ar": "إعلان", "fr": "Publicité", "en": "Advertisement"}
+AD_LABEL = {"ar": "إعلان · مؤسسة مرتبطة بالناشر", "fr": "Publicité · entreprise liée à l'éditeur", "en": "Advertisement · business linked to the publisher"}
 AD_CTA = {"ar": "زوروا الموقع", "fr": "Visiter le site", "en": "Visit site"}
 
 def adbox(ad, lang):
