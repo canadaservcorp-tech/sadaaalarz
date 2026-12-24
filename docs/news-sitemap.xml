@@ -313,6 +313,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://sadaalarz.com/a/malameh-watan.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>ملامح وطن</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
