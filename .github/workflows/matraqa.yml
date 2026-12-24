@@ -26,6 +26,7 @@ jobs:
       - name: Lire le courriel, publier s'il y a une note
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MATRAQA_SENDERS: ${{ secrets.MATRAQA_SENDERS }}
           PUBLIER: ${{ github.event_name == 'schedule' || inputs.publier }}
         run: |
           git config user.name "sadaaalarz-bot"; git config user.email "info@sadaalarz.com"

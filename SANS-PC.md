@@ -2,7 +2,7 @@
 
 | Travail | Avant (PC) | Après (GitHub) | Interrupteur | Clé à ajouter ici |
 |---|---|---|---|---|
-| المطرقة | `sadaaalarz-matraqa-poll`, 15 min | `matraqa.yml`, 15 min | `MATRAQA_NUAGE` = `oui` | `GMAIL_APP_PASSWORD` |
+| المطرقة | `sadaaalarz-matraqa-poll`, 15 min | `matraqa.yml`, 15 min | `MATRAQA_NUAGE` = `oui` | `GMAIL_APP_PASSWORD`, `MATRAQA_SENDERS` (contenu de `matraqa/senders.txt` du PC) |
 | Page وظائف | fin de `run-scan.bat` | `page-emplois.yml`, chaque matin | `EMPLOIS_NUAGE` = `oui` | `CAREER_READ_TOKEN` : Contents en lecture seule sur `career-agent` |
 | Infolettre du dimanche | `sadaaalarz-weekly-digest` | dépôt privé `outils-ventes`, `infolettre.yml` | `INFOLETTRE_NUAGE` = `oui` | aucune |
 

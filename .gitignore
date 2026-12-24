@@ -4,6 +4,7 @@ subscribers-processed.txt
 matraqa-poll.log
 __pycache__/
 auto/preview/
+matraqa/senders.txt
 
 # Hygiene & secrets (GITHUB-RULES.md)
 .env

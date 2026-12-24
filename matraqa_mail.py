@@ -8,10 +8,11 @@ Stdlib only. Run before `python build.py` (run-scan.bat does both at 7:05).
 
 Searches [Gmail]/All Mail (not just INBOX): mail Hicham sends to himself
 from the same Gmail never enters INBOX — Gmail dedupes it. Only mail From
-an address in matraqa/senders.txt is published (the column is Hicham's
+an address in MATRAQA_SENDERS (GitHub secret) or in the local, untracked
+matraqa/senders.txt is published (the column is Hicham's
 voice; reader/official mail to info@ must never leak into it).
 """
-import imaplib, os, re, sys, email
+import imaplib, os, re, subprocess, sys, email
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -116,11 +117,28 @@ def is_target(msg):
 
 def allowed_senders():
     """Only mail From these addresses may publish — one per line, substring match."""
-    if not SENDERS.exists():
-        return {ACCOUNT.lower()}
-    return {l.strip().lower() for l in
-            SENDERS.read_text(encoding="utf-8").splitlines()
-            if l.strip() and not l.startswith("#")}
+    text = os.environ.get("MATRAQA_SENDERS", "")  # GitHub Actions
+    if not text.strip():
+        if not SENDERS.exists():
+            restore_senders()
+        text = SENDERS.read_text(encoding="utf-8") if SENDERS.exists() else ""
+    found = {l.strip().lower() for l in re.split(r"[\n,;]", text)
+             if l.strip() and not l.strip().startswith("#")}
+    return found or {ACCOUNT.lower()}
+
+
+def restore_senders():
+    """The list left the public repo; the pull that removed it also deletes the
+    PC copy, so bring it back once from local git history."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True,
+                              encoding="utf-8", check=True).stdout
+    try:
+        rev = git("log", "-1", "--diff-filter=AM", "--format=%H", "--", "matraqa/senders.txt").strip()
+        if rev:
+            SENDERS.write_text(git("show", rev + ":matraqa/senders.txt"), encoding="utf-8")
+    except (OSError, subprocess.CalledProcessError):
+        pass
 
 
 def is_allowed_sender(msg, senders):
