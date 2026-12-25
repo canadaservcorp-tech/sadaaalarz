@@ -91,3 +91,14 @@
 - 2026-12-24 OK: port-beyrouth-conseil-judiciaire-haute-cour-competence - Libnanews - https://libnanews.com/port-de-beyrouth-pourquoi-le-conseil-judiciaire-et-la-haute-cour-ne-se-confondent-pas/
 - 2026-12-24 SKIP (no text): https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html
 - 2026-12-24 OK: macron-beyrouth-dialogue-sud-liban - France 24 - https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban
+- 2026-12-25 OK: hezbollah-suspends-christmas-protests-lebanon - La Presse - https://www.lapresse.ca/international/moyen-orient/2026-12-24/liban/le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel.php
+- 2026-12-25 OK: tripoli-soueif-noel-lebanon-above-divisions - Libnanews - https://libnanews.com/noel-a-tripoli-mgr-joseph-soueif-appelle-les-libanais-a-placer-leur-pays-au-dessus-des-divisions/
+- 2026-12-25 SKIP (fact-check failed twice): https://libnanews.com/lessentiel-en-5-minutes-a-midi-noel-au-liban-appels-a-lunite-et-paix-encore-fragile/
+- 2026-12-25 OK: fadlallah-calls-for-dialogue-amid-lebanon-protests - Libnanews - https://libnanews.com/ali-fadlallah-appelle-au-dialogue-et-met-en-garde-contre-les-derives-des-manifestations/
+- 2026-12-25 OK: lebanon-hezbollah-supporters-protests-beirut-roads-blocked - RFI - https://www.rfi.fr/fr/moyen-orient/20261224-liban-le-hezbollah-intensifie-les-blocages-%C3%A0-beyrouth-et-promet-de-poursuivre-la-mobilisation
+- 2026-12-25 SKIP (no text): https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html
+- 2026-12-25 SKIP (no text): https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html
+- 2026-12-25 SKIP (no text): https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais
+- 2026-12-25 SKIP (no text): https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth
+- 2026-12-25 SKIP (no text): https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun
+- 2026-12-25 OK: trump-no-immediate-iran-plan-un-raises-gaza-aid-appeal - France 24 - https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump
