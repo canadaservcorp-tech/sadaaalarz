@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Daily 6 AM edition for sadaalarz.com — v2 (2026-12-16).
+Weekly Sunday edition for sadaalarz.com — v2 (2026-12-16).
 
 Why v2: v1 sent the AI only a Google News headline, so it invented details.
 v2 rules (see CLAUDE.md, « Règles de contenu »):
@@ -42,7 +42,7 @@ PREVIEW_DIR = AUTO_DIR / "preview"
 
 MAX_TOTAL = 5
 MAX_PER_SOURCE = 2  # plus too_similar() for topic variety
-MAX_AGE_DAYS = 3
+MAX_AGE_DAYS = 7  # weekly edition: cover the whole week
 MIN_SOURCE_CHARS = 300
 MAX_SOURCE_CHARS = 7000
 

@@ -30,6 +30,8 @@ diaspora libanaise (surtout au Canada) + lecteurs du Liban.
 
 Source : `devin\documents\etudes\2026-12-16-evaluation-sadaalarz.md`.
 
+0. **Depuis le 2026-12-26 (demande de Hicham) : l'édition auto est HEBDOMADAIRE, le dimanche**
+   (nouvelles des 7 derniers jours), et non plus quotidienne.
 1. **Édition auto 6 h = robot v2 (réactivé le 2026-12-16 avec l'OK de Hicham).**
    `auto_articles.py` v2 : flux RSS directs d'outlets neutres (CBC, Radio-Canada,
    La Presse, Le Devoir filtrés « Liban » ; France 24, RFI, Le Monde, BBC, ONU Info,
