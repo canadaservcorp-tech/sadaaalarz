@@ -269,9 +269,9 @@ ADS = [
         "url": "https://bouclier-radon.com",
         "glyph": "🛡️",
         "tag": {
-            "ar": "فحص الرادون المعتمد — احمِ منزلك وعائلتك",
-            "fr": "Test de radon certifié — protégez votre maison",
-            "en": "Certified radon testing — protect your home",
+            "ar": "فحص الرادون — احمِ منزلك وعائلتك",
+            "fr": "Test de radon — protégez votre maison",
+            "en": "Radon testing — protect your home",
         },
     },
     {
