@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sadaalarz.com/en/a/beirut-airport-flights-suspended-hezbollah-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Beirut Airport Flights Suspended Amid Hezbollah Supporters&#x27; Protests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/beirut-airport-flights-suspended-hezbollah-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Suspension des vols à l&#x27;aéroport de Beyrouth sur fond de manifestations de partisans du Hezbollah</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/beirut-airport-flights-suspended-hezbollah-protests.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>تعليق الرحلات في مطار بيروت وسط احتجاجات لأنصار حزب الله</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sadaalarz.com/en/a/beirut-airport-road-blocked-again-after-christmas-pause.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
@@ -49,51 +73,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-beirut-road-blockades.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-blocks-beirut-airport-roads.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Hezbollah supporters block roads in Beirut</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hezbollah Blocks Roads to Beirut Airport After Christmas Pause</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-beirut-road-blockades.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-blocks-beirut-airport-roads.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Des partisans du Hezbollah bloquent des routes à Beyrouth</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Le Hezbollah bloque les routes menant à l&#x27;aéroport de Beyrouth après la pause de Noël</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/hezbollah-beirut-road-blockades.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-blocks-beirut-airport-roads.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>أنصار حزب الله يقطعون طرقاً في بيروت احتجاجاً على خطة نزع السلاح</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>حزب الله يقطع الطرق المؤدية إلى مطار بيروت بعد توقف قصير لعيد الميلاد</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
+    <loc>https://sadaalarz.com/en/a/hezbollah-suspends-beirut-airport-blockade-funeral-military-chief.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Hezbollah Supporters Block Roads in Beirut, Intensifying Protest Against Government</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Hezbollah suspends blockade of Beirut airport roads for funeral of its military chief</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
+    <loc>https://sadaalarz.com/fr/a/hezbollah-suspends-beirut-airport-blockade-funeral-military-chief.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Des partisans du Hezbollah bloquent des routes à Beyrouth et intensifient leur mobilisation</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Le Hezbollah suspend le blocage des routes menant à l&#x27;aéroport de Beyrouth pour les funérailles de son chef militaire</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/hezbollah-supporters-block-beirut-roads-2026-12-24.html</loc>
+    <loc>https://sadaalarz.com/a/hezbollah-suspends-beirut-airport-blockade-funeral-military-chief.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>أنصار حزب الله يقطعون طرقات بيروت ويوسّعون تحركهم ضد الحكومة</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>حزب الله يعلّق قطع الطرق المؤدية إلى مطار بيروت لتشييع قائده العسكري</news:title>
     </news:news>
   </url>
   <url>
@@ -118,6 +142,30 @@
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
       <news:publication_date>2026-12-25</news:publication_date>
       <news:title>حزب الله يعلّق تحركاته الاحتجاجية خلال عيد الميلاد</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/en/a/israeli-strikes-east-lebanon-nabi-sheet.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Series of Israeli strikes in eastern Lebanon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/fr/a/israeli-strikes-east-lebanon-nabi-sheet.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Une série de frappes israéliennes dans l&#x27;est du Liban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sadaalarz.com/a/israeli-strikes-east-lebanon-nabi-sheet.html</loc>
+    <news:news>
+      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>ضربات إسرائيلية متتالية في شرق لبنان</news:title>
     </news:news>
   </url>
   <url>
@@ -193,83 +241,27 @@
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/en/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
+    <loc>https://sadaalarz.com/en/a/region-2026-year-review-attention-gaza-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Lebanon weather: Christmas warm spell, wind, rain and snow at higher elevations forecast</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>2026 in the Region: Wide Attention on the Middle East War</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/fr/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
+    <loc>https://sadaalarz.com/fr/a/region-2026-year-review-attention-gaza-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Météo au Liban : redoux de Noël, vent, pluies et neige en altitude attendus</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Année 2026 au Moyen-Orient : une attention marquée pour la guerre au Proche-Orient</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://sadaalarz.com/a/lebanon-weather-christmas-warm-spell-wind-rain-snow.html</loc>
+    <loc>https://sadaalarz.com/a/region-2026-year-review-attention-gaza-lebanon.html</loc>
     <news:news>
       <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>الأرصاد الجوية في لبنان: دفء عيد الميلاد يعقبه رياح وأمطار وثلوج على المرتفعات</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/macron-beyrouth-dialogue-sud-liban.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Macron in Beirut: dialogue planned with Israel on South Lebanon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/macron-beyrouth-dialogue-sud-liban.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Macron à Beyrouth : dialogue envisagé avec Israël sur le Sud-Liban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/macron-beyrouth-dialogue-sud-liban.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>ماكرون في مطار بيروت: حوار مرتقب مع إسرائيل حول جنوب لبنان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/malameh-watan.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>ملامح وطن</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/en/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Beirut port blast: dispute over which court would try former ministers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/fr/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Explosion du port de Beyrouth : débat sur la juridiction compétente pour juger d&#x27;anciens ministres</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sadaalarz.com/a/port-beyrouth-conseil-judiciaire-haute-cour-competence.html</loc>
-    <news:news>
-      <news:publication><news:name>Sadaa Alarz</news:name><news:language>ar</news:language></news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>انفجار مرفأ بيروت: خلاف حول الجهة القضائية المختصة بمحاكمة الوزراء السابقين</news:title>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>عام 2026 في المنطقة: اهتمام واسع بالحرب في الشرق الأوسط</news:title>
     </news:news>
   </url>
   <url>
