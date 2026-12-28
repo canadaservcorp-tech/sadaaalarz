@@ -164,7 +164,7 @@ def insert_entries(md, entries):
             # new block goes right after the comment header, newest on top
             first = re.search(r"^## \d{4}-\d{2}-\d{2}", md, re.M)
             block = f"## {day}\n\n{body}\n\n"
-            md = (md[:first.start()] + block + md[first.start()]
+            md = (md[:first.start()] + block + md[first.start():]
                   if first else md.rstrip() + "\n\n" + block)
     return md
 

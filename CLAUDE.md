@@ -32,13 +32,13 @@ Source : `devin\documents\etudes\2026-12-16-evaluation-sadaalarz.md`.
 
 0. **Depuis le 2026-12-26 (demande de Hicham) : l'édition auto est HEBDOMADAIRE, le dimanche**
    (nouvelles des 7 derniers jours), et non plus quotidienne.
-1. **Édition auto 6 h = robot v2 (réactivé le 2026-12-16 avec l'OK de Hicham).**
+1. **Édition auto hebdomadaire (dimanche 6 h) = robot v2 (réactivé le 2026-12-16 avec l'OK de Hicham).**
    `auto_articles.py` v2 : flux RSS directs d'outlets neutres (CBC, Radio-Canada,
    La Presse, Le Devoir filtrés « Liban » ; France 24, RFI, Le Monde, BBC, ONU Info,
    Libnanews, The961, NNA). Texte source COMPLET obligatoire (page ou description
    RSS ≥ 300 car.), 2e passe IA qui vérifie chaque phrase contre la source
-   (sinon 1 réécriture puis rejet), rejet si 12 mots copiés d'affilée, max 5/jour
-   et 1 par média, sujets diaspora en premier, pas d'étiquette confessionnelle.
+   (sinon 1 réécriture puis rejet), rejet si 12 mots copiés d'affilée, max 5/semaine
+   et 2 par média, sujets diaspora en premier, pas d'étiquette confessionnelle.
    Test : `python auto_articles.py --dry-run` (écrit dans auto/preview/, ignoré
    par git). Ne pas ajouter de média lié à un parti, un camp ou un État
    (Al Jazeera, The National, Ici Beyrouth… volontairement exclus) sans OK.

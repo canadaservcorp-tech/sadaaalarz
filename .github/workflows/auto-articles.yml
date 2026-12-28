@@ -19,12 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
-          fetch-depth: 1
+          ref: main
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -42,10 +42,20 @@ jobs:
           git config user.name "sadaaalarz-bot"
           git config user.email "info@sadaalarz.com"
           git add articles/ docs/ auto/ press/
-          if ! git diff --cached --quiet; then
-            git commit -m "auto: weekly edition $(TZ='America/Toronto' date +%Y-%m-%d)"
-            git pull --rebase --autostash
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No changes to publish."
+            exit 0
           fi
+          git commit -m "auto: weekly edition $(TZ='America/Toronto' date +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git fetch origin main
+            git rebase -X ours origin/main
+            python build.py
+            git add docs/
+            if ! git diff --cached --quiet; then
+              git commit --amend --no-edit
+            fi
+          done
+          echo "::error::weekly edition push failed"
+          exit 1
